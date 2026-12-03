@@ -234,10 +234,10 @@ Glyphs are plain JSON in `styles/<style>/glyphs/`, in x-height units (baseline y
 
 Extract a font's own alternates by glyph name with `--variants`, e.g. `--variants "e.fina t.fina b.init g.alt"`. Only Great Vibes (formal) ships useful ones; the other fonts have none, which is why loop variation and flourishes are procedural.
 
-Every style has the same 156 characters (`--list-chars` lists them):
+Every style has the same 158 characters (`--list-chars` lists them):
 
 - a–z, A–Z and digits
-- the Western European letters: `à á â ã ä å æ ç è é ê ë ì í î ï ñ ò ó ô õ ö ø ù ú û ü ý ÿ œ ß`, and their capitals
+- the Western European letters: `à á â ã ä å æ ç è é ê ë ì í î ï ñ ò ó ô õ ö ø ù ú û ü ý ÿ œ ß`, Romanian `ă`, and their capitals
 - punctuation and symbols: `. , ; : ! ? ¡ ¿ ' " ‘ ’ “ ” « » - – — … & ( ) / % £ € $ @ # + = *`
 
 **Accented letters are composed, not traced.** `é` is the style's own `e` (with its hand edits, alternates and positional forms) plus an acute accent drawn after the word, like an i-dot. It carries `"base": "e"`, so it joins, kerns and uses the pair table exactly like `e`, and `café` is written with the same pen path as `cafe`. The accents come from the source font: `tools/compose_glyphs.py` renders each accented glyph, subtracts the plain letter and traces what is left into `styles/<style>/marks.json`. Marks too small to trace become a straight dash, or a circle for a ring. The slash of ø and Ø is drawn straight through the bowl. The accented i's are built on a dotless i.

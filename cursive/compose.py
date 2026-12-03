@@ -21,8 +21,8 @@ import unicodedata
 import numpy as np
 
 # Western European letters (Latin-1, plus Ÿ), composed from a base letter
-ACCENTED = ("àáâãäåçèéêëìíîïñòóôõöøùúûüýÿ"
-            "ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝŸ")
+ACCENTED = ("àáâãäåçèéêëìíîïñòóôõöøùúûüýÿă"
+            "ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝŸĂ")
 # letters whose mark is a slash through the body rather than an accent
 SLASHED = {"ø": "o", "Ø": "O"}
 # whole new letters and symbols, traced from the font like any other glyph

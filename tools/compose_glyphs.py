@@ -106,6 +106,19 @@ def trace_marks(face, ch: str, xh: float, slant: float) -> tuple[list[dict], flo
     return strokes, anchor(fbase["strokes"][0]["points"], slant, ch.isupper())
 
 
+def drawn_breve(circumflex: dict, slant: float) -> list[dict]:
+    """A breve for a font that has none: a cup set where the style's own
+    circumflex sits (`circumflex` is its marks.json entry), a little
+    narrower than it, leaning with the letters."""
+    p = np.vstack([np.asarray(s["points"], float) for s in circumflex["strokes"]])
+    x = p[:, 0] - slant * p[:, 1]
+    lo, hi = p[:, 1].min(), p[:, 1].max()
+    cx, half = 0.5 * (x.min() + x.max()), 0.3 * (x.max() - x.min())
+    t = np.linspace(np.pi, 2 * np.pi, 13)
+    bx, by = cx + half * np.cos(t), hi + 0.8 * (hi - lo) * np.sin(t)
+    return [{"points": np.round(np.column_stack([bx + slant * by, by]), 4).tolist(), "kind": "line"}]
+
+
 def base_files(gdir: Path, base: str) -> list[Path]:
     """The base letter's glyph file and every variant / form of it."""
     name = glyph_name(base)
@@ -142,6 +155,10 @@ def main():
                 strokes, anc = slash_mark(main, slant, ch.isupper()), anchor(main["strokes"][0]["points"], slant,
                                                                               ch.isupper())
                 src = "drawn: a slash through the body"
+            elif not face.get_char_index(ord(ch)) and "̆" in unicodedata.normalize("NFD", ch):
+                circ = marks[unicodedata.normalize("NFC", base + "̂")]
+                strokes, anc = drawn_breve(circ, slant), circ["anchor"]
+                src = "drawn: the font has no breve; a cup where its circumflex sits"
             else:
                 strokes, anc = trace_marks(face, ch, xh, slant)
                 src = f"{face.family_name.decode()} [U+{ord(ch):04X}]"

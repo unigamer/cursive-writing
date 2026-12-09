@@ -25,6 +25,7 @@ from .spacing import unjoined_dx
 
 NO_JOIN_LOWER = 6.0  # cost of lifting the pen between two lowercase letters
 NO_JOIN_CAPITAL = 1.6
+OPEN_LOOP = 4.0  # cost of cutting an o/a/d/œ open where a join enters it
 GRID_ABOVE = 0.8  # pairs still scoring worse than this get a joint grid search  # after a capital, standing alone is often traditional
 
 
@@ -107,6 +108,23 @@ def _opens_with_low_loop(b: Glyph) -> bool:
         # e also opens with a small loop, but is meant to be entered low
         _LOW_LOOP[k] = b.char in "adgoqæœ" and top_start_variant(b.main.points) is not None
     return _LOW_LOOP[k]
+
+
+def _cuts_open_loop(a: Glyph, b: Glyph, prm: dict, slant: float) -> bool:
+    """Does the join enter b's opening oval by cutting its start away? The cut
+    part is the right side of the oval (o, a, d) or the climb into the next
+    loop (œ), so the letter is left open. Entering over the top (the
+    top-start variant) keeps the oval whole."""
+    if prm["lead_in"] <= b.lead_in + 1e-6 or not _opens_with_low_loop(b):
+        return False
+    over = prm["over"]
+    if over is None:
+        over = a.exit == "high" and not b.hook_retrace
+    if over:
+        mode = over if over in ("corner", "bottom") else "top"
+        if top_start_variant(b.main.points, mode, slant) is not None:
+            return False  # lead_in is ignored on this path
+    return True
 
 
 def _downstroke_start(b: Glyph) -> float:
@@ -220,6 +238,10 @@ def evaluate(style: Style, a: Glyph, b: Glyph, prm: dict) -> JoinResult:
     # cutting the top off a letter that starts with a downstroke shortens the
     # letter itself (an h turns into an n): the connector should climb to the top
     parts["chop"] = _downstroke_start(b) * max(0.0, prm["lead_in"] - b.lead_in)
+    # cutting into an o/a/d/œ that opens with a closed oval leaves it open (an
+    # o reads as a c): always worse than an awkward but whole letter
+    if _cuts_open_loop(a, b, prm, style.glyph_slant):
+        parts["open"] = OPEN_LOOP
     return JoinResult(sum(parts.values()), parts, prev, conn, nxt)
 
 

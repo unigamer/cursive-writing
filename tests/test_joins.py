@@ -388,3 +388,16 @@ def test_joins_never_cut_an_oval_open(style):
             bad.append(key)
     assert not bad, f"joins that cut an oval open: {' '.join(bad)}"
 
+
+@pytest.mark.parametrize("text", ["Diego", "to", "No", "radio", "Bò"])
+@pytest.mark.parametrize("seed", [0, 1, 6, 11])
+def test_spencerian_word_final_o_ends_closed(text, seed):
+    """Spencerian's word-final o is a closed oval with no exit: the pen ends
+    back on the bowl (no stub hanging off it, no flourish), however it was
+    entered."""
+    st = available("spencerian")
+    if st is None:
+        pytest.skip("style spencerian not built")
+    word, _ = place_word(text, st, Variation(st.variation, seed, 1.0))
+    last = [p for p, kind, i in word.pieces if kind == "glyph" and i == len(text) - 1][0]
+    assert np.min(np.linalg.norm(last[:-5] - last[-1], axis=1)) < 0.06

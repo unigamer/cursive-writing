@@ -368,7 +368,8 @@ def assemble_word(placed: list[PlacedGlyph], style: Style) -> Word:
             stroke = cut_end(stroke, pg.glyph.final_trim)  # tidy word-final tail
         elif i == last_letter:
             stroke = trim_final_tail(stroke, pg.glyph.lead_out)
-            if pg.flourish > 0:
+            # a letter with no exit (a closed word-final o) has no hairline to carry on
+            if pg.flourish > 0 and pg.glyph.exit != "none":
                 stroke = flourish_clear_of_marks(stroke, pg)
         if joined_in and current is not None:
             bridge = connector(current, stroke, prm_in["tension"], style.glyph_slant, arrive)

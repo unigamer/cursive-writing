@@ -322,7 +322,8 @@ export function assembleWord(placed, style) {
     else if (i === placed.length - 1 && pg.glyph.final_trim > 0) stroke = cutEnd(stroke, pg.glyph.final_trim);
     else if (i === lastLetter) {
       stroke = trimFinalTail(stroke, pg.glyph.lead_out);
-      if (pg.flourish > 0) stroke = flourishClearOfMarks(stroke, pg);
+      // a letter with no exit (a closed word-final o) has no hairline to carry on
+      if (pg.flourish > 0 && pg.glyph.exit !== "none") stroke = flourishClearOfMarks(stroke, pg);
     }
     if (joinedIn && current !== null) {
       const bridge = connector(current, stroke, prmIn.tension, style.glyph_slant, arrive);

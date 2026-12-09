@@ -656,6 +656,7 @@
  "lead_in": 0.0,
  "lead_out": 1.5409,
  "entry": "mid",
- "exit": "low",
- "source": "AlexBrush-Regular.ttf"
+ "exit": "none",
+ "source": "AlexBrush-Regular.ttf",
+ "edited": true
 }

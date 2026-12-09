@@ -653,22 +653,6 @@
      1.1941
     ],
     [
-     5.59,
-     1.1687
-    ],
-    [
-     5.61,
-     1.1524
-    ],
-    [
-     5.6467,
-     1.1491
-    ],
-    [
-     5.6259,
-     1.1479
-    ],
-    [
      5.5784,
      1.1558
     ],
@@ -1414,6 +1398,7 @@
  "lead_in": 0.0,
  "lead_out": 1.2619,
  "entry": "high",
- "exit": "low",
- "source": "MonsieurLaDoulaise-Regular.ttf"
+ "exit": "none",
+ "source": "MonsieurLaDoulaise-Regular.ttf",
+ "edited": true
 }

@@ -112,7 +112,9 @@ WORDS = ([a + b for a in string.ascii_letters for b in string.ascii_lowercase]
          + ["minimum", "handwriting", "Quick,", "fox's", "£12.50!", "e-mail", "(yes)", "\"Hi\"", "ü"]
          # composed accented letters (all variants and forms), and letters with their own pairs
          + ["café", "naïve", "Ångström", "façade", "señor", "Zoë", "Écoute", "øre", "élève", "gâteau",
-            "cæsar", "manœuvre", "straße", "Œuvre", "Æsop", "¿Qué?", "«oui»", "‘so’ — “it” – …", "€5"])
+            "cæsar", "manœuvre", "straße", "Œuvre", "Æsop", "¿Qué?", "«oui»", "‘so’ — “it” – …", "€5"]
+         # apostrophes over a join, beside letters that do not join, and stranded
+         + ["don’t", "we'll", "O'Brien", "I'm", "rock'n'roll", "it'", "'tis", "a'ж"])
 
 
 @needs_js
@@ -133,7 +135,7 @@ def test_joined_words_match(js_tmp, amount):
 
 LONG = ("It was the best of times, it was the worst of times, it was the age of wisdom, it was the "
         "age of foolishness. Quick brown foxes jump over lazy dogs! 1234567890 £5 & 10% (yes) "
-        "\"quoted\" a/b @home #1 x+y=z *")
+        "\"quoted\" a/b @home #1 x+y=z * it's \"quite\" café, O'Brien’s ‘wee’ don't")
 
 
 def page_cases():

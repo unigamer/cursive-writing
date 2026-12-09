@@ -121,3 +121,26 @@ def test_reported_card_ink_is_off_centre_of_its_advance_width():
     ln = layout("Alistaur Gaul", st, width=None, seed=3)[0]
     x = xs(ln)
     assert (x.min() + x.max()) / 2 - ln.width / 2 > 0.5
+
+
+# swash capitals, slanted ascenders, t-bars and long exits at line ends
+WRAP_TEXT = ("Dear Kate, thank you for the kind gift. We had a lovely day at the Fair "
+             "with Jo, Quentin and Lady Grey. Yours truly, Tom")
+WRAP_WIDTH = 20.0
+
+
+@pytest.mark.parametrize("align", ["left", "center", "right"])
+@pytest.mark.parametrize("seed", [0, 4, 9])
+def test_every_line_ink_fits_between_the_margins(style, align, seed):
+    """Lines break on their final slanted ink, not the advance width of the
+    words' bodies: spencerian ran 59 mm past the right margin of an A5 page
+    when a slanted ascender or a capital's swash overhung the last word."""
+    for word in WRAP_TEXT.split():
+        x = xs(layout(word, style, width=None, seed=seed)[0])
+        assert x.max() - x.min() < WRAP_WIDTH - 1  # every word fits alone
+    lines = layout(WRAP_TEXT, style, width=WRAP_WIDTH, seed=seed, align=align)
+    assert len(lines) > 2
+    for ln in lines:
+        x = xs(ln)
+        assert x.min() > -1e-9
+        assert x.max() < WRAP_WIDTH + TOL, (align, x.max())

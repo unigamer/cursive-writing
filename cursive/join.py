@@ -26,6 +26,9 @@ class PlacedGlyph:
     deferred: list[np.ndarray]
     x: float
     flourish: float = 0.0  # word-final only: extend the finishing hairline by this much
+    # apostrophes inside the word (don't, O'Brien), drawn after it like a dot:
+    # the letters either side join under them
+    marks: list[np.ndarray] = field(default_factory=list)
 
 
 @dataclass
@@ -37,6 +40,7 @@ class Word:
     # labelled pieces for debugging/editing: (points, kind, glyph index)
     # kind is "glyph", "conn" or "deferred"
     pieces: list[tuple[np.ndarray, str, int]] = field(default_factory=list)
+    keys: list[str] = field(default_factory=list)  # glyph key of each placed glyph
 
 
 def cut_start(p: np.ndarray, s: float) -> np.ndarray:
@@ -340,13 +344,14 @@ def deferred_strokes(placed: list[PlacedGlyph], joins: list[tuple[int, int]]) ->
             i = k + 1
             continue
         out.extend((i, d) for d in placed[i].deferred)
+        out.extend((i, d) for d in placed[i].marks)
         i += 1
     return out
 
 
 def assemble_word(placed: list[PlacedGlyph], style: Style) -> Word:
     """Join placed glyphs (already positioned) into pen paths."""
-    w = Word()
+    w = Word(keys=[pg.glyph.key for pg in placed])
     if not placed:
         return w
     params = [pair_params(style, a.glyph, b.glyph) for a, b in zip(placed, placed[1:])]
@@ -364,12 +369,15 @@ def assemble_word(placed: list[PlacedGlyph], style: Style) -> Word:
             stroke, arrive = entry_stroke(stroke, pg.glyph, placed[i - 1].glyph, prm_in, style.glyph_slant)
         if joins_out:
             stroke = cut_end(stroke, prm_out["lead_out"])
-        elif i == len(placed) - 1 and pg.glyph.final_trim > 0:
-            stroke = cut_end(stroke, pg.glyph.final_trim)  # tidy word-final tail
-        elif i == last_letter:
+        elif i == last_letter and pg.glyph.final_trim > 0:
+            # tidy word-final tail, also before trailing punctuation ("Thank,")
+            stroke = cut_end(stroke, pg.glyph.final_trim)
+        elif i == last_letter and pg.glyph.exit != "none":
+            # a letter with no exit (a closed word-final o, a capital O or V)
+            # has no hairline to trim or carry on: its lead_out, if any, is
+            # part of the letter itself
             stroke = trim_final_tail(stroke, pg.glyph.lead_out)
-            # a letter with no exit (a closed word-final o) has no hairline to carry on
-            if pg.flourish > 0 and pg.glyph.exit != "none":
+            if pg.flourish > 0:
                 stroke = flourish_clear_of_marks(stroke, pg)
         if joined_in and current is not None:
             bridge = connector(current, stroke, prm_in["tension"], style.glyph_slant, arrive)
@@ -388,7 +396,7 @@ def assemble_word(placed: list[PlacedGlyph], style: Style) -> Word:
     # dots and accents kept clear of everything else drawn
     later = deferred_strokes(placed, w.joins)
     is_mark = [any(d is s and m for s, m in zip(placed[i].deferred, mark_strokes(placed[i].glyph)))
-               for i, d in later]
+               or any(d is s for s in placed[i].marks) for i, d in later]
     if any(is_mark):
         ink = np.vstack([_sample(p) for p in w.paths] + [_sample(d) for (_, d), m in zip(later, is_mark) if not m])
         later = [(i, nudge_mark(d, ink) if m else d) for (i, d), m in zip(later, is_mark)]

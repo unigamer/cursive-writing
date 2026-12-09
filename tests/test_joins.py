@@ -369,3 +369,22 @@ def test_word_final_tails_are_short(style, text):
         pytest.skip("finishes on top of the letter (r on its shoulder), no rising tail")
     tail = [p for p, kind, i in word.pieces if kind == "glyph" and i == last][0]
     assert tail[-1, 1] < 0.4, (style.name, text, tail[-1, 1])
+
+
+def test_joins_never_cut_an_oval_open(style):
+    """A join into a letter that opens with a closed oval (o, a, d, œ…) must
+    keep the oval whole: entering it by cutting its start away leaves an o
+    that reads as a c ("Diego" -> "Diegc")."""
+    from cursive.join import pair_params
+    from cursive.pairs import _cuts_open_loop
+
+    bad = []
+    for key in style.pairs:
+        if len(key) != 2 or key[0] not in style.glyphs or key[1] not in style.glyphs:
+            continue
+        a, b = style.glyphs[key[0]][0], style.glyphs[key[1]][0]
+        prm = pair_params(style, a, b)
+        if prm["join"] and _cuts_open_loop(a, b, prm, style.glyph_slant):
+            bad.append(key)
+    assert not bad, f"joins that cut an oval open: {' '.join(bad)}"
+

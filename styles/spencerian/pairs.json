@@ -10253,10 +10253,10 @@
   },
   "Ha": {
    "lead_out": 0.6,
-   "lead_in": 0.15,
    "tension": 0.3,
    "arrive": "chord",
-   "score": 0.805,
+   "over": "bottom",
+   "score": 0.853,
    "was": 2.886
   },
   "Hb": {
@@ -10732,8 +10732,10 @@
   },
   "I\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
-   "score": 0.496,
+   "tension": 0.6,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.525,
    "was": 2.856
   },
   "I\u2013": {
@@ -10969,10 +10971,10 @@
    "was": 3.438
   },
   "Jo": {
-   "lead_in": 0.889,
-   "tension": 0.3,
+   "lead_out": 0.6,
    "arrive": "retrace",
-   "score": 3.503,
+   "over": true,
+   "score": 3.575,
    "was": 7.41
   },
   "Jp": {
@@ -15342,10 +15344,12 @@
    "dx": 0.372
   },
   "Ua": {
+   "dx": 0.3,
    "lead_out": 0.6,
-   "lead_in": 0.15,
-   "arrive": "chord",
-   "score": 0.81,
+   "tension": 0.3,
+   "arrive": "slant",
+   "over": "bottom",
+   "score": 1.375,
    "was": 2.502
   },
   "Ub": {
@@ -15779,10 +15783,11 @@
    "was": 2.615
   },
   "Vo": {
-   "lead_out": 1.101,
-   "lead_in": 0.889,
+   "lead_out": 1.301,
+   "tension": 0.6,
    "arrive": "retrace",
-   "score": 0.016,
+   "over": true,
+   "score": 0.254,
    "was": 6.464
   },
   "Vq": {
@@ -15835,8 +15840,10 @@
   },
   "V\u0153": {
    "lead_out": 1.301,
-   "lead_in": 1.47,
-   "score": 0.598,
+   "tension": 0.3,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.626,
    "was": 2.882
   },
   "V\u2013": {
@@ -17911,6 +17918,7 @@
    "lead_out": 0.15,
    "lead_in": 0.889,
    "arrive": "retrace",
+   "over": true,
    "score": 0.023,
    "was": 7.154
   },
@@ -18283,9 +18291,10 @@
   "c\u0153": {
    "dx": 0.15,
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.535,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.584,
    "was": 2.55
   },
   "c\u2013": {
@@ -18790,9 +18799,10 @@
   },
   "e\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.314,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.363,
    "was": 2.661
   },
   "e\u2013": {
@@ -18948,11 +18958,10 @@
    "dx": 1.303
   },
   "fa": {
-   "lead_out": 0.3,
-   "lead_in": 0.3,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 0.102,
+   "arrive": "slant",
+   "over": "bottom",
+   "score": 0.804,
    "was": 2.584
   },
   "fd": {
@@ -19301,10 +19310,10 @@
    "was": 2.683
   },
   "go": {
-   "lead_out": 0.15,
-   "lead_in": 0.889,
+   "lead_out": 0.89,
    "tension": 0.6,
    "arrive": "retrace",
+   "over": true,
    "score": 0.0,
    "was": 6.383
   },
@@ -19361,8 +19370,10 @@
   },
   "g\u0153": {
    "lead_out": 0.15,
-   "lead_in": 1.47,
-   "score": 0.484,
+   "tension": 0.6,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.512,
    "was": 2.785
   },
   "g\u2013": {
@@ -19611,9 +19622,8 @@
   },
   "h\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.273,
+   "over": true,
+   "score": 0.525,
    "was": 2.618
   },
   "h\u2013": {
@@ -19862,9 +19872,8 @@
   },
   "i\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.28,
+   "over": true,
+   "score": 0.498,
    "was": 2.603
   },
   "i\u2013": {
@@ -20110,10 +20119,11 @@
    "was": 5.139
   },
   "j\u0153": {
-   "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.363,
+   "lead_out": 0.6,
+   "tension": 0.6,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.4,
    "was": 2.629
   },
   "j\u2013": {
@@ -20624,9 +20634,8 @@
   },
   "l\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.257,
+   "over": true,
+   "score": 0.519,
    "was": 2.576
   },
   "l\u2013": {
@@ -20872,9 +20881,10 @@
   },
   "m\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.35,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.398,
    "was": 2.625
   },
   "m\u2013": {
@@ -21119,10 +21129,11 @@
    "was": 5.158
   },
   "n\u0153": {
-   "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.329,
+   "lead_out": 0.3,
+   "tension": 0.6,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.335,
    "was": 2.628
   },
   "n\u2013": {
@@ -21974,9 +21985,10 @@
   },
   "q\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.327,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.376,
    "was": 2.743
   },
   "q\u2013": {
@@ -22509,9 +22521,10 @@
   },
   "s\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.347,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.393,
    "was": 2.696
   },
   "s\u2013": {
@@ -23235,6 +23248,7 @@
    "lead_out": 0.15,
    "lead_in": 0.889,
    "arrive": "retrace",
+   "over": true,
    "score": 0.019,
    "was": 7.145
   },
@@ -23289,9 +23303,10 @@
    "was": 5.245
   },
   "v\u0153": {
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.631,
+   "lead_out": 0.15,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.635,
    "was": 2.845
   },
   "v\u2013": {
@@ -23478,6 +23493,7 @@
    "lead_out": 0.15,
    "lead_in": 0.889,
    "arrive": "retrace",
+   "over": true,
    "score": 0.021,
    "was": 7.146
   },
@@ -23537,9 +23553,10 @@
    "was": 0.251
   },
   "w\u0153": {
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.632,
+   "lead_out": 0.15,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.636,
    "was": 2.845
   },
   "w\u2013": {
@@ -24129,9 +24146,10 @@
   },
   "y\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.32,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.366,
    "was": 2.622
   },
   "y\u2013": {
@@ -24387,9 +24405,8 @@
   },
   "z\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.281,
+   "over": true,
+   "score": 0.57,
    "was": 2.583
   },
   "z\u2013": {
@@ -26172,9 +26189,10 @@
   },
   "\u00df\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
    "tension": 0.3,
-   "score": 0.355,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.402,
    "was": 2.689
   },
   "\u00df\u2013": {
@@ -27080,9 +27098,8 @@
   },
   "\u0153\u0153": {
    "lead_out": 0.0,
-   "lead_in": 1.47,
-   "tension": 0.3,
-   "score": 0.283,
+   "over": true,
+   "score": 0.561,
    "was": 2.628
   },
   "\u0153\u2013": {

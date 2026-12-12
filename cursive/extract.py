@@ -19,6 +19,7 @@ from skan import Skeleton
 from skimage.morphology import skeletonize
 
 from . import geometry as g
+from .despur import despur
 
 XH_PX = 220  # x-height in pixels when rasterising
 
@@ -561,6 +562,7 @@ def extract_image(img: np.ndarray, orow: float, ocol: float, adv_px: float, char
         pts = to_units(pts)
         pts = g.smooth(g.resample(pts, 0.01), iterations=3)
         pts = g.rdp(pts, 0.003)
+        pts = despur(pts)[0]  # barbs where the skeleton met a crossing stroke
         strokes.append({"points": pts, "deferred": False, "kind": "line", "_len": total})
 
     # main stroke = longest non-dot; everything else is deferred

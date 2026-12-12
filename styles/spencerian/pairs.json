@@ -147,7 +147,7 @@
   },
   "!k": {
    "join": false,
-   "dx": -0.568
+   "dx": -0.569
   },
   "!l": {
    "join": false,
@@ -207,7 +207,7 @@
   },
   "!z": {
    "join": false,
-   "dx": -0.287
+   "dx": -0.286
   },
   "!\u00c6": {
    "join": false,
@@ -603,7 +603,7 @@
   },
   "#k": {
    "join": false,
-   "dx": -0.721
+   "dx": -0.722
   },
   "#l": {
    "join": false,
@@ -667,7 +667,7 @@
   },
   "#\u00c6": {
    "join": false,
-   "dx": -0.048
+   "dx": -0.047
   },
   "#\u00df": {
    "join": false,
@@ -831,7 +831,7 @@
   },
   "$k": {
    "join": false,
-   "dx": -0.236
+   "dx": -0.238
   },
   "$l": {
    "join": false,
@@ -891,7 +891,7 @@
   },
   "$z": {
    "join": false,
-   "dx": 0.045
+   "dx": 0.046
   },
   "$\u00c6": {
    "join": false,
@@ -1031,7 +1031,7 @@
   },
   "%d": {
    "join": false,
-   "dx": -0.115
+   "dx": -0.114
   },
   "%e": {
    "join": false,
@@ -1059,7 +1059,7 @@
   },
   "%k": {
    "join": false,
-   "dx": -0.114
+   "dx": -0.116
   },
   "%l": {
    "join": false,
@@ -1119,7 +1119,7 @@
   },
   "%z": {
    "join": false,
-   "dx": 0.167
+   "dx": 0.168
   },
   "%\u00c6": {
    "join": false,
@@ -1163,7 +1163,7 @@
   },
   "&F": {
    "join": false,
-   "dx": 0.426
+   "dx": 0.427
   },
   "&G": {
    "join": false,
@@ -1171,7 +1171,7 @@
   },
   "&H": {
    "join": false,
-   "dx": 0.725
+   "dx": 0.724
   },
   "&I": {
    "join": false,
@@ -1287,7 +1287,7 @@
   },
   "&k": {
    "join": false,
-   "dx": -0.074
+   "dx": -0.075
   },
   "&l": {
    "join": false,
@@ -1295,7 +1295,7 @@
   },
   "&m": {
    "join": false,
-   "dx": 0.191
+   "dx": 0.19
   },
   "&n": {
    "join": false,
@@ -1307,7 +1307,7 @@
   },
   "&p": {
    "join": false,
-   "dx": 0.761
+   "dx": 0.762
   },
   "&q": {
    "join": false,
@@ -1743,7 +1743,7 @@
   },
   "(k": {
    "join": false,
-   "dx": -0.705
+   "dx": -0.706
   },
   "(l": {
    "join": false,
@@ -1751,7 +1751,7 @@
   },
   "(m": {
    "join": false,
-   "dx": -0.44
+   "dx": -0.441
   },
   "(n": {
    "join": false,
@@ -1763,7 +1763,7 @@
   },
   "(p": {
    "join": false,
-   "dx": -0.15
+   "dx": -0.149
   },
   "(q": {
    "join": false,
@@ -1855,7 +1855,7 @@
   },
   ")H": {
    "join": false,
-   "dx": 0.17
+   "dx": 0.169
   },
   ")I": {
    "join": false,
@@ -1971,7 +1971,7 @@
   },
   ")k": {
    "join": false,
-   "dx": -0.709
+   "dx": -0.71
   },
   ")l": {
    "join": false,
@@ -1979,7 +1979,7 @@
   },
   ")m": {
    "join": false,
-   "dx": -0.444
+   "dx": -0.445
   },
   ")n": {
    "join": false,
@@ -1991,7 +1991,7 @@
   },
   ")p": {
    "join": false,
-   "dx": -0.374
+   "dx": -0.373
   },
   ")q": {
    "join": false,
@@ -2427,7 +2427,7 @@
   },
   "+k": {
    "join": false,
-   "dx": -0.913
+   "dx": -0.914
   },
   "+l": {
    "join": false,
@@ -2531,7 +2531,7 @@
   },
   ",F": {
    "join": false,
-   "dx": 0.482
+   "dx": 0.483
   },
   ",G": {
    "join": false,
@@ -2655,7 +2655,7 @@
   },
   ",k": {
    "join": false,
-   "dx": -0.017
+   "dx": -0.019
   },
   ",l": {
    "join": false,
@@ -2663,7 +2663,7 @@
   },
   ",m": {
    "join": false,
-   "dx": 0.247
+   "dx": 0.246
   },
   ",n": {
    "join": false,
@@ -2715,7 +2715,7 @@
   },
   ",z": {
    "join": false,
-   "dx": 0.264
+   "dx": 0.265
   },
   ",\u00c6": {
    "join": false,
@@ -2883,7 +2883,7 @@
   },
   "-k": {
    "join": false,
-   "dx": -0.48
+   "dx": -0.481
   },
   "-l": {
    "join": false,
@@ -2891,7 +2891,7 @@
   },
   "-m": {
    "join": false,
-   "dx": -0.035
+   "dx": -0.036
   },
   "-n": {
    "join": false,
@@ -2903,7 +2903,7 @@
   },
   "-p": {
    "join": false,
-   "dx": -0.005
+   "dx": -0.004
   },
   "-q": {
    "join": false,
@@ -2995,7 +2995,7 @@
   },
   ".H": {
    "join": false,
-   "dx": 0.387
+   "dx": 0.386
   },
   ".I": {
    "join": false,
@@ -3111,7 +3111,7 @@
   },
   ".k": {
    "join": false,
-   "dx": 0.048
+   "dx": 0.047
   },
   ".l": {
    "join": false,
@@ -3119,7 +3119,7 @@
   },
   ".m": {
    "join": false,
-   "dx": 0.313
+   "dx": 0.312
   },
   ".n": {
    "join": false,
@@ -3131,7 +3131,7 @@
   },
   ".p": {
    "join": false,
-   "dx": 0.383
+   "dx": 0.384
   },
   ".q": {
    "join": false,
@@ -3339,7 +3339,7 @@
   },
   "/k": {
    "join": false,
-   "dx": -0.465
+   "dx": -0.466
   },
   "/l": {
    "join": false,
@@ -3347,7 +3347,7 @@
   },
   "/m": {
    "join": false,
-   "dx": -0.2
+   "dx": -0.201
   },
   "/n": {
    "join": false,
@@ -3359,7 +3359,7 @@
   },
   "/p": {
    "join": false,
-   "dx": -0.13
+   "dx": -0.129
   },
   "/q": {
    "join": false,
@@ -3491,7 +3491,7 @@
   },
   "0H": {
    "join": false,
-   "dx": 0.002
+   "dx": 0.001
   },
   "0I": {
    "join": false,
@@ -3607,7 +3607,7 @@
   },
   "0k": {
    "join": false,
-   "dx": -0.337
+   "dx": -0.338
   },
   "0l": {
    "join": false,
@@ -3615,7 +3615,7 @@
   },
   "0m": {
    "join": false,
-   "dx": -0.072
+   "dx": -0.073
   },
   "0n": {
    "join": false,
@@ -3627,7 +3627,7 @@
   },
   "0p": {
    "join": false,
-   "dx": -0.002
+   "dx": -0.001
   },
   "0q": {
    "join": false,
@@ -3695,7 +3695,7 @@
   },
   "11": {
    "join": false,
-   "dx": -0.077
+   "dx": -0.076
   },
   "12": {
    "join": false,
@@ -3703,7 +3703,7 @@
   },
   "13": {
    "join": false,
-   "dx": 0.159
+   "dx": 0.139
   },
   "14": {
    "join": false,
@@ -3711,11 +3711,11 @@
   },
   "15": {
    "join": false,
-   "dx": -0.281
+   "dx": -0.282
   },
   "16": {
    "join": false,
-   "dx": 0.281
+   "dx": 0.28
   },
   "17": {
    "join": false,
@@ -3751,7 +3751,7 @@
   },
   "1F": {
    "join": false,
-   "dx": 0.017
+   "dx": 0.018
   },
   "1G": {
    "join": false,
@@ -3759,7 +3759,7 @@
   },
   "1H": {
    "join": false,
-   "dx": 0.016
+   "dx": 0.015
   },
   "1I": {
    "join": false,
@@ -3807,7 +3807,7 @@
   },
   "1T": {
    "join": false,
-   "dx": -0.103
+   "dx": -0.104
   },
   "1U": {
    "join": false,
@@ -3819,11 +3819,11 @@
   },
   "1W": {
    "join": false,
-   "dx": 1.81
+   "dx": 1.809
   },
   "1X": {
    "join": false,
-   "dx": -0.281
+   "dx": -0.282
   },
   "1Y": {
    "join": false,
@@ -3875,7 +3875,7 @@
   },
   "1k": {
    "join": false,
-   "dx": -0.482
+   "dx": -0.484
   },
   "1l": {
    "join": false,
@@ -3883,7 +3883,7 @@
   },
   "1m": {
    "join": false,
-   "dx": -0.218
+   "dx": -0.219
   },
   "1n": {
    "join": false,
@@ -3931,7 +3931,7 @@
   },
   "1y": {
    "join": false,
-   "dx": -0.182
+   "dx": -0.183
   },
   "1z": {
    "join": false,
@@ -4095,7 +4095,7 @@
   },
   "2Y": {
    "join": false,
-   "dx": 0.608
+   "dx": 0.609
   },
   "2Z": {
    "join": false,
@@ -4123,7 +4123,7 @@
   },
   "2f": {
    "join": false,
-   "dx": -0.166
+   "dx": -0.165
   },
   "2g": {
    "join": false,
@@ -4143,7 +4143,7 @@
   },
   "2k": {
    "join": false,
-   "dx": -0.245
+   "dx": -0.246
   },
   "2l": {
    "join": false,
@@ -4207,11 +4207,11 @@
   },
   "2\u00c6": {
    "join": false,
-   "dx": 0.428
+   "dx": 0.429
   },
   "2\u00df": {
    "join": false,
-   "dx": -0.165
+   "dx": -0.166
   },
   "2\u00e6": {
    "join": false,
@@ -4231,7 +4231,7 @@
   },
   "31": {
    "join": false,
-   "dx": 0.0
+   "dx": 0.001
   },
   "32": {
    "join": false,
@@ -4287,7 +4287,7 @@
   },
   "3F": {
    "join": false,
-   "dx": 0.094
+   "dx": 0.095
   },
   "3G": {
    "join": false,
@@ -4295,7 +4295,7 @@
   },
   "3H": {
    "join": false,
-   "dx": -0.067
+   "dx": -0.068
   },
   "3I": {
    "join": false,
@@ -4411,7 +4411,7 @@
   },
   "3k": {
    "join": false,
-   "dx": -0.405
+   "dx": -0.407
   },
   "3l": {
    "join": false,
@@ -4419,7 +4419,7 @@
   },
   "3m": {
    "join": false,
-   "dx": -0.141
+   "dx": -0.142
   },
   "3n": {
    "join": false,
@@ -4471,7 +4471,7 @@
   },
   "3z": {
    "join": false,
-   "dx": -0.124
+   "dx": -0.123
   },
   "3\u00c6": {
    "join": false,
@@ -4679,7 +4679,7 @@
   },
   "4k": {
    "join": false,
-   "dx": 0.01
+   "dx": 0.008
   },
   "4l": {
    "join": false,
@@ -4739,7 +4739,7 @@
   },
   "4z": {
    "join": false,
-   "dx": 0.291
+   "dx": 0.292
   },
   "4\u00c6": {
    "join": false,
@@ -4767,7 +4767,7 @@
   },
   "51": {
    "join": false,
-   "dx": -0.126
+   "dx": -0.125
   },
   "52": {
    "join": false,
@@ -4823,7 +4823,7 @@
   },
   "5F": {
    "join": false,
-   "dx": -0.032
+   "dx": -0.031
   },
   "5G": {
    "join": false,
@@ -4831,7 +4831,7 @@
   },
   "5H": {
    "join": false,
-   "dx": -0.173
+   "dx": -0.174
   },
   "5I": {
    "join": false,
@@ -4891,11 +4891,11 @@
   },
   "5W": {
    "join": false,
-   "dx": 1.341
+   "dx": 1.34
   },
   "5X": {
    "join": false,
-   "dx": -0.75
+   "dx": -0.751
   },
   "5Y": {
    "join": false,
@@ -4947,7 +4947,7 @@
   },
   "5k": {
    "join": false,
-   "dx": -0.531
+   "dx": -0.533
   },
   "5l": {
    "join": false,
@@ -4955,7 +4955,7 @@
   },
   "5m": {
    "join": false,
-   "dx": -0.267
+   "dx": -0.268
   },
   "5n": {
    "join": false,
@@ -5215,7 +5215,7 @@
   },
   "6k": {
    "join": false,
-   "dx": -0.185
+   "dx": -0.186
   },
   "6l": {
    "join": false,
@@ -5463,7 +5463,7 @@
   },
   "7f": {
    "join": false,
-   "dx": -0.654
+   "dx": -0.653
   },
   "7g": {
    "join": false,
@@ -5483,7 +5483,7 @@
   },
   "7k": {
    "join": false,
-   "dx": -0.653
+   "dx": -0.654
   },
   "7l": {
    "join": false,
@@ -5571,7 +5571,7 @@
   },
   "81": {
    "join": false,
-   "dx": 0.153
+   "dx": 0.154
   },
   "82": {
    "join": false,
@@ -5627,7 +5627,7 @@
   },
   "8F": {
    "join": false,
-   "dx": 0.247
+   "dx": 0.248
   },
   "8G": {
    "join": false,
@@ -5635,7 +5635,7 @@
   },
   "8H": {
    "join": false,
-   "dx": 0.086
+   "dx": 0.085
   },
   "8I": {
    "join": false,
@@ -5695,7 +5695,7 @@
   },
   "8W": {
    "join": false,
-   "dx": 1.28
+   "dx": 1.279
   },
   "8X": {
    "join": false,
@@ -5751,7 +5751,7 @@
   },
   "8k": {
    "join": false,
-   "dx": -0.252
+   "dx": -0.254
   },
   "8l": {
    "join": false,
@@ -5759,7 +5759,7 @@
   },
   "8m": {
    "join": false,
-   "dx": 0.012
+   "dx": 0.011
   },
   "8n": {
    "join": false,
@@ -5811,7 +5811,7 @@
   },
   "8z": {
    "join": false,
-   "dx": 0.029
+   "dx": 0.03
   },
   "8\u00c6": {
    "join": false,
@@ -5839,7 +5839,7 @@
   },
   "91": {
    "join": false,
-   "dx": 0.067
+   "dx": 0.068
   },
   "92": {
    "join": false,
@@ -5895,7 +5895,7 @@
   },
   "9F": {
    "join": false,
-   "dx": 0.021
+   "dx": 0.022
   },
   "9G": {
    "join": false,
@@ -6019,7 +6019,7 @@
   },
   "9k": {
    "join": false,
-   "dx": -0.478
+   "dx": -0.48
   },
   "9l": {
    "join": false,
@@ -6079,7 +6079,7 @@
   },
   "9z": {
    "join": false,
-   "dx": -0.197
+   "dx": -0.196
   },
   "9\u00c6": {
    "join": false,
@@ -6123,7 +6123,7 @@
   },
   ":F": {
    "join": false,
-   "dx": 0.484
+   "dx": 0.485
   },
   ":G": {
    "join": false,
@@ -6131,7 +6131,7 @@
   },
   ":H": {
    "join": false,
-   "dx": 0.323
+   "dx": 0.322
   },
   ":I": {
    "join": false,
@@ -6247,7 +6247,7 @@
   },
   ":k": {
    "join": false,
-   "dx": -0.016
+   "dx": -0.017
   },
   ":l": {
    "join": false,
@@ -6255,7 +6255,7 @@
   },
   ":m": {
    "join": false,
-   "dx": 0.249
+   "dx": 0.248
   },
   ":n": {
    "join": false,
@@ -6267,7 +6267,7 @@
   },
   ":p": {
    "join": false,
-   "dx": 0.319
+   "dx": 0.32
   },
   ":q": {
    "join": false,
@@ -6427,7 +6427,7 @@
   },
   ";Y": {
    "join": false,
-   "dx": 0.17
+   "dx": 0.171
   },
   ";Z": {
    "join": false,
@@ -6475,7 +6475,7 @@
   },
   ";k": {
    "join": false,
-   "dx": -0.103
+   "dx": -0.104
   },
   ";l": {
    "join": false,
@@ -6539,11 +6539,11 @@
   },
   ";\u00c6": {
    "join": false,
-   "dx": 0.57
+   "dx": 0.571
   },
   ";\u00df": {
    "join": false,
-   "dx": -0.103
+   "dx": -0.104
   },
   ";\u00e6": {
    "join": false,
@@ -6883,7 +6883,7 @@
   },
   "?Y": {
    "join": false,
-   "dx": 1.434
+   "dx": 1.435
   },
   "?Z": {
    "join": false,
@@ -6931,7 +6931,7 @@
   },
   "?k": {
    "join": false,
-   "dx": -1.099
+   "dx": -1.1
   },
   "?l": {
    "join": false,
@@ -6995,11 +6995,11 @@
   },
   "?\u00c6": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.425
   },
   "?\u00df": {
    "join": false,
-   "dx": -1.099
+   "dx": -1.1
   },
   "?\u00e6": {
    "join": false,
@@ -7111,7 +7111,7 @@
   },
   "@Y": {
    "join": false,
-   "dx": 0.203
+   "dx": 0.204
   },
   "@Z": {
    "join": false,
@@ -7159,7 +7159,7 @@
   },
   "@k": {
    "join": false,
-   "dx": -0.07
+   "dx": -0.071
   },
   "@l": {
    "join": false,
@@ -7223,11 +7223,11 @@
   },
   "@\u00c6": {
    "join": false,
-   "dx": 0.603
+   "dx": 0.604
   },
   "@\u00df": {
    "join": false,
-   "dx": -0.07
+   "dx": -0.071
   },
   "@\u00e6": {
    "join": false,
@@ -7391,7 +7391,7 @@
   },
   "AH": {
    "join": false,
-   "dx": 0.313
+   "dx": 0.333
   },
   "AI": {
    "join": false,
@@ -7507,7 +7507,7 @@
   },
   "Ak": {
    "join": false,
-   "dx": -0.457
+   "dx": -0.458
   },
   "Al": {
    "join": false,
@@ -7591,7 +7591,7 @@
   },
   "A\u00c6": {
    "join": false,
-   "dx": 0.468
+   "dx": 0.469
   },
   "A\u00df": {
    "join": false,
@@ -7907,7 +7907,7 @@
   },
   "Bk": {
    "join": false,
-   "dx": -0.079
+   "dx": -0.081
   },
   "Bl": {
    "join": false,
@@ -7967,7 +7967,7 @@
   },
   "Bz": {
    "join": false,
-   "dx": 0.202
+   "dx": 0.203
   },
   "B\u00a1": {
    "join": false,
@@ -8251,7 +8251,7 @@
   },
   "Ck": {
    "join": false,
-   "dx": -0.391,
+   "dx": -0.392,
    "lead_out": 0.6,
    "score": 1.6,
    "was": 17.29
@@ -8266,7 +8266,7 @@
   },
   "Cm": {
    "join": false,
-   "dx": -0.126,
+   "dx": -0.127,
    "lead_out": 0.15,
    "tension": 0.6,
    "score": 1.6,
@@ -8292,7 +8292,7 @@
   },
   "Cp": {
    "join": false,
-   "dx": -0.056,
+   "dx": -0.055,
    "lead_out": 0.15,
    "lead_in": 0.593,
    "tension": 0.6,
@@ -8719,7 +8719,7 @@
   },
   "Df": {
    "join": false,
-   "dx": -1.035
+   "dx": -1.034
   },
   "Dg": {
    "join": false,
@@ -8739,7 +8739,7 @@
   },
   "Dk": {
    "join": false,
-   "dx": -1.034
+   "dx": -1.035
   },
   "Dl": {
    "join": false,
@@ -9081,7 +9081,7 @@
   },
   "Ek": {
    "join": false,
-   "dx": -0.528,
+   "dx": -0.529,
    "lead_out": 0.6,
    "tension": 0.6,
    "score": 1.6,
@@ -9097,7 +9097,7 @@
   },
   "Em": {
    "join": false,
-   "dx": -0.263,
+   "dx": -0.264,
    "lead_out": 0.15,
    "lead_in": 0.874,
    "tension": 0.6,
@@ -9124,7 +9124,7 @@
   },
   "Ep": {
    "join": false,
-   "dx": -0.193,
+   "dx": -0.192,
    "lead_out": 0.15,
    "lead_in": 1.186,
    "tension": 0.3,
@@ -9341,7 +9341,7 @@
   },
   "F*": {
    "join": false,
-   "dx": 0.54
+   "dx": 0.0
   },
   "F+": {
    "join": false,
@@ -9377,7 +9377,7 @@
   },
   "F3": {
    "join": false,
-   "dx": 0.154
+   "dx": 0.155
   },
   "F4": {
    "join": false,
@@ -9401,11 +9401,11 @@
   },
   "F9": {
    "join": false,
-   "dx": -0.252
+   "dx": -0.272
   },
   "F:": {
    "join": false,
-   "dx": -0.745
+   "dx": -0.744
   },
   "F;": {
    "join": false,
@@ -9423,6 +9423,110 @@
    "join": false,
    "dx": -0.348
   },
+  "FA": {
+   "join": false,
+   "dx": 2.207
+  },
+  "FB": {
+   "join": false,
+   "dx": 1.906
+  },
+  "FC": {
+   "join": false,
+   "dx": 3.959
+  },
+  "FD": {
+   "join": false,
+   "dx": 2.676
+  },
+  "FE": {
+   "join": false,
+   "dx": 3.299
+  },
+  "FF": {
+   "join": false,
+   "dx": 1.873
+  },
+  "FG": {
+   "join": false,
+   "dx": 3.808
+  },
+  "FH": {
+   "join": false,
+   "dx": 4.011
+  },
+  "FI": {
+   "join": false,
+   "dx": -0.303
+  },
+  "FJ": {
+   "join": false,
+   "dx": -1.643
+  },
+  "FK": {
+   "join": false,
+   "dx": 2.346
+  },
+  "FL": {
+   "join": false,
+   "dx": 2.099
+  },
+  "FM": {
+   "join": false,
+   "dx": 2.335
+  },
+  "FN": {
+   "join": false,
+   "dx": 2.496
+  },
+  "FO": {
+   "join": false,
+   "dx": 4.078
+  },
+  "FP": {
+   "join": false,
+   "dx": 1.729
+  },
+  "FQ": {
+   "join": false,
+   "dx": 3.264
+  },
+  "FR": {
+   "join": false,
+   "dx": 1.907
+  },
+  "FS": {
+   "join": false,
+   "dx": -0.497
+  },
+  "FT": {
+   "join": false,
+   "dx": 1.712
+  },
+  "FU": {
+   "join": false,
+   "dx": 4.078
+  },
+  "FV": {
+   "join": false,
+   "dx": 2.435
+  },
+  "FW": {
+   "join": false,
+   "dx": 3.885
+  },
+  "FX": {
+   "join": false,
+   "dx": 3.994
+  },
+  "FY": {
+   "join": false,
+   "dx": 4.146
+  },
+  "FZ": {
+   "join": false,
+   "dx": 2.236
+  },
   "Fa": {
    "join": false,
    "dx": -1.179,
@@ -9435,7 +9539,7 @@
   },
   "Fb": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 1.612,
    "arrive": "chord",
    "score": 4.6,
@@ -9452,7 +9556,7 @@
   },
   "Fd": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 0.0,
    "lead_in": 0.15,
    "tension": 0.3,
@@ -9477,7 +9581,7 @@
   },
   "Fg": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 0.631,
    "lead_in": 0.15,
    "tension": 0.3,
@@ -9495,7 +9599,7 @@
   },
   "Fi": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 1.612,
    "tension": 0.6,
    "arrive": "retrace",
@@ -9504,7 +9608,7 @@
   },
   "Fj": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 1.612,
    "lead_in": 0.15,
    "arrive": "chord",
@@ -9513,7 +9617,7 @@
   },
   "Fk": {
    "join": false,
-   "dx": -1.179,
+   "dx": -1.18,
    "lead_out": 1.612,
    "tension": 0.6,
    "arrive": "chord",
@@ -9522,7 +9626,7 @@
   },
   "Fl": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 1.612,
    "tension": 0.6,
    "score": 4.6,
@@ -9567,7 +9671,7 @@
   },
   "Fq": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 0.45,
    "tension": 0.3,
    "arrive": "slant",
@@ -9646,7 +9750,7 @@
   },
   "Fz": {
    "join": false,
-   "dx": -0.898,
+   "dx": -0.897,
    "lead_out": 1.612,
    "tension": 0.6,
    "score": 1.6,
@@ -9672,6 +9776,10 @@
    "join": false,
    "dx": -1.446
   },
+  "F\u00c6": {
+   "join": false,
+   "dx": 2.206
+  },
   "F\u00df": {
    "join": false,
    "dx": -1.18,
@@ -9684,11 +9792,15 @@
   },
   "F\u00e6": {
    "join": false,
-   "dx": -1.18,
+   "dx": -1.179,
    "lead_out": 0.0,
    "lead_in": 0.212,
    "score": 1.6,
    "was": 17.244
+  },
+  "F\u0152": {
+   "join": false,
+   "dx": 4.075
   },
   "F\u0153": {
    "join": false,
@@ -9949,7 +10061,7 @@
   },
   "GY": {
    "join": false,
-   "dx": 3.435
+   "dx": 3.436
   },
   "GZ": {
    "join": false,
@@ -9997,7 +10109,7 @@
   },
   "Gk": {
    "join": false,
-   "dx": -0.47
+   "dx": -0.471
   },
   "Gl": {
    "join": false,
@@ -10081,11 +10193,11 @@
   },
   "G\u00c6": {
    "join": false,
-   "dx": 0.455
+   "dx": 0.456
   },
   "G\u00df": {
    "join": false,
-   "dx": -0.45
+   "dx": -0.451
   },
   "G\u00e6": {
    "join": false,
@@ -10467,7 +10579,7 @@
   },
   "H\u00bf": {
    "join": false,
-   "dx": 0.295
+   "dx": 0.294
   },
   "H\u00df": {
    "dx": 1.2,
@@ -10836,7 +10948,7 @@
   },
   "J1": {
    "join": false,
-   "dx": 0.203
+   "dx": 0.204
   },
   "J2": {
    "join": false,
@@ -11342,7 +11454,7 @@
   },
   "Kk": {
    "join": false,
-   "dx": -0.475,
+   "dx": -0.476,
    "lead_out": 0.6,
    "lead_in": 0.15,
    "tension": 0.3,
@@ -11629,7 +11741,7 @@
   },
   "L1": {
    "join": false,
-   "dx": 0.063
+   "dx": 0.064
   },
   "L2": {
    "join": false,
@@ -12005,7 +12117,7 @@
   },
   "M1": {
    "join": false,
-   "dx": 0.115
+   "dx": 0.116
   },
   "M2": {
    "join": false,
@@ -12081,7 +12193,7 @@
   },
   "MF": {
    "join": false,
-   "dx": 0.209
+   "dx": 0.21
   },
   "MG": {
    "join": false,
@@ -12205,7 +12317,7 @@
   },
   "Mk": {
    "join": false,
-   "dx": -0.542
+   "dx": -0.544
   },
   "Ml": {
    "join": false,
@@ -12265,7 +12377,7 @@
   },
   "Mz": {
    "join": false,
-   "dx": -0.261
+   "dx": -0.26
   },
   "M\u00a1": {
    "join": false,
@@ -12506,7 +12618,7 @@
   },
   "Nf": {
    "join": false,
-   "dx": -0.769,
+   "dx": -0.768,
    "lead_out": 0.6,
    "score": 4.6,
    "was": 21.113
@@ -12550,7 +12662,7 @@
   },
   "Nk": {
    "join": false,
-   "dx": 1.492,
+   "dx": 1.491,
    "lead_out": 0.6,
    "tension": 0.6,
    "score": 1.6,
@@ -12716,7 +12828,7 @@
   },
   "N\u00df": {
    "join": false,
-   "dx": -0.768,
+   "dx": -0.769,
    "lead_out": 0.15,
    "lead_in": 0.3,
    "tension": 0.6,
@@ -12918,7 +13030,7 @@
   },
   "OF": {
    "join": false,
-   "dx": -0.06
+   "dx": -0.059
   },
   "OG": {
    "join": false,
@@ -12926,7 +13038,7 @@
   },
   "OH": {
    "join": false,
-   "dx": 1.379
+   "dx": 1.378
   },
   "OI": {
    "join": false,
@@ -13042,7 +13154,7 @@
   },
   "Ok": {
    "join": false,
-   "dx": -0.812
+   "dx": -0.813
   },
   "Ol": {
    "join": false,
@@ -13050,7 +13162,7 @@
   },
   "Om": {
    "join": false,
-   "dx": -0.547
+   "dx": -0.548
   },
   "On": {
    "join": false,
@@ -13062,7 +13174,7 @@
   },
   "Op": {
    "join": false,
-   "dx": -0.477
+   "dx": -0.476
   },
   "Oq": {
    "join": false,
@@ -13242,7 +13354,7 @@
   },
   "P1": {
    "join": false,
-   "dx": 0.498
+   "dx": 0.499
   },
   "P2": {
    "join": false,
@@ -13318,7 +13430,7 @@
   },
   "PF": {
    "join": false,
-   "dx": 1.892
+   "dx": 1.893
   },
   "PG": {
    "join": false,
@@ -13326,7 +13438,7 @@
   },
   "PH": {
    "join": false,
-   "dx": 4.071
+   "dx": 4.07
   },
   "PI": {
    "join": false,
@@ -13386,11 +13498,11 @@
   },
   "PW": {
    "join": false,
-   "dx": 4.005
+   "dx": 4.004
   },
   "PX": {
    "join": false,
-   "dx": 4.014
+   "dx": 4.013
   },
   "PY": {
    "join": false,
@@ -13442,7 +13554,7 @@
   },
   "Pk": {
    "join": false,
-   "dx": 0.741
+   "dx": 0.739
   },
   "Pl": {
    "join": false,
@@ -13450,7 +13562,7 @@
   },
   "Pm": {
    "join": false,
-   "dx": -0.455
+   "dx": -0.456
   },
   "Pn": {
    "join": false,
@@ -13530,7 +13642,7 @@
   },
   "P\u00df": {
    "join": false,
-   "dx": -0.5
+   "dx": -0.52
   },
   "P\u00e6": {
    "join": false,
@@ -14026,7 +14138,7 @@
   },
   "R1": {
    "join": false,
-   "dx": 0.154
+   "dx": 0.155
   },
   "R2": {
    "join": false,
@@ -14102,7 +14214,7 @@
   },
   "RF": {
    "join": false,
-   "dx": 0.248
+   "dx": 0.249
   },
   "RG": {
    "join": false,
@@ -14226,7 +14338,7 @@
   },
   "Rk": {
    "join": false,
-   "dx": -0.503
+   "dx": -0.505
   },
   "Rl": {
    "join": false,
@@ -14234,7 +14346,7 @@
   },
   "Rm": {
    "join": false,
-   "dx": -0.239
+   "dx": -0.24
   },
   "Rn": {
    "join": false,
@@ -14286,7 +14398,7 @@
   },
   "Rz": {
    "join": false,
-   "dx": -0.222
+   "dx": -0.221
   },
   "R\u00a1": {
    "join": false,
@@ -14314,7 +14426,7 @@
   },
   "R\u00df": {
    "join": false,
-   "dx": 0.516
+   "dx": 0.536
   },
   "R\u00e6": {
    "join": false,
@@ -14570,7 +14682,7 @@
   },
   "Sk": {
    "join": false,
-   "dx": -0.544,
+   "dx": -0.545,
    "lead_out": 0.3,
    "tension": 0.3,
    "score": 1.6,
@@ -14734,7 +14846,7 @@
   },
   "S\u00df": {
    "join": false,
-   "dx": -0.544,
+   "dx": -0.545,
    "lead_out": 0.3,
    "lead_in": 0.3,
    "tension": 0.6,
@@ -15000,7 +15112,7 @@
   },
   "Tk": {
    "join": false,
-   "dx": -0.765,
+   "dx": -0.766,
    "lead_out": 0.15,
    "tension": 0.3,
    "score": 1.6,
@@ -15908,7 +16020,7 @@
   },
   "W(": {
    "join": false,
-   "dx": 3.528
+   "dx": -0.172
   },
   "W)": {
    "join": false,
@@ -15944,7 +16056,7 @@
   },
   "W1": {
    "join": false,
-   "dx": 0.031
+   "dx": 0.032
   },
   "W2": {
    "join": false,
@@ -16020,7 +16132,7 @@
   },
   "WF": {
    "join": false,
-   "dx": 2.005
+   "dx": 2.006
   },
   "WG": {
    "join": false,
@@ -16144,7 +16256,7 @@
   },
   "Wk": {
    "join": false,
-   "dx": 1.714
+   "dx": 1.712
   },
   "Wl": {
    "join": false,
@@ -16152,7 +16264,7 @@
   },
   "Wm": {
    "join": false,
-   "dx": -0.782
+   "dx": -0.783
   },
   "Wn": {
    "join": false,
@@ -16204,7 +16316,7 @@
   },
   "Wz": {
    "join": false,
-   "dx": -0.765
+   "dx": -0.764
   },
   "W\u00a1": {
    "join": false,
@@ -16280,7 +16392,7 @@
   },
   "X!": {
    "join": false,
-   "dx": -0.145
+   "dx": -0.146
   },
   "X\"": {
    "join": false,
@@ -16288,19 +16400,19 @@
   },
   "X#": {
    "join": false,
-   "dx": 0.228
+   "dx": 0.227
   },
   "X$": {
    "join": false,
-   "dx": 1.061
+   "dx": 1.059
   },
   "X%": {
    "join": false,
-   "dx": -0.408
+   "dx": -0.409
   },
   "X&": {
    "join": false,
-   "dx": -0.13
+   "dx": -0.131
   },
   "X'": {
    "join": false,
@@ -16308,11 +16420,11 @@
   },
   "X(": {
    "join": false,
-   "dx": 0.449
+   "dx": 0.448
   },
   "X)": {
    "join": false,
-   "dx": -0.832
+   "dx": -0.833
   },
   "X*": {
    "join": false,
@@ -16320,71 +16432,71 @@
   },
   "X+": {
    "join": false,
-   "dx": -0.484
+   "dx": -0.485
   },
   "X,": {
    "join": false,
-   "dx": -0.214
+   "dx": -0.216
   },
   "X-": {
    "join": false,
-   "dx": -0.553
+   "dx": -0.554
   },
   "X.": {
    "join": false,
-   "dx": -0.25
+   "dx": -0.251
   },
   "X/": {
    "join": false,
-   "dx": 0.331
+   "dx": 0.33
   },
   "X0": {
    "join": false,
-   "dx": 0.334
+   "dx": 0.333
   },
   "X1": {
    "join": false,
-   "dx": 0.232
+   "dx": 0.231
   },
   "X2": {
    "join": false,
-   "dx": 0.259
+   "dx": 0.258
   },
   "X3": {
    "join": false,
-   "dx": 0.388
+   "dx": 0.387
   },
   "X4": {
    "join": false,
-   "dx": 0.236
+   "dx": 0.235
   },
   "X5": {
    "join": false,
-   "dx": -0.053
+   "dx": -0.054
   },
   "X6": {
    "join": false,
-   "dx": 0.589
+   "dx": 0.588
   },
   "X7": {
    "join": false,
-   "dx": -0.03
+   "dx": -0.032
   },
   "X8": {
    "join": false,
-   "dx": 0.417
+   "dx": 0.416
   },
   "X9": {
    "join": false,
-   "dx": 0.102
+   "dx": 0.1
   },
   "X:": {
    "join": false,
-   "dx": 0.009
+   "dx": 0.008
   },
   "X;": {
    "join": false,
-   "dx": 0.052
+   "dx": 0.05
   },
   "X=": {
    "join": false,
@@ -16392,267 +16504,267 @@
   },
   "X?": {
    "join": false,
-   "dx": 1.165
+   "dx": 1.164
   },
   "X@": {
    "join": false,
-   "dx": 0.406
+   "dx": 0.405
   },
   "XA": {
    "join": false,
-   "dx": 0.501
+   "dx": 0.5
   },
   "XB": {
    "join": false,
-   "dx": 0.3
+   "dx": 0.299
   },
   "XC": {
    "join": false,
-   "dx": 0.773
+   "dx": 0.772
   },
   "XD": {
    "join": false,
-   "dx": -0.23
+   "dx": -0.232
   },
   "XE": {
    "join": false,
-   "dx": 0.413
+   "dx": 0.412
   },
   "XF": {
    "join": false,
-   "dx": 0.326
+   "dx": 0.325
   },
   "XG": {
    "join": false,
-   "dx": 0.301
+   "dx": 0.3
   },
   "XH": {
    "join": false,
-   "dx": 1.185
+   "dx": 1.183
   },
   "XI": {
    "join": false,
-   "dx": 0.451
+   "dx": 0.45
   },
   "XJ": {
    "join": false,
-   "dx": 1.511
+   "dx": 1.51
   },
   "XK": {
    "join": false,
-   "dx": 0.3
+   "dx": 0.299
   },
   "XL": {
    "join": false,
-   "dx": -0.227
+   "dx": -0.228
   },
   "XM": {
    "join": false,
-   "dx": 0.408
+   "dx": 0.407
   },
   "XN": {
    "join": false,
-   "dx": 0.41
+   "dx": 0.408
   },
   "XO": {
    "join": false,
-   "dx": 2.332
+   "dx": 2.331
   },
   "XP": {
    "join": false,
-   "dx": 0.243
+   "dx": 0.242
   },
   "XQ": {
    "join": false,
-   "dx": 0.658
+   "dx": 0.656
   },
   "XR": {
    "join": false,
-   "dx": 0.3
+   "dx": 0.299
   },
   "XS": {
    "join": false,
-   "dx": 0.256
+   "dx": 0.255
   },
   "XT": {
    "join": false,
-   "dx": 0.205
+   "dx": 0.204
   },
   "XU": {
    "join": false,
-   "dx": 1.652
+   "dx": 1.651
   },
   "XV": {
    "join": false,
-   "dx": 0.448
+   "dx": 0.447
   },
   "XW": {
    "join": false,
-   "dx": 1.658
+   "dx": 1.657
   },
   "XX": {
    "join": false,
-   "dx": -0.453
+   "dx": -0.454
   },
   "XY": {
    "join": false,
-   "dx": 1.52
+   "dx": 1.519
   },
   "XZ": {
    "join": false,
-   "dx": 0.41
+   "dx": 0.409
   },
   "Xa": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xb": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xc": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xd": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xe": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xf": {
    "join": false,
-   "dx": 0.574
+   "dx": 0.573
   },
   "Xg": {
    "join": false,
-   "dx": 0.754
+   "dx": 0.753
   },
   "Xh": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xi": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xj": {
    "join": false,
-   "dx": 1.794
+   "dx": 1.793
   },
   "Xk": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.428
   },
   "Xl": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xm": {
    "join": false,
-   "dx": -0.161
+   "dx": -0.163
   },
   "Xn": {
    "join": false,
-   "dx": -0.146
+   "dx": -0.147
   },
   "Xo": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xp": {
    "join": false,
-   "dx": 1.029
+   "dx": 1.028
   },
   "Xq": {
    "join": false,
-   "dx": -0.066
+   "dx": -0.067
   },
   "Xr": {
    "join": false,
-   "dx": -0.169
+   "dx": -0.171
   },
   "Xs": {
    "join": false,
-   "dx": -0.2
+   "dx": -0.202
   },
   "Xt": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xu": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "Xv": {
    "join": false,
-   "dx": -0.162
+   "dx": -0.163
   },
   "Xw": {
    "join": false,
-   "dx": -0.121
+   "dx": -0.123
   },
   "Xx": {
    "join": false,
-   "dx": -0.063
+   "dx": -0.064
   },
   "Xy": {
    "join": false,
-   "dx": 0.734
+   "dx": 0.733
   },
   "Xz": {
    "join": false,
-   "dx": -0.144
+   "dx": -0.145
   },
   "X\u00a1": {
    "join": false,
-   "dx": -0.129
+   "dx": -0.13
   },
   "X\u00a3": {
    "join": false,
-   "dx": -0.137
+   "dx": -0.138
   },
   "X\u00ab": {
    "join": false,
-   "dx": 0.151
+   "dx": 0.15
   },
   "X\u00bb": {
    "join": false,
-   "dx": 0.174
+   "dx": 0.173
   },
   "X\u00bf": {
    "join": false,
-   "dx": 0.248
+   "dx": 0.246
   },
   "X\u00c6": {
    "join": false,
-   "dx": 0.5
+   "dx": 0.499
   },
   "X\u00df": {
    "join": false,
-   "dx": 0.574
+   "dx": 0.573
   },
   "X\u00e6": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "X\u0152": {
    "join": false,
-   "dx": 2.329
+   "dx": 2.328
   },
   "X\u0153": {
    "join": false,
-   "dx": -0.426
+   "dx": -0.427
   },
   "X\u2013": {
    "join": false,
-   "dx": 0.145
+   "dx": 0.144
   },
   "X\u2014": {
    "join": false,
-   "dx": 0.136
+   "dx": 0.135
   },
   "X\u2018": {
    "join": false,
@@ -16672,11 +16784,11 @@
   },
   "X\u2026": {
    "join": false,
-   "dx": -0.25
+   "dx": -0.251
   },
   "X\u20ac": {
    "join": false,
-   "dx": -0.085
+   "dx": -0.087
   },
   "Y!": {
    "join": false,
@@ -16688,7 +16800,7 @@
   },
   "Y#": {
    "join": false,
-   "dx": -0.186
+   "dx": -0.187
   },
   "Y$": {
    "join": false,
@@ -16752,7 +16864,7 @@
   },
   "Y3": {
    "join": false,
-   "dx": 1.814
+   "dx": 1.813
   },
   "Y4": {
    "join": false,
@@ -16780,7 +16892,7 @@
   },
   "Y:": {
    "join": false,
-   "dx": -0.585
+   "dx": -0.586
   },
   "Y;": {
    "join": false,
@@ -16792,7 +16904,7 @@
   },
   "Y?": {
    "join": false,
-   "dx": 2.791
+   "dx": 2.79
   },
   "Y@": {
    "join": false,
@@ -16848,7 +16960,7 @@
   },
   "YM": {
    "join": false,
-   "dx": 0.874
+   "dx": 0.873
   },
   "YN": {
    "join": false,
@@ -16868,11 +16980,11 @@
   },
   "YR": {
    "join": false,
-   "dx": 0.546
+   "dx": 0.545
   },
   "YS": {
    "join": false,
-   "dx": -0.338
+   "dx": -0.339
   },
   "YT": {
    "join": false,
@@ -16884,7 +16996,7 @@
   },
   "YV": {
    "join": false,
-   "dx": 1.874
+   "dx": 1.873
   },
   "YW": {
    "join": false,
@@ -16904,19 +17016,19 @@
   },
   "Ya": {
    "join": false,
-   "dx": -1.02
+   "dx": -1.021
   },
   "Yb": {
    "join": false,
-   "dx": -0.7
+   "dx": -0.701
   },
   "Yc": {
    "join": false,
-   "dx": -1.02
+   "dx": -1.021
   },
   "Yd": {
    "join": false,
-   "dx": -1.02
+   "dx": -1.021
   },
   "Ye": {
    "join": false,
@@ -16928,7 +17040,7 @@
   },
   "Yg": {
    "join": false,
-   "dx": -0.34
+   "dx": -0.341
   },
   "Yh": {
    "join": false,
@@ -16940,15 +17052,15 @@
   },
   "Yj": {
    "join": false,
-   "dx": -1.02
+   "dx": -1.021
   },
   "Yk": {
    "join": false,
-   "dx": -0.74
+   "dx": -0.742
   },
   "Yl": {
    "join": false,
-   "dx": -0.7
+   "dx": -0.701
   },
   "Ym": {
    "join": false,
@@ -16968,7 +17080,7 @@
   },
   "Yq": {
    "join": false,
-   "dx": -0.82
+   "dx": -0.821
   },
   "Yr": {
    "join": false,
@@ -17004,7 +17116,7 @@
   },
   "Yz": {
    "join": false,
-   "dx": -0.739
+   "dx": -0.738
   },
   "Y\u00a1": {
    "join": false,
@@ -17020,7 +17132,7 @@
   },
   "Y\u00bb": {
    "join": false,
-   "dx": -0.42
+   "dx": -0.421
   },
   "Y\u00bf": {
    "join": false,
@@ -17032,11 +17144,11 @@
   },
   "Y\u00df": {
    "join": false,
-   "dx": -0.861
+   "dx": -0.881
   },
   "Y\u00e6": {
    "join": false,
-   "dx": -1.02
+   "dx": -1.021
   },
   "Y\u0152": {
    "join": false,
@@ -17044,7 +17156,7 @@
   },
   "Y\u0153": {
    "join": false,
-   "dx": -1.02
+   "dx": -1.021
   },
   "Y\u2013": {
    "join": false,
@@ -17287,7 +17399,7 @@
   },
   "Zk": {
    "join": false,
-   "dx": -0.408,
+   "dx": -0.41,
    "lead_out": 0.15,
    "tension": 0.6,
    "score": 1.6,
@@ -17304,7 +17416,7 @@
   },
   "Zm": {
    "join": false,
-   "dx": -0.144,
+   "dx": -0.145,
    "lead_out": 0.3,
    "lead_in": 0.437,
    "tension": 0.6,
@@ -18535,7 +18647,7 @@
   },
   "d\u00bf": {
    "join": false,
-   "dx": 0.059
+   "dx": 0.06
   },
   "d\u00df": {
    "lead_out": 0.0,
@@ -18584,7 +18696,7 @@
   },
   "d\u20ac": {
    "join": false,
-   "dx": 0.666
+   "dx": 0.667
   },
   "e!": {
    "join": false,
@@ -18847,7 +18959,7 @@
   },
   "f#": {
    "join": false,
-   "dx": 1.126
+   "dx": 1.125
   },
   "f$": {
    "join": false,
@@ -18899,7 +19011,7 @@
   },
   "f0": {
    "join": false,
-   "dx": 1.692
+   "dx": 1.691
   },
   "f1": {
    "join": false,
@@ -19100,7 +19212,7 @@
   },
   "f\u00bb": {
    "join": false,
-   "dx": 1.072
+   "dx": 1.071
   },
   "f\u00bf": {
    "join": false,
@@ -19195,7 +19307,7 @@
   },
   "g)": {
    "join": false,
-   "dx": -0.462
+   "dx": -0.463
   },
   "g*": {
    "join": false,
@@ -19231,7 +19343,7 @@
   },
   "g2": {
    "join": false,
-   "dx": 0.629
+   "dx": 0.628
   },
   "g3": {
    "join": false,
@@ -19474,7 +19586,7 @@
   },
   "h1": {
    "join": false,
-   "dx": 0.962
+   "dx": 0.963
   },
   "h2": {
    "join": false,
@@ -20192,7 +20304,7 @@
   },
   "k)": {
    "join": false,
-   "dx": -0.112
+   "dx": -0.113
   },
   "k*": {
    "join": false,
@@ -20204,11 +20316,11 @@
   },
   "k,": {
    "join": false,
-   "dx": 0.505
+   "dx": 0.504
   },
   "k-": {
    "join": false,
-   "dx": 0.247
+   "dx": 0.246
   },
   "k.": {
    "join": false,
@@ -20228,7 +20340,7 @@
   },
   "k2": {
    "join": false,
-   "dx": 0.979
+   "dx": 0.978
   },
   "k3": {
    "join": false,
@@ -20236,7 +20348,7 @@
   },
   "k4": {
    "join": false,
-   "dx": 0.956
+   "dx": 0.955
   },
   "k5": {
    "join": false,
@@ -20264,7 +20376,7 @@
   },
   "k;": {
    "join": false,
-   "dx": 0.771
+   "dx": 0.77
   },
   "k=": {
    "join": false,
@@ -20351,7 +20463,7 @@
   },
   "k\u00bf": {
    "join": false,
-   "dx": 0.027
+   "dx": 0.026
   },
   "k\u00df": {
    "lead_out": 0.6,
@@ -20398,7 +20510,7 @@
   },
   "k\u20ac": {
    "join": false,
-   "dx": 0.634
+   "dx": 0.633
   },
   "l!": {
    "join": false,
@@ -20680,7 +20792,7 @@
   },
   "m#": {
    "join": false,
-   "dx": 0.93
+   "dx": 0.929
   },
   "m$": {
    "join": false,
@@ -20712,7 +20824,7 @@
   },
   "m+": {
    "join": false,
-   "dx": 0.218
+   "dx": 0.217
   },
   "m,": {
    "join": false,
@@ -20724,7 +20836,7 @@
   },
   "m.": {
    "join": false,
-   "dx": 0.452
+   "dx": 0.451
   },
   "m/": {
    "join": false,
@@ -20732,7 +20844,7 @@
   },
   "m0": {
    "join": false,
-   "dx": 1.036
+   "dx": 1.035
   },
   "m1": {
    "join": false,
@@ -20744,7 +20856,7 @@
   },
   "m3": {
    "join": false,
-   "dx": 0.61
+   "dx": 0.609
   },
   "m4": {
    "join": false,
@@ -20764,7 +20876,7 @@
   },
   "m8": {
    "join": false,
-   "dx": 1.119
+   "dx": 1.118
   },
   "m9": {
    "join": false,
@@ -20772,7 +20884,7 @@
   },
   "m:": {
    "join": false,
-   "dx": 0.711
+   "dx": 0.71
   },
   "m;": {
    "join": false,
@@ -20784,7 +20896,7 @@
   },
   "m?": {
    "join": false,
-   "dx": 0.887
+   "dx": 0.886
   },
   "m@": {
    "join": false,
@@ -20853,7 +20965,7 @@
   },
   "m\u00a1": {
    "join": false,
-   "dx": 0.073
+   "dx": 0.072
   },
   "m\u00a3": {
    "join": false,
@@ -20861,11 +20973,11 @@
   },
   "m\u00ab": {
    "join": false,
-   "dx": 0.853
+   "dx": 0.852
   },
   "m\u00bb": {
    "join": false,
-   "dx": 0.876
+   "dx": 0.875
   },
   "m\u00bf": {
    "join": false,
@@ -20889,7 +21001,7 @@
   },
   "m\u2013": {
    "join": false,
-   "dx": 0.847
+   "dx": 0.846
   },
   "m\u2014": {
    "join": false,
@@ -20913,7 +21025,7 @@
   },
   "m\u2026": {
    "join": false,
-   "dx": 0.452
+   "dx": 0.451
   },
   "m\u20ac": {
    "join": false,
@@ -20921,7 +21033,7 @@
   },
   "n!": {
    "join": false,
-   "dx": 0.556
+   "dx": 0.557
   },
   "n\"": {
    "join": false,
@@ -20937,11 +21049,11 @@
   },
   "n%": {
    "join": false,
-   "dx": 0.293
+   "dx": 0.294
   },
   "n&": {
    "join": false,
-   "dx": 0.571
+   "dx": 0.572
   },
   "n'": {
    "join": false,
@@ -20949,7 +21061,7 @@
   },
   "n(": {
    "join": false,
-   "dx": 1.15
+   "dx": 1.151
   },
   "n)": {
    "join": false,
@@ -20961,7 +21073,7 @@
   },
   "n+": {
    "join": false,
-   "dx": 0.217
+   "dx": 0.218
   },
   "n,": {
    "join": false,
@@ -20973,11 +21085,11 @@
   },
   "n.": {
    "join": false,
-   "dx": 0.451
+   "dx": 0.452
   },
   "n/": {
    "join": false,
-   "dx": 1.032
+   "dx": 1.033
   },
   "n0": {
    "join": false,
@@ -20993,7 +21105,7 @@
   },
   "n3": {
    "join": false,
-   "dx": 0.609
+   "dx": 0.61
   },
   "n4": {
    "join": false,
@@ -21009,19 +21121,19 @@
   },
   "n7": {
    "join": false,
-   "dx": 0.351
+   "dx": 0.352
   },
   "n8": {
    "join": false,
-   "dx": 1.118
+   "dx": 1.119
   },
   "n9": {
    "join": false,
-   "dx": 0.263
+   "dx": 0.264
   },
   "n:": {
    "join": false,
-   "dx": 0.71
+   "dx": 0.711
   },
   "n;": {
    "join": false,
@@ -21033,11 +21145,11 @@
   },
   "n?": {
    "join": false,
-   "dx": 0.886
+   "dx": 0.887
   },
   "n@": {
    "join": false,
-   "dx": 1.107
+   "dx": 1.108
   },
   "na": {
    "lead_out": 0.0,
@@ -21102,15 +21214,15 @@
   },
   "n\u00a1": {
    "join": false,
-   "dx": 0.072
+   "dx": 0.073
   },
   "n\u00a3": {
    "join": false,
-   "dx": 0.624
+   "dx": 0.625
   },
   "n\u00ab": {
    "join": false,
-   "dx": 0.852
+   "dx": 0.853
   },
   "n\u00bb": {
    "join": false,
@@ -21138,11 +21250,11 @@
   },
   "n\u2013": {
    "join": false,
-   "dx": 0.846
+   "dx": 0.847
   },
   "n\u2014": {
    "join": false,
-   "dx": 0.837
+   "dx": 0.838
   },
   "n\u2018": {
    "join": false,
@@ -21162,7 +21274,7 @@
   },
   "n\u2026": {
    "join": false,
-   "dx": 0.451
+   "dx": 0.452
   },
   "n\u20ac": {
    "join": false,
@@ -21437,7 +21549,7 @@
   },
   "p#": {
    "join": false,
-   "dx": 1.075
+   "dx": 1.074
   },
   "p$": {
    "join": false,
@@ -21489,7 +21601,7 @@
   },
   "p0": {
    "join": false,
-   "dx": 1.181
+   "dx": 1.18
   },
   "p1": {
    "join": false,
@@ -21668,7 +21780,7 @@
   },
   "p\u00bb": {
    "join": false,
-   "dx": 1.021
+   "dx": 1.02
   },
   "p\u00bf": {
    "join": false,
@@ -22380,7 +22492,7 @@
   },
   "s1": {
    "join": false,
-   "dx": 0.817
+   "dx": 0.818
   },
   "s2": {
    "join": false,
@@ -22823,7 +22935,7 @@
   },
   "u#": {
    "join": false,
-   "dx": 1.006
+   "dx": 1.005
   },
   "u$": {
    "join": false,
@@ -22875,7 +22987,7 @@
   },
   "u0": {
    "join": false,
-   "dx": 1.112
+   "dx": 1.111
   },
   "u1": {
    "join": false,
@@ -22887,7 +22999,7 @@
   },
   "u3": {
    "join": false,
-   "dx": 0.726
+   "dx": 0.725
   },
   "u4": {
    "join": false,
@@ -22915,7 +23027,7 @@
   },
   "u:": {
    "join": false,
-   "dx": 0.787
+   "dx": 0.786
   },
   "u;": {
    "join": false,
@@ -22927,7 +23039,7 @@
   },
   "u?": {
    "join": false,
-   "dx": 0.963
+   "dx": 0.962
   },
   "u@": {
    "join": false,
@@ -23036,7 +23148,7 @@
   },
   "u\u00bb": {
    "join": false,
-   "dx": 0.952
+   "dx": 0.951
   },
   "u\u00bf": {
    "join": false,
@@ -24001,7 +24113,7 @@
   },
   "y1": {
    "join": false,
-   "dx": 0.91
+   "dx": 0.911
   },
   "y2": {
    "join": false,
@@ -24226,7 +24338,7 @@
   },
   "z+": {
    "join": false,
-   "dx": 0.219
+   "dx": 0.22
   },
   "z,": {
    "join": false,
@@ -24242,7 +24354,7 @@
   },
   "z/": {
    "join": false,
-   "dx": 1.034
+   "dx": 1.035
   },
   "z0": {
    "join": false,
@@ -24278,7 +24390,7 @@
   },
   "z8": {
    "join": false,
-   "dx": 1.12
+   "dx": 1.121
   },
   "z9": {
    "join": false,
@@ -24302,7 +24414,7 @@
   },
   "z@": {
    "join": false,
-   "dx": 1.109
+   "dx": 1.11
   },
   "za": {
    "lead_out": 0.0,
@@ -24382,11 +24494,11 @@
   },
   "z\u00a3": {
    "join": false,
-   "dx": 0.706
+   "dx": 0.707
   },
   "z\u00ab": {
    "join": false,
-   "dx": 0.854
+   "dx": 0.855
   },
   "z\u00bb": {
    "join": false,
@@ -24411,11 +24523,11 @@
   },
   "z\u2013": {
    "join": false,
-   "dx": 0.848
+   "dx": 0.849
   },
   "z\u2014": {
    "join": false,
-   "dx": 0.839
+   "dx": 0.84
   },
   "z\u2018": {
    "join": false,
@@ -24471,7 +24583,7 @@
   },
   "\u00a1H": {
    "join": false,
-   "dx": 0.271
+   "dx": 0.27
   },
   "\u00a1I": {
    "join": false,
@@ -24587,7 +24699,7 @@
   },
   "\u00a1k": {
    "join": false,
-   "dx": -0.068
+   "dx": -0.069
   },
   "\u00a1l": {
    "join": false,
@@ -24595,7 +24707,7 @@
   },
   "\u00a1m": {
    "join": false,
-   "dx": 0.197
+   "dx": 0.196
   },
   "\u00a1n": {
    "join": false,
@@ -24607,7 +24719,7 @@
   },
   "\u00a1p": {
    "join": false,
-   "dx": 0.267
+   "dx": 0.268
   },
   "\u00a1q": {
    "join": false,
@@ -24691,7 +24803,7 @@
   },
   "\u00a3F": {
    "join": false,
-   "dx": 0.083
+   "dx": 0.084
   },
   "\u00a3G": {
    "join": false,
@@ -24815,7 +24927,7 @@
   },
   "\u00a3k": {
    "join": false,
-   "dx": -0.416
+   "dx": -0.418
   },
   "\u00a3l": {
    "join": false,
@@ -24823,7 +24935,7 @@
   },
   "\u00a3m": {
    "join": false,
-   "dx": -0.152
+   "dx": -0.153
   },
   "\u00a3n": {
    "join": false,
@@ -24875,7 +24987,7 @@
   },
   "\u00a3z": {
    "join": false,
-   "dx": -0.135
+   "dx": -0.134
   },
   "\u00a3\u00c6": {
    "join": false,
@@ -25043,7 +25155,7 @@
   },
   "\u00abk": {
    "join": false,
-   "dx": -0.255
+   "dx": -0.256
   },
   "\u00abl": {
    "join": false,
@@ -25147,7 +25259,7 @@
   },
   "\u00bbF": {
    "join": false,
-   "dx": 0.258
+   "dx": 0.259
   },
   "\u00bbG": {
    "join": false,
@@ -25155,7 +25267,7 @@
   },
   "\u00bbH": {
    "join": false,
-   "dx": 0.097
+   "dx": 0.096
   },
   "\u00bbI": {
    "join": false,
@@ -25271,7 +25383,7 @@
   },
   "\u00bbk": {
    "join": false,
-   "dx": -0.242
+   "dx": -0.243
   },
   "\u00bbl": {
    "join": false,
@@ -25279,7 +25391,7 @@
   },
   "\u00bbm": {
    "join": false,
-   "dx": 0.023
+   "dx": 0.022
   },
   "\u00bbn": {
    "join": false,
@@ -25291,7 +25403,7 @@
   },
   "\u00bbp": {
    "join": false,
-   "dx": 0.093
+   "dx": 0.094
   },
   "\u00bbq": {
    "join": false,
@@ -25499,7 +25611,7 @@
   },
   "\u00bfk": {
    "join": false,
-   "dx": 0.013
+   "dx": 0.012
   },
   "\u00bfl": {
    "join": false,
@@ -25511,7 +25623,7 @@
   },
   "\u00bfn": {
    "join": false,
-   "dx": 0.292
+   "dx": 0.293
   },
   "\u00bfo": {
    "join": false,
@@ -25591,7 +25703,7 @@
   },
   "\u00c6#": {
    "join": false,
-   "dx": 0.151
+   "dx": 0.15
   },
   "\u00c6$": {
    "join": false,
@@ -25643,7 +25755,7 @@
   },
   "\u00c60": {
    "join": false,
-   "dx": 0.257
+   "dx": 0.256
   },
   "\u00c61": {
    "join": false,
@@ -25663,11 +25775,11 @@
   },
   "\u00c65": {
    "join": false,
-   "dx": -0.13
+   "dx": -0.131
   },
   "\u00c66": {
    "join": false,
-   "dx": 0.512
+   "dx": 0.511
   },
   "\u00c67": {
    "join": false,
@@ -25727,11 +25839,11 @@
   },
   "\u00c6G": {
    "join": false,
-   "dx": 0.184
+   "dx": 0.183
   },
   "\u00c6H": {
    "join": false,
-   "dx": 1.007
+   "dx": 1.006
   },
   "\u00c6I": {
    "join": false,
@@ -25779,7 +25891,7 @@
   },
   "\u00c6T": {
    "join": false,
-   "dx": 0.128
+   "dx": 0.127
   },
   "\u00c6U": {
    "join": false,
@@ -25791,7 +25903,7 @@
   },
   "\u00c6W": {
    "join": false,
-   "dx": 1.261
+   "dx": 1.26
   },
   "\u00c6X": {
    "join": false,
@@ -25807,7 +25919,7 @@
   },
   "\u00c6a": {
    "join": false,
-   "dx": -0.503
+   "dx": -0.504
   },
   "\u00c6b": {
    "join": false,
@@ -25815,7 +25927,7 @@
   },
   "\u00c6c": {
    "join": false,
-   "dx": -0.503
+   "dx": -0.504
   },
   "\u00c6d": {
    "join": false,
@@ -25823,7 +25935,7 @@
   },
   "\u00c6e": {
    "join": false,
-   "dx": -0.503
+   "dx": -0.504
   },
   "\u00c6f": {
    "join": false,
@@ -25847,7 +25959,7 @@
   },
   "\u00c6k": {
    "join": false,
-   "dx": -0.503
+   "dx": -0.505
   },
   "\u00c6l": {
    "join": false,
@@ -25855,7 +25967,7 @@
   },
   "\u00c6m": {
    "join": false,
-   "dx": -0.239
+   "dx": -0.24
   },
   "\u00c6n": {
    "join": false,
@@ -25883,7 +25995,7 @@
   },
   "\u00c6t": {
    "join": false,
-   "dx": -0.503
+   "dx": -0.504
   },
   "\u00c6u": {
    "join": false,
@@ -25903,11 +26015,11 @@
   },
   "\u00c6y": {
    "join": false,
-   "dx": -0.203
+   "dx": -0.204
   },
   "\u00c6z": {
    "join": false,
-   "dx": -0.222
+   "dx": -0.221
   },
   "\u00c6\u00a1": {
    "join": false,
@@ -25923,7 +26035,7 @@
   },
   "\u00c6\u00bb": {
    "join": false,
-   "dx": 0.097
+   "dx": 0.096
   },
   "\u00c6\u00bf": {
    "join": false,
@@ -26721,7 +26833,7 @@
   },
   "\u0152f": {
    "join": false,
-   "dx": -0.528
+   "dx": -0.527
   },
   "\u0152g": {
    "join": false,
@@ -26741,7 +26853,7 @@
   },
   "\u0152k": {
    "join": false,
-   "dx": -0.527
+   "dx": -0.528
   },
   "\u0152l": {
    "join": false,
@@ -26941,7 +27053,7 @@
   },
   "\u01531": {
    "join": false,
-   "dx": 1.01
+   "dx": 1.011
   },
   "\u01532": {
    "join": false,
@@ -27232,7 +27344,7 @@
   },
   "\u2013Y": {
    "join": false,
-   "dx": 0.179
+   "dx": 0.18
   },
   "\u2013Z": {
    "join": false,
@@ -27280,7 +27392,7 @@
   },
   "\u2013k": {
    "join": false,
-   "dx": -0.094
+   "dx": -0.095
   },
   "\u2013l": {
    "join": false,
@@ -27344,7 +27456,7 @@
   },
   "\u2013\u00c6": {
    "join": false,
-   "dx": 0.579
+   "dx": 0.58
   },
   "\u2013\u00df": {
    "join": false,
@@ -27508,7 +27620,7 @@
   },
   "\u2014k": {
    "join": false,
-   "dx": -0.435
+   "dx": -0.437
   },
   "\u2014l": {
    "join": false,
@@ -27568,7 +27680,7 @@
   },
   "\u2014z": {
    "join": false,
-   "dx": 0.006
+   "dx": 0.007
   },
   "\u2014\u00c6": {
    "join": false,
@@ -28524,7 +28636,7 @@
   },
   "\u2026F": {
    "join": false,
-   "dx": 0.549
+   "dx": 0.55
   },
   "\u2026G": {
    "join": false,
@@ -28648,7 +28760,7 @@
   },
   "\u2026k": {
    "join": false,
-   "dx": 0.05
+   "dx": 0.048
   },
   "\u2026l": {
    "join": false,
@@ -28656,7 +28768,7 @@
   },
   "\u2026m": {
    "join": false,
-   "dx": 0.314
+   "dx": 0.313
   },
   "\u2026n": {
    "join": false,
@@ -28708,7 +28820,7 @@
   },
   "\u2026z": {
    "join": false,
-   "dx": 0.331
+   "dx": 0.332
   },
   "\u2026\u00c6": {
    "join": false,
@@ -28828,7 +28940,7 @@
   },
   "\u20acY": {
    "join": false,
-   "dx": 0.933
+   "dx": 0.934
   },
   "\u20acZ": {
    "join": false,
@@ -28876,7 +28988,7 @@
   },
   "\u20ack": {
    "join": false,
-   "dx": -0.32
+   "dx": -0.321
   },
   "\u20acl": {
    "join": false,
@@ -28940,11 +29052,11 @@
   },
   "\u20ac\u00c6": {
    "join": false,
-   "dx": 0.353
+   "dx": 0.354
   },
   "\u20ac\u00df": {
    "join": false,
-   "dx": -0.32
+   "dx": -0.321
   },
   "\u20ac\u00e6": {
    "join": false,

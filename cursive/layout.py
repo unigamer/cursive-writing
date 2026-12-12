@@ -8,7 +8,7 @@ import numpy as np
 
 from . import geometry as g
 from .glyph import Style
-from .join import PlacedGlyph, Word, assemble_word
+from .join import PlacedGlyph, Word, assemble_word, cut_end, cut_start, pair_params
 from .variation import Variation
 
 
@@ -94,17 +94,75 @@ def body_extent(paths, slant: float) -> tuple[float, float]:
     return float(x.min()), float(x.max())
 
 
+def mark_x(pts: np.ndarray, slant: float) -> np.ndarray:
+    """Where marks above the letters (quotes, apostrophes) stand, slant removed
+    only up to the x-height: they sit upright over the gap below them, not
+    out along the slant line (which would put a closing quote back over its
+    own word, and an apostrophe over the next letter)."""
+    return pts[:, 0] - slant * np.clip(pts[:, 1], 0.0, 1.0)
+
+
+def word_extent(word: Word, slant: float) -> tuple[float, float]:
+    """body_extent, widened to take in all of any punctuation's ink: quote
+    marks sit above the x-height band, and without them a quote crowded the
+    word beside it (it's"quite"café)."""
+    lo, hi = body_extent(word.paths, slant)
+    punct = [p for p, kind, i in word.pieces if kind != "conn" and not word.keys[i].isalnum()]
+    if punct:
+        x = mark_x(np.vstack(punct), slant)
+        lo, hi = min(lo, float(x.min())), max(hi, float(x.max()))
+    return lo, hi
+
+
+# An apostrophe between two letters that join (don't, we'll) does not break
+# the word: the letters join as usual, a little further apart, and the
+# apostrophe is drawn afterwards above the join, like an i-dot. Between
+# letters that do not join (O'Brien) it keeps its own place.
+APOSTROPHES = ("'", "\u2019")
+APOSTROPHE_GAP = 0.25  # extra room (x-heights) between the letters either side
+
+
+def over_join(strokes: list[np.ndarray], left: PlacedGlyph, right: PlacedGlyph, slant: float) -> list[np.ndarray]:
+    """The apostrophe's strokes moved sideways to stand over the middle of
+    the gap between the bodies of the letters either side (hairlines left
+    out, slant removed)."""
+    a = body_extent([cut_end(left.main, left.glyph.lead_out)], slant)[1]
+    b = body_extent([cut_start(right.main, right.glyph.lead_in)], slant)[0]
+    x = mark_x(np.vstack(strokes), slant)
+    dx = (a + b) / 2 - (float(x.min()) + float(x.max())) / 2
+    return [s + np.array([dx, 0.0]) for s in strokes]
+
+
 def place_word(text: str, style: Style, var: Variation, overrides: dict | None = None) -> tuple[Word, float]:
     """Return the joined word and its advance width (cursor movement).
 
     `overrides` maps a character to a Glyph to use instead of the style's own
     (the editor's live preview).
     """
-    placed = []
+    placed: list[PlacedGlyph] = []
     x = 0.0
     # positions ignore trailing/leading punctuation: "word," still ends in 'd'
     letters = [i for i, c in enumerate(text) if c.isalpha()]
     first, last = (letters[0], letters[-1]) if letters else (-1, -1)
+    apostrophe = None  # (glyph, m, off, dadv) of an apostrophe waiting for the letter after it
+
+    def put(gl, m, off, dadv, warp, flourish):
+        nonlocal x
+        if placed:  # per-pair spacing adjustment from the optimised pair table
+            pair = style.pairs.get(placed[-1].glyph.key + gl.key)
+            if pair and pair.get("dx"):
+                x += float(pair["dx"])
+        o = np.array([x, 0.0]) + off
+        shape = warp or (lambda p: p)
+        placed.append(PlacedGlyph(
+            glyph=gl,
+            main=shape(gl.main.points) @ m.T + o,
+            deferred=[shape(s.points) @ m.T + o for s in gl.deferred],
+            x=x,
+            flourish=flourish,
+        ))
+        x += gl.advance * m[0, 0] + style.tracking + dadv
+
     for i, ch in enumerate(text):
         pos = "isol" if first == last == i else "init" if i == first else "fina" if i == last else "medi"
         options = [overrides[ch]] if overrides and ch in overrides else style.options(ch, pos)
@@ -116,26 +174,25 @@ def place_word(text: str, style: Style, var: Variation, overrides: dict | None =
         gl = var.choose(options, avoid=placed[-1].glyph if var.repeat else None)
         m, off, dadv = var.glyph_transform()
         warp = var.loop_warp(gl.main.points, style.glyph_slant) if ch.islower() else None
-        o = np.array([x, 0.0]) + off
-
-        def tf(p, m=m, o=o):
-            return p @ m.T + o
-
-        if placed:  # per-pair spacing adjustment from the optimised pair table
-            pair = style.pairs.get(placed[-1].glyph.key + gl.key)
-            if pair and pair.get("dx"):
-                x += float(pair["dx"])
-                shifted = np.array([x, 0.0]) + off
-                tf = lambda p, m=m, o=shifted: p @ m.T + o  # noqa: E731
-        shape = warp or (lambda p: p)
-        placed.append(PlacedGlyph(
-            glyph=gl,
-            main=tf(shape(gl.main.points)),
-            deferred=[tf(shape(s.points)) for s in gl.deferred],
-            x=x,
-            flourish=var.flourish() if i == last == len(text) - 1 and ch.islower() else 0.0,
-        ))
-        x += gl.advance * m[0, 0] + style.tracking + dadv
+        if (ch in APOSTROPHES and placed and placed[-1].glyph.key.isalpha()
+                and i + 1 < len(text) and text[i + 1].isalpha()):
+            apostrophe = (gl, m, off, dadv)
+            continue
+        mark = None
+        if apostrophe is not None:
+            agl, am, aoff, adadv = apostrophe
+            apostrophe = None
+            if pair_params(style, placed[-1].glyph, gl)["join"]:
+                o = np.array([x, 0.0]) + aoff
+                mark = [s.points @ am.T + o for s in agl.strokes]
+                x += APOSTROPHE_GAP
+            else:  # letters that do not join (O'Brien) keep the apostrophe between them
+                put(agl, am, aoff, adadv, None, 0.0)
+        put(gl, m, off, dadv, warp, var.flourish() if i == last == len(text) - 1 and ch.islower() else 0.0)
+        if mark is not None:
+            placed[-2].marks.extend(over_join(mark, placed[-2], placed[-1], style.glyph_slant))
+    if apostrophe is not None:  # the letter after it had no glyph
+        put(*apostrophe, None, 0.0)
     return assemble_word(placed, style), x
 
 
@@ -146,12 +203,18 @@ def layout(text: str, style: Style, width: float | None = None, seed: int | None
     Explicit newlines start new lines; blank lines leave a gap.
     """
     var = Variation(style.variation, seed, amount)
+    shear = np.tan(np.radians(style.slant))
     lines: list[Line] = []
     y = 0.0
     for para in text.split("\n"):
         # word, body extent, ink, gap (typed spaces before it), push
         cur: list[tuple[Word, tuple[float, float], np.ndarray, float, float]] = []
         cur_w = 0.0
+        # the line's final ink (slanted) from its left edge: a line breaks when
+        # it would not fit, ink and all, so ascenders leaning past the last
+        # word's body, swashes and t-bars stay inside the margins. Ink reaching
+        # left of the line counts too: it is moved right onto the margin below.
+        ink_lo, ink_hi = 0.0, 0.0
         lead = 0.0  # indent of the line being built (leading spaces of the paragraph)
         first_line = True
 
@@ -177,26 +240,34 @@ def layout(text: str, style: Style, width: float | None = None, seed: int | None
                 continue  # nothing drawn: its spaces carry over to the next word
             gap = style.word_space * spaces
             spaces = 0
-            lo, hi = body_extent(word.paths, style.glyph_slant)
+            lo, hi = word_extent(word, style.glyph_slant)
             ink = np.vstack([g.resample(p, 0.03) if len(p) > 1 else p for p in word.paths])
+            # the word's slanted ink, measured from its body's left edge
+            pts = np.vstack(word.paths)
+            xs = pts[:, 0] + pts[:, 1] * shear
+            reach_lo, reach_hi = float(xs.min()) - lo, float(xs.max()) - lo
             if not cur and first_line:
                 lead = gap
                 cur_w = lead
             push = word_push(style, cur[-1], ink, lo, gap) if cur else 0.0
             add = (hi - lo) if not cur else gap + push + (hi - lo)
-            if width is not None and cur and cur_w + add > width:
+            start = cur_w + (gap + push if cur else 0.0)
+            new_lo = min(ink_lo, start + reach_lo) if cur else start + reach_lo
+            new_hi = max(ink_hi, start + reach_hi) if cur else start + reach_hi
+            if width is not None and cur and new_hi - min(0.0, new_lo) > width:
                 flush()
                 push = 0.0
                 add = hi - lo
+                new_lo, new_hi = reach_lo, reach_hi
             cur.append((word, (lo, hi), ink, gap, push))
             cur_w += add
+            ink_lo, ink_hi = new_lo, new_hi
         flush()
 
     # slant, smooth per-line wobble (never breaks joins), then alignment on the
     # final ink: slant and swashes reach past the advance width, so aligning on
     # `ln.width` would push centred and right-aligned text off to the right.
     # `ln.width` keeps meaning the line's advance width; only the paths move.
-    shear = np.tan(np.radians(style.slant))
     for ln in lines:
         field = var.line_field()
         out = []

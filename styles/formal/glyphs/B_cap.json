@@ -744,6 +744,7 @@
  "lead_in": 0.0,
  "lead_out": 1.6469,
  "entry": "high",
- "exit": "low",
- "source": "GreatVibes-Regular.ttf"
+ "exit": "none",
+ "source": "GreatVibes-Regular.ttf",
+ "edited": true
 }

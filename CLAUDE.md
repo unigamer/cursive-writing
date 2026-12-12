@@ -15,7 +15,7 @@ python3 -m http.server -d web 8000              # serve the web page (won't work
 .venv/bin/python -m cursive.cli "Hello" --style copperplate -o out.svg --png out.png
 ```
 
-Style tuning tools: `tools/editor.py` (glyph editor, port 8765), `tools/compose_glyphs.py` (accented letters), `tools/sheets.py`, `tools/audit.py`, `tools/pairs.py optimise|stats|sheet|kern`, `tools/review.py`, `tools/legibility.py`.
+Style tuning tools: `tools/editor.py` (glyph editor, port 8765), `tools/compose_glyphs.py` (accented letters), `tools/sheets.py`, `tools/audit.py`, `tools/despur.py`, `tools/pairs.py optimise|stats|sheet|kern`, `tools/review.py`, `tools/legibility.py`.
 
 ## Releasing
 

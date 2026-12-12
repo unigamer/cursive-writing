@@ -10,6 +10,8 @@ import * as g from "./geometry.js";
 import { cutEnd, cutStart } from "./join.js";
 
 export const isAlpha = (c) => /^\p{L}$/u.test(c);
+// Python's str.isalnum() for one character
+export const isAlnum = (c) => /^[\p{L}\p{N}]$/u.test(c);
 export const isLower = (c) => c !== c.toUpperCase() && c === c.toLowerCase();
 export const isUpper = (c) => c !== c.toLowerCase() && c === c.toUpperCase();
 // Python's str.isspace()

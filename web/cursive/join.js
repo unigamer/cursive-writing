@@ -267,7 +267,8 @@ export function trimFinalTail(stroke, leadOut) {
 
 /**
  * Join placed glyphs (already positioned) into pen paths.
- * placed: [{glyph, main, deferred, x, flourish}]
+ * placed: [{glyph, main, deferred, x, flourish, marks}]; marks (optional) are
+ * apostrophes inside the word, drawn after it like a dot
  */
 const barOnly = (pg) => pg.glyph.key === "t" && pg.deferred.length === 1 && pg.deferred[0].length > 1;
 
@@ -294,13 +295,14 @@ export function deferredStrokes(placed, joins) {
       continue;
     }
     for (const d of placed[i].deferred) out.push([i, d]);
+    for (const d of placed[i].marks ?? []) out.push([i, d]);
     i++;
   }
   return out;
 }
 
 export function assembleWord(placed, style) {
-  const w = { paths: [], joins: [], width: 0.0, glyph_x: [], pieces: [] };
+  const w = { paths: [], joins: [], width: 0.0, glyph_x: [], pieces: [], keys: placed.map((pg) => pg.glyph.key) };
   if (!placed.length) return w;
   const params = [];
   for (let i = 0; i + 1 < placed.length; i++) params.push(pairParams(style, placed[i].glyph, placed[i + 1].glyph));
@@ -319,11 +321,13 @@ export function assembleWord(placed, style) {
     let arrive = "auto";
     if (joinedIn) [stroke, arrive] = entryStroke(stroke, pg.glyph, placed[i - 1].glyph, prmIn, style.glyph_slant);
     if (joinsOut) stroke = cutEnd(stroke, prmOut.lead_out);
-    else if (i === placed.length - 1 && pg.glyph.final_trim > 0) stroke = cutEnd(stroke, pg.glyph.final_trim);
-    else if (i === lastLetter) {
+    // tidy word-final tail, also before trailing punctuation ("Thank,")
+    else if (i === lastLetter && pg.glyph.final_trim > 0) stroke = cutEnd(stroke, pg.glyph.final_trim);
+    else if (i === lastLetter && pg.glyph.exit !== "none") {
+      // a letter with no exit (a closed word-final o, a capital O or V) has no
+      // hairline to trim or carry on: its lead_out, if any, is part of the letter
       stroke = trimFinalTail(stroke, pg.glyph.lead_out);
-      // a letter with no exit (a closed word-final o) has no hairline to carry on
-      if (pg.flourish > 0 && pg.glyph.exit !== "none") stroke = flourishClearOfMarks(stroke, pg);
+      if (pg.flourish > 0) stroke = flourishClearOfMarks(stroke, pg);
     }
     if (joinedIn && current !== null) {
       const bridge = connector(current, stroke, prmIn.tension, style.glyph_slant, arrive);
@@ -342,7 +346,7 @@ export function assembleWord(placed, style) {
   let later = deferredStrokes(placed, w.joins);
   const isMark = later.map(([i, d]) => {
     const m = markStrokes(placed[i].glyph);
-    return placed[i].deferred.some((s, k) => s === d && m[k]);
+    return placed[i].deferred.some((s, k) => s === d && m[k]) || (placed[i].marks ?? []).some((s) => s === d);
   });
   if (isMark.some(Boolean)) {
     const ink = [...w.paths.flatMap(sample), ...later.filter((_, k) => !isMark[k]).flatMap(([, d]) => sample(d))];

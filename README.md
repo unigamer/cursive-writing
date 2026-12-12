@@ -213,10 +213,11 @@ How it stays identical to Python:
    - Doubled letters (ll, ee, ss) never come out as copies of each other. The second never reuses the first's alternate, and its size, width, slant and loop draws are kept at least `repeat_apart` standard deviations (default 1) from the first's.
    - Plus a smooth displacement field applied to whole lines after joining. It wobbles the line without ever breaking a join.
 4. **Layout** (`cursive/layout.py`)
-   - Word gaps are measured on the ink in the x-height band, with the slant removed, so descender loops and t-bars don't distort spacing.
+   - Word gaps are measured on the ink in the x-height band, with the slant removed, so descender loops and t-bars don't distort spacing. Punctuation counts in full: quote marks sit above the band, and without them a quote crowded the word beside it (`it's"quite"café`). Marks above the letters are taken to stand upright over the gap below them, not out along the slant.
+   - An apostrophe between two letters that join (`don't`, `we'll`) does not break the word. The letters join, a quarter x-height further apart, and the apostrophe is drawn after the word above the join, kept clear of the ink like an i-dot. Between letters that do not join (`O'Brien`) it keeps its own place.
    - Then the actual ink is checked, flourishes and hairlines included. If any part of a word comes closer to the previous word than the style's `word_clear` (default 0.9 × the letter gap), the word moves right, by at most 1.2 x-heights so spacing stays even. Closer than a letter gap, two words read as one: flowing's exit hairlines and capital lead-ins used to do this ("PaulKevin").
    - Words never touch. A big swash that is still within 0.3 x-heights after that (Spencerian W or J reaching back over the previous word) is pushed further, up to 4 x-heights.
-   - Line breaks count these pushes, so a line never runs past the page width.
+   - Line breaks count these pushes and the line's whole slanted ink (ascenders leaning past the last word, swashes, t-bars, ink that will be moved in from the left margin), so a line never runs past the page width. Only a single word wider than the line can.
    - Every space counts: two spaces leave twice the word gap, and spaces at the start of a paragraph indent its first line. Trailing spaces, and spaces where a line wraps, take no room. A tab counts as one space.
    - Lines wrap to the page width.
 5. **Even spacing** (`cursive/spacing.py`, `"even_spacing"` in `style.json`)
@@ -276,7 +277,10 @@ python tools/sheets.py glyphs  copperplate -o glyphs.png [--chars ABC | --all]  
 python tools/sheets.py bigrams copperplate -o bigrams.png       # all 26x26 lowercase joins
 python tools/sheets.py word    copperplate hello block -o w.png # letters blue/green, connectors red
 python tools/audit.py [style ...]                               # flags suspicious pen paths
+python tools/despur.py [style ...] [--dry-run]                  # cut skeleton barbs at stroke crossings
 ```
+
+`tools/despur.py` finds the short out-and-back barbs that skeletonizing leaves where strokes cross (`cursive/despur.py`; extraction runs the same pass) and cuts them out of each glyph, edited ones included. It moves `lead_in`, `lead_out`, `final_trim` and the matching `pairs.json` entries along with the shortened stroke. Re-run `tools/compose_glyphs.py` afterwards.
 
 ### Optimising every letter pair
 

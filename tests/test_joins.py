@@ -401,3 +401,162 @@ def test_spencerian_word_final_o_ends_closed(text, seed):
     word, _ = place_word(text, st, Variation(st.variation, seed, 1.0))
     last = [p for p, kind, i in word.pieces if kind == "glyph" and i == len(text) - 1][0]
     assert np.min(np.linalg.norm(last[:-5] - last[-1], axis=1)) < 0.06
+
+
+# ------------------------------------------- letters keep their own strokes
+
+CLOSE = 0.1  # a stroke ending this near its own earlier ink closes a bowl or loop
+FINIAL = 0.7  # longest cut a join may take from a stroke that closes back on itself
+
+
+def _letters(style):
+    """(char, glyph) for every letter glyph: alternates and positional forms too."""
+    for ch, variants in style.glyphs.items():
+        if ch.isalpha():
+            yield from ((ch, gl) for gl in variants)
+    for (ch, _), variants in style.forms.items():
+        yield from ((ch, gl) for gl in variants)
+
+
+def _ends_on_itself(p, before):
+    """Does stroke `p` end back on ink it drew before arc length `before`
+    (the waist of a B, the start of an O)?"""
+    q = g.resample(p, 0.01)
+    early = q[g.arc_lengths(q) < before]
+    return len(early) > 0 and float(np.min(np.linalg.norm(early - q[-1], axis=1))) < CLOSE
+
+
+def _drawn_alone(style, gl):
+    """The letter's main stroke as drawn when it is a whole word by itself."""
+    from cursive.join import PlacedGlyph, assemble_word
+
+    pg = PlacedGlyph(gl, gl.main.points, [s.points for s in gl.deferred], 0.0)
+    return [p for p, kind, _ in assemble_word([pg], style).pieces if kind == "glyph"][0]
+
+
+def test_letters_without_an_exit_are_drawn_whole(style):
+    """A letter that never joins onward has no exit hairline: alone or ending a
+    word it is drawn exactly as stored. Its lead_out is part of the letter (the
+    right half of an O, the second arm of a V), not a tail to trim."""
+    bad = [ch for ch, gl in _letters(style)
+           if gl.exit == "none" and not np.array_equal(_drawn_alone(style, gl), gl.main.points)]
+    assert not bad, f"{style.name}: letters with no exit lose ink at the end of a word: {' '.join(bad)}"
+
+
+def test_word_final_trim_never_opens_a_letter(style):
+    """Trimming a word-final tail must not cut away a stroke that closes the
+    letter back on itself (B's lower bowl, the right side of a Q)."""
+    bad = []
+    for ch, gl in _letters(style):
+        drawn = _drawn_alone(style, gl)
+        kept = g.length(drawn)
+        if g.length(gl.main.points) - kept > 0.15 and _ends_on_itself(gl.main.points, kept - 0.15):
+            bad.append(ch)
+    assert not bad, f"{style.name}: word-final trim cuts these letters open: {' '.join(bad)}"
+
+
+def test_joins_never_cut_a_closing_stroke(style):
+    """A letter whose stroke ends back on itself (a bowl closing at B's waist)
+    may only lose a small finial to a join. Cutting more for the connector
+    leaves "Bob" reading as "Pob"; such letters should not join onward."""
+    from cursive.join import pair_params
+
+    letters = [(ch, variants[0]) for ch, variants in style.glyphs.items() if ch.isalpha()]
+    bad = set()
+    for ca, a in letters:
+        L = g.length(a.main.points)
+        for cb, b in letters:
+            prm = pair_params(style, a, b)
+            cut = prm["lead_out"]
+            if prm["join"] and cut > FINIAL and _ends_on_itself(a.main.points, L - cut - 0.15):
+                bad.add(f"{ca}{cb}")
+    assert not bad, f"{style.name}: joins that cut a closing stroke: {' '.join(sorted(bad))}"
+
+
+# Common word pairs whose edges meet at different heights: a high exit (o, v)
+# beside a high entry, a low tail beside a tall stem (r t, e t), capitals.
+GAP_PAIRS = ["so much", "to see", "for the", "hope to", "the lovely", "I have", "of your", "to attend",
+             "piano and", "we go", "you are", "in it", "do so", "it was", "and best", "all our", "go home",
+             "new year", "is it", "Two more"]
+
+
+def _word_gap(style, text):
+    """Closest distance between the two words' ink within the x-height band."""
+    first, _ = place_word(text.split(" ")[0], style, Variation(style.variation, 0, 0.0))
+    paths = layout(text, style, width=None, seed=0, amount=0.0)[0].paths
+    n = len(first.paths)
+
+    def band(ps):
+        p = np.vstack([g.resample(q, 0.02) if len(q) > 1 else q for q in ps])
+        return p[(p[:, 1] > -0.1) & (p[:, 1] < 1.1)]
+
+    a, b = band(paths[:n]), band(paths[n:])
+    return float(np.min(np.linalg.norm(a[:, None, :] - b[None, :, :], axis=2)))
+
+
+def test_word_gaps_look_even(style):
+    """No pair of words looks run together or far apart next to the style's
+    usual gap. Steeply slanted styles judge gaps along the slant, so a word
+    ending high (so) beside one starting high (much) can close right up
+    unless word_clear holds them apart."""
+    gaps = {t: _word_gap(style, t) for t in GAP_PAIRS}
+    med = float(np.median(list(gaps.values())))
+    tight = {t: round(v / med, 2) for t, v in gaps.items() if v < 0.75 * med}
+    wide = {t: round(v / med, 2) for t, v in gaps.items() if v > 1.45 * med}
+    assert not tight and not wide, f"{style.name}: uneven word gaps (x median): {tight} {wide}"
+
+
+CONTRACTIONS = ["don't", "we'll", "she'd", "can’t", "you're"]
+
+
+@pytest.mark.parametrize("text", CONTRACTIONS)
+def test_contractions_join_under_the_apostrophe(style, text):
+    """An apostrophe between letters that join does not break the word (it
+    read as "don 't"): the letters join and the apostrophe is drawn after the
+    word, clear of the ink, over the gap between them."""
+    from cursive.join import MARK_CLEAR, _gap2, _sample, pair_params
+    from cursive.layout import body_extent, mark_x
+
+    k = next(i for i, c in enumerate(text) if c in "'’")
+    word = joined_word(style, text)
+    assert "'" not in word.keys and "’" not in word.keys
+    left, right = k - 1, k  # placed indices of the letters either side
+    a, b = style.options(text[k - 1], "medi")[0], style.options(text[k + 1], "medi")[0]
+    if not pair_params(style, a, b)["join"]:
+        pytest.skip(f"{text[k - 1]}{text[k + 1]} does not join in {style.name}")
+    assert (left, right) in word.joins
+    marks = [p for p, kind, i in word.pieces if kind == "deferred" and i == left]
+    assert marks, "apostrophe not drawn"
+    apos = marks[-1]
+    others = [p for p in word.paths if p is not apos]
+    gap = _gap2(_sample(apos), np.vstack([_sample(p) for p in others])) ** 0.5
+    assert gap >= MARK_CLEAR - 0.01
+    glyphs = {i: p for p, kind, i in word.pieces if kind == "glyph"}
+    lo = body_extent([glyphs[left]], style.glyph_slant)[1]
+    hi = body_extent([glyphs[right]], style.glyph_slant)[0]
+    x = mark_x(apos, style.glyph_slant)
+    centre = (x.min() + x.max()) / 2
+    assert lo - 0.35 < centre < hi + 0.35, (lo, centre, hi)
+
+
+def test_apostrophe_between_unjoined_letters_keeps_its_place(style):
+    a, b = style.options("O", "init")[0], style.options("B", "medi")[0]
+    from cursive.join import pair_params
+
+    if pair_params(style, a, b)["join"]:
+        pytest.skip()
+    word = joined_word(style, "O'Brien")
+    assert word.keys[:3] == ["O", "'", "B"]
+
+
+@pytest.mark.parametrize("text", ["it's \"quite\" café", "say ‘yes’ now", "a “big” day"])
+def test_quote_marks_keep_their_word_space(style, text):
+    """Quote marks sit above the x-height band, where word spacing used not to
+    look, so a quote crowded the word beside it (it's"quite"café)."""
+    from cursive.layout import mark_x
+
+    inks = _word_ink(style, text)
+    for A, B in zip(inks, inks[1:]):
+        xa = mark_x(A[A[:, 1] > -0.05], style.glyph_slant)
+        xb = mark_x(B[B[:, 1] > -0.05], style.glyph_slant)
+        assert xb.min() - xa.max() > 0.8 * style.word_space, text

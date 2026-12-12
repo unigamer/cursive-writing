@@ -2,8 +2,8 @@
 // Units are x-heights, y up.
 
 import * as g from "./geometry.js";
-import { assembleWord } from "./join.js";
-import { isAlpha, isLower, isSpace, options } from "./style.js";
+import { assembleWord, cutEnd, cutStart, pairParams } from "./join.js";
+import { isAlnum, isAlpha, isLower, isSpace, options } from "./style.js";
 import { Variation } from "./variation.js";
 
 // Neighbouring words keep clear by their ink: style.word_clear with a limited
@@ -90,6 +90,45 @@ export function bodyExtent(paths, slant) {
   return [lo, hi];
 }
 
+/** Where marks above the letters stand: slant removed only up to the x-height (see mark_x). */
+const markX = (q, slant) => q[0] - slant * Math.min(Math.max(q[1], 0.0), 1.0);
+
+/** bodyExtent widened to all of any punctuation's ink (see word_extent). */
+export function wordExtent(word, slant) {
+  let [lo, hi] = bodyExtent(word.paths, slant);
+  for (const [p, kind, i] of word.pieces) {
+    if (kind === "conn" || isAlnum(word.keys[i])) continue;
+    for (const q of p) {
+      const x = markX(q, slant);
+      if (x < lo) lo = x;
+      if (x > hi) hi = x;
+    }
+  }
+  return [lo, hi];
+}
+
+// An apostrophe between two letters that join (don't) is drawn above the
+// join like an i-dot; between letters that do not (O'Brien) it keeps its place.
+const APOSTROPHES = ["'", "\u2019"];
+const APOSTROPHE_GAP = 0.25;
+
+/** The apostrophe's strokes moved to stand over the middle of the gap between the letters' bodies. */
+function overJoin(strokes, left, right, slant) {
+  const a = bodyExtent([cutEnd(left.main, left.glyph.lead_out)], slant)[1];
+  const b = bodyExtent([cutStart(right.main, right.glyph.lead_in)], slant)[0];
+  let lo = Infinity;
+  let hi = -Infinity;
+  for (const s of strokes) {
+    for (const q of s) {
+      const x = markX(q, slant);
+      if (x < lo) lo = x;
+      if (x > hi) hi = x;
+    }
+  }
+  const dx = (a + b) / 2 - (lo + hi) / 2;
+  return strokes.map((s) => s.map(([x, y]) => [x + dx, y + 0.0]));
+}
+
 const transform = (p, m, o) => p.map(([x, y]) => [x * m[0][0] + y * m[0][1] + o[0], x * m[1][0] + y * m[1][1] + o[1]]);
 
 /** [word, advance width]; `overrides` maps a char to a glyph to use instead. */
@@ -102,6 +141,26 @@ export function placeWord(text, style, v, overrides = null) {
     if (isAlpha(c)) letters.push(i);
   });
   const [first, last] = letters.length ? [letters[0], letters[letters.length - 1]] : [-1, -1];
+  let apostrophe = null; // [glyph, m, off, dadv] of an apostrophe waiting for the letter after it
+
+  const put = (gl, m, off, dadv, warp, flourish) => {
+    if (placed.length) {
+      const pair = style.pairs[placed[placed.length - 1].glyph.key + gl.key];
+      if (pair && pair.dx) x += Number(pair.dx);
+    }
+    const o = [x + off[0], 0.0 + off[1]];
+    const shape = warp ?? ((p) => p);
+    placed.push({
+      glyph: gl,
+      main: transform(shape(gl.strokes[0].points), m, o),
+      deferred: gl.strokes.slice(1).map((s) => transform(shape(s.points), m, o)),
+      x,
+      flourish,
+      marks: [],
+    });
+    x += gl.advance * m[0][0] + style.tracking + dadv;
+  };
+
   chars.forEach((ch, i) => {
     const pos = first === last && last === i ? "isol" : i === first ? "init" : i === last ? "fina" : "medi";
     const opts = overrides && ch in overrides ? [overrides[ch]] : options(style, ch, pos);
@@ -114,24 +173,28 @@ export function placeWord(text, style, v, overrides = null) {
     const gl = v.choose(opts, v.repeat ? placed[placed.length - 1].glyph : null);
     const [m, off, dadv] = v.glyphTransform();
     const warp = isLower(ch) ? v.loopWarp(gl.strokes[0].points, style.glyph_slant) : null;
-    let o = [x + off[0], 0.0 + off[1]];
-    if (placed.length) {
-      const pair = style.pairs[placed[placed.length - 1].glyph.key + gl.key];
-      if (pair && pair.dx) {
-        x += Number(pair.dx);
-        o = [x + off[0], 0.0 + off[1]];
-      }
+    if (APOSTROPHES.includes(ch) && placed.length && isAlpha(placed[placed.length - 1].glyph.key)
+        && i + 1 < chars.length && isAlpha(chars[i + 1])) {
+      apostrophe = [gl, m, off, dadv];
+      return;
     }
-    const shape = warp ?? ((p) => p);
-    placed.push({
-      glyph: gl,
-      main: transform(shape(gl.strokes[0].points), m, o),
-      deferred: gl.strokes.slice(1).map((s) => transform(shape(s.points), m, o)),
-      x,
-      flourish: i === last && last === chars.length - 1 && isLower(ch) ? v.flourish() : 0.0,
-    });
-    x += gl.advance * m[0][0] + style.tracking + dadv;
+    let mark = null;
+    if (apostrophe !== null) {
+      const [agl, am, aoff, adadv] = apostrophe;
+      apostrophe = null;
+      if (pairParams(style, placed[placed.length - 1].glyph, gl).join) {
+        const o = [x + aoff[0], 0.0 + aoff[1]];
+        mark = agl.strokes.map((s) => transform(s.points, am, o));
+        x += APOSTROPHE_GAP;
+      } else put(agl, am, aoff, adadv, null, 0.0);
+    }
+    put(gl, m, off, dadv, warp, i === last && last === chars.length - 1 && isLower(ch) ? v.flourish() : 0.0);
+    if (mark !== null) {
+      const n = placed.length;
+      placed[n - 2].marks.push(...overJoin(mark, placed[n - 2], placed[n - 1], style.glyph_slant));
+    }
   });
+  if (apostrophe !== null) put(...apostrophe, null, 0.0); // the letter after it had no glyph
   return [assembleWord(placed, style), x];
 }
 
@@ -141,11 +204,16 @@ export function placeWord(text, style, v, overrides = null) {
  */
 export function layout(text, style, { width = null, seed = 0, amount = 1.0, align = "left" } = {}) {
   const v = new Variation(style.variation, seed, amount);
+  const shear = Math.tan(style.slant * (Math.PI / 180.0));
   const lines = [];
   let y = 0.0;
   for (const para of text.split("\n")) {
     let cur = []; // [word, [lo, hi], ink, gap, push]
     let curW = 0.0;
+    // the line's final ink (slanted) from its left edge: lines break on it, so
+    // ink stays inside both margins (see layout.py)
+    let inkLo = 0.0;
+    let inkHi = 0.0;
     let lead = 0.0; // indent of the line being built (leading spaces of the paragraph)
     let firstLine = true;
     const flush = () => {
@@ -171,28 +239,46 @@ export function layout(text, style, { width = null, seed = 0, amount = 1.0, alig
       if (!word.paths.length) continue; // nothing drawn: its spaces carry over to the next word
       const gap = style.word_space * spaces;
       spaces = 0;
-      const [lo, hi] = bodyExtent(word.paths, style.glyph_slant);
+      const [lo, hi] = wordExtent(word, style.glyph_slant);
       const ink = word.paths.flatMap((p) => (p.length > 1 ? g.resample(p, 0.03) : p));
+      // the word's slanted ink, measured from its body's left edge
+      let xmin = Infinity;
+      let xmax = -Infinity;
+      for (const p of word.paths) {
+        for (const q of p) {
+          const x = q[0] + q[1] * shear;
+          if (x < xmin) xmin = x;
+          if (x > xmax) xmax = x;
+        }
+      }
+      const reachLo = xmin - lo;
+      const reachHi = xmax - lo;
       if (!cur.length && firstLine) {
         lead = gap;
         curW = lead;
       }
       let push = cur.length ? wordPush(style, cur[cur.length - 1], ink, lo, gap) : 0.0;
       let addW = !cur.length ? hi - lo : gap + push + (hi - lo);
-      if (width !== null && cur.length && curW + addW > width) {
+      const start = curW + (cur.length ? gap + push : 0.0);
+      let newLo = cur.length ? Math.min(inkLo, start + reachLo) : start + reachLo;
+      let newHi = cur.length ? Math.max(inkHi, start + reachHi) : start + reachHi;
+      if (width !== null && cur.length && newHi - Math.min(0.0, newLo) > width) {
         flush();
         push = 0.0;
         addW = hi - lo;
+        newLo = reachLo;
+        newHi = reachHi;
       }
       cur.push([word, [lo, hi], ink, gap, push]);
       curW += addW;
+      inkLo = newLo;
+      inkHi = newHi;
     }
     flush();
   }
 
   // slant, wobble, then align on the final ink (see layout.py); ln.width stays
   // the advance width, only the paths move
-  const shear = Math.tan(style.slant * (Math.PI / 180.0));
   for (const ln of lines) {
     const field = v.lineField();
     let out = ln.paths.map((p) => {

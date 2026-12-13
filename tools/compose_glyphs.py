@@ -4,7 +4,7 @@
     python tools/compose_glyphs.py copperplate --remark "éÉ"   # re-trace these marks
 
 1. Accent marks are traced from the style's source font into
-   styles/<style>/marks.json: the accented glyph is rendered, the plain base
+   cursive/styles/<style>/marks.json: the accented glyph is rendered, the plain base
    glyph is subtracted, and what is left is traced like any glyph. Existing
    marks are kept (edit marks.json by hand to move one) unless named with
    --remark. The slash of ø/Ø is drawn straight through the body instead.

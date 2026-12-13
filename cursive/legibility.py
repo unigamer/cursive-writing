@@ -16,7 +16,6 @@ from dataclasses import dataclass
 
 import numpy as np
 from PIL import Image, ImageDraw
-from scipy import ndimage
 
 EYE_MIN = 0.15  # x-heights
 RES = 160  # raster pixels per x-height
@@ -51,6 +50,8 @@ class Counter:
 
 def counters(paths: list[np.ndarray], pieces=None, res: int = RES) -> list[Counter]:
     """All enclosed white regions of a drawing (hairline rendering)."""
+    from scipy import ndimage  # only here: writing text (and the CLI's size warning) needs no scipy
+
     pts = np.vstack(paths)
     lo = pts.min(axis=0) - 0.2
     hi = pts.max(axis=0) + 0.2

@@ -28,7 +28,7 @@ from pathlib import Path
 
 import numpy as np
 
-STYLES_DIR = Path(__file__).resolve().parents[1] / "styles"
+STYLES_DIR = Path(__file__).resolve().parent / "styles"
 # An unjoined capital is kerned to this fraction of the letter gap: with no
 # connector bridging it, a full letter gap after a capital reads as too wide.
 CAPITAL_GAP = 0.72
@@ -215,6 +215,23 @@ class Style:
             ("punctuation and symbols", [c for c in cs if not (c.islower() or c.isupper() or c.isdigit())]),
         ]
         return [(name, "".join(chars)) for name, chars in groups if chars]
+
+    @property
+    def chars(self) -> set[str]:
+        """Every character this style can write (spaces and line breaks aside)."""
+        return set(self.glyphs)
+
+    def supports(self, text: str) -> bool:
+        """Whether every character of `text` can be written (whitespace aside)."""
+        return not self.missing_chars(text)
+
+    def min_x_height(self, pen_mm: float) -> float:
+        """Smallest x-height (mm) at which the letters' counters (e eyes, loops) stay
+        open when drawn with a pen this wide; 0 if the style was never measured
+        (tools/legibility.py --save)."""
+        from .legibility import min_size_for
+
+        return min_size_for(self.counter_width, pen_mm)
 
     def missing_chars(self, text: str) -> str:
         """Characters in `text` this style has no glyph for (whitespace aside),

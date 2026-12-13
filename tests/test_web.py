@@ -4,7 +4,7 @@ Python engine writes.
 The JS runs under deno (or node) via web/test/runner.js; these tests are
 skipped when neither is installed. They check that:
 
-  * the bundled style data (web/data/) is up to date with styles/
+  * the bundled style data (web/data/) is up to date with cursive/styles/
   * the JS random generator reproduces numpy's default_rng draw for draw
   * every joined letter pair, in every style, matches with and without variation
   * whole pages (wrapping, alignment, shading, page sizes) give a
@@ -78,7 +78,7 @@ def test_bundles_are_up_to_date():
 def test_bundle_holds_the_same_glyph_data():
     for name in STYLES:
         b = json.loads((build_web.OUT / f"{name}.json").read_text())
-        files = sorted((ROOT / "styles" / name / "glyphs").glob("*.json"))
+        files = sorted((ROOT / "cursive" / "styles" / name / "glyphs").glob("*.json"))
         assert [f for f, _ in b["glyphs"]] == [f.name for f in files]
         for (_, gl), f in zip(b["glyphs"], files):
             src = json.loads(f.read_text())

@@ -53,17 +53,35 @@ The same card in each style (x-height 5 mm, seed 3, no shading):
 
 ![roundhand sample](docs/images/style-roundhand.png)
 
+## Install
+
+The Python package is called `cursive-writing` and is imported as `cursive`. The styles are installed with it. Each release attaches a wheel, so another project can pin a version:
+
+```sh
+pip install "cursive-writing @ https://github.com/unigamer/cursive-writing/releases/download/v0.3.0/cursive_writing-0.3.0-py3-none-any.whl"
+# or straight from a tag (builds it locally)
+pip install "cursive-writing @ git+https://github.com/unigamer/cursive-writing@v0.3.0"
+```
+
+Either line also works in a `requirements.txt` or under `dependencies` in a `pyproject.toml`. The package needs only numpy and pillow.
+
+To work on this repo, install it editable with the development extras:
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
+# extra libraries needed only to (re)extract glyphs from fonts:
+.venv/bin/pip install -e ".[dev,extract]"
+```
+
 ## Usage
 
 ```sh
-python3 -m venv .venv && .venv/bin/pip install numpy pillow
-# extra libraries needed only to (re)extract glyphs from fonts:
-.venv/bin/pip install freetype-py fonttools scikit-image scipy skan pytest
-
-.venv/bin/python -m cursive.cli "Dear friend,\nThank you for everything." \
+cursive "Dear friend,\nThank you for everything." \
     --style copperplate --size 6 --page a5-landscape --margin 15 \
     --seed 3 --shade 0.6 -o card.svg --png card.png
 ```
+
+(`python -m cursive.cli` does the same.)
 
 | option | meaning |
 |---|---|
@@ -112,16 +130,52 @@ The SVG is in millimetres. All ink sits in one Inkscape layer, with a group per 
 
 Pen-up travel is already short. Each word is one stroke, followed by its i-dots and t-bars in left-to-right order, and words run in reading order. Shading never adds lifts.
 
+### From Python
+
+The names exported by `cursive` (listed below) are the stable interface. Everything else in the package is internal and may change between releases.
+
+```python
+import cursive
+
+w = cursive.write("Dear Alice,", style="copperplate", x_height=5)
+w.paths                    # pen strokes: a list of (N, 2) numpy arrays, one per pen-down
+w.width, w.ascent, w.descent
+open("alice.svg", "w").write(w.svg(pen=0.35))
+```
+
+**Coordinates** are millimetres with y pointing down, as in SVG. The first line's baseline is y = 0, so ink above the baseline has negative y. Text that isn't wrapped starts its ink at x = 0. With `width=` given, lines wrap at that width and each line sits inside `0..width`, placed by `align`.
+
+`cursive.write(text, style="copperplate", x_height=6.0, *, width=None, align="left", seed=0, variation=1.0, caps="keep")` returns a `Writing`:
+
+| attribute | meaning |
+|---|---|
+| `paths`, `lines` | every pen stroke, in drawing order; `lines` groups them by line |
+| `bbox` | `(x0, y0, x1, y1)` of the ink |
+| `width`, `height` | the size of the ink |
+| `ascent`, `descent` | how far this text's ink actually reaches above the first baseline and below the last baseline |
+| `baselines` | each line's baseline y |
+| `x_height`, `cap_height`, `ascender`, `descender` | the style's typical heights at this size, measured from the baseline (the median letter, not this particular text) |
+| `text`, `style` | what was written (after `caps`), and the style's name |
+| `missing` | characters the style has no glyph for; they were left out |
+| `svg(pen, margin)` | an SVG just big enough for the ink |
+| `on_path(path, align, start, offset, upright)` | the strokes bent along a polyline, for writing along a curve |
+
+- **Repeatable.** The same text, style, seed and variation always give exactly the same strokes. The variation runs through the whole text, though. The same word comes out differently in two different texts, so to make a name look the same everywhere, write it on its own.
+- **`caps="title"`** rewrites every word typed all in capitals in title case: "RIVER AVON" becomes "River Avon". Script capitals don't join, so a word of them is hard to read. The default, `"keep"`, writes the text as typed.
+- **Along a curve.** `on_path` moves every point onto the curve, so joined letters stay joined. `upright=True` reverses a path that runs right to left, so the writing never comes out upside down. `cursive.on_path(paths, polyline, ...)` does the same for strokes from elsewhere.
+- **Styles.** `cursive.styles()` lists the style names. `cursive.load_style(name)` returns a `Style`; `style.supports(text)` and `style.chars` say what it can write, and `style.min_x_height(pen_mm)` gives the smallest x-height whose letter counters stay open with that pen (see *Legibility*).
+- **Retraced strokes.** Some strokes run back along themselves, for example up a stem and down again. That is right for a pen. Geometry libraries that merge or split overlapping lines (shapely's unions, for example) will change these strokes, so pass the paths to the plotter as they come.
+
 ## In the browser
 
 **Try it:** <https://unigamer.github.io/cursive-writing/> · **Single file:** [cursive-writer.html](https://github.com/unigamer/cursive-writing/releases/latest/download/cursive-writer.html) (download, then open it; works offline)
 
-Publishing a GitHub release runs `.github/workflows/release.yml`. It runs the tests, builds the single-file page, attaches it to the release, links it from the release notes, and updates the GitHub Pages site. To refresh the site without a release, run the workflow by hand from the Actions tab.
+Publishing a GitHub release runs `.github/workflows/release.yml`. It runs the tests, builds the single-file page and the Python wheel, attaches them to the release, links them from the release notes, and updates the GitHub Pages site. The release tag must match the version in `pyproject.toml`. To refresh the site without a release, run the workflow by hand from the Actions tab.
 
 `web/` is a static page that does the same job with no backend. All the layout and joining runs in the browser, in a JavaScript port of the engine.
 
 ```sh
-python3 tools/build_web.py           # bundle styles/ into web/data/ (after any glyph, pair or style edit)
+python3 tools/build_web.py           # bundle cursive/styles/ into web/data/ (after any glyph, pair or style edit)
 python3 -m http.server -d web 8000   # then open http://localhost:8000
 ```
 
@@ -228,7 +282,7 @@ How it stays identical to Python:
    - A glyph marked `"no_tuck": true` keeps the next letter out from under its ink just above the x-height. Spencerian's F ends its crossbar in a small curl, and a letter tucked under it reads as accented ("Fe" as "Fé"). Most capitals' arms tuck over the next letter well (copperplate W, N), so this is opt-in.
    - Marks keep further from their neighbours' ink than letters do: 0.3 x-heights, and 0.45 for a hyphen. A hyphen lies along the line at the height of the hairlines, so closer than that it meets them end to end and reads as a join running through it.
 
-Glyphs are plain JSON in `styles/<style>/glyphs/`, in x-height units (baseline y=0, x-height y=1). Variants sit beside the main file:
+Glyphs are plain JSON in `cursive/styles/<style>/glyphs/`, in x-height units (baseline y=0, x-height y=1). Variants sit beside the main file:
 
 | file | used |
 |---|---|
@@ -244,7 +298,7 @@ Every style has the same 158 characters (`--list-chars` lists them):
 - the Western European letters: `à á â ã ä å æ ç è é ê ë ì í î ï ñ ò ó ô õ ö ø ù ú û ü ý ÿ œ ß`, Romanian `ă`, and their capitals
 - punctuation and symbols: `. , ; : ! ? ¡ ¿ ' " ‘ ’ “ ” « » - – — … & ( ) / % £ € $ @ # + = *`
 
-**Accented letters are composed, not traced.** `é` is the style's own `e` (with its hand edits, alternates and positional forms) plus an acute accent drawn after the word, like an i-dot. It carries `"base": "e"`, so it joins, kerns and uses the pair table exactly like `e`, and `café` is written with the same pen path as `cafe`. The accents come from the source font: `tools/compose_glyphs.py` renders each accented glyph, subtracts the plain letter and traces what is left into `styles/<style>/marks.json`. Marks too small to trace become a straight dash, or a circle for a ring. The slash of ø and Ø is drawn straight through the bowl. The accented i's are built on a dotless i.
+**Accented letters are composed, not traced.** `é` is the style's own `e` (with its hand edits, alternates and positional forms) plus an acute accent drawn after the word, like an i-dot. It carries `"base": "e"`, so it joins, kerns and uses the pair table exactly like `e`, and `café` is written with the same pen path as `cafe`. The accents come from the source font: `tools/compose_glyphs.py` renders each accented glyph, subtracts the plain letter and traces what is left into `cursive/styles/<style>/marks.json`. Marks too small to trace become a straight dash, or a circle for a ring. The slash of ø and Ø is drawn straight through the bowl. The accented i's are built on a dotless i.
 
 ```sh
 python tools/compose_glyphs.py copperplate --sheet accents.png   # (re)write every composed letter
@@ -271,7 +325,7 @@ A local web page for fixing glyphs by hand, with a live preview of the edited le
 - toggle a stroke as drawn after the word (e.g. a crossbar)
 - edit the style's `no_join_pairs`
 
-Saving marks the glyph `"edited"` and keeps a timestamped backup in `styles/<style>/.backup/`. Re-extraction with `--force` never overwrites edited glyphs unless you also pass `--overwrite-edited`.
+Saving marks the glyph `"edited"` and keeps a timestamped backup in `cursive/styles/<style>/.backup/`. Re-extraction with `--force` never overwrites edited glyphs unless you also pass `--overwrite-edited`.
 
 ### Check sheets and audit
 
@@ -288,7 +342,7 @@ python tools/despur.py [style ...] [--dry-run]                  # cut skeleton b
 ### Optimising every letter pair
 
 ```sh
-python tools/pairs.py optimise spencerian            # writes styles/spencerian/pairs.json
+python tools/pairs.py optimise spencerian            # writes cursive/styles/spencerian/pairs.json
 python tools/pairs.py stats spencerian               # score summary and the worst pairs left
 python tools/pairs.py sheet spencerian -o worst.png  # worst joins: default | optimised
 python tools/pairs.py sheet spencerian --pairs "Ho oa bo" -o some.png
@@ -379,7 +433,7 @@ Minimum x-height (mm) so 95% of counters keep at least half a pen width of white
 
 ### Extraction hints
 
-For fixes that should come from the extractor itself, use `styles/<style>/extract_hints.json`. Hints survive re-extraction:
+For fixes that should come from the extractor itself, use `cursive/styles/<style>/extract_hints.json`. Hints survive re-extraction:
 
 ```json
 { "k": { "start": [1.6, 2.37], "merge": true },
@@ -417,7 +471,7 @@ For fixes that should come from the extractor itself, use `styles/<style>/extrac
 ## Licence
 
 - **Code** (Python, JavaScript, the web page, tools): MIT License, see [LICENSE](LICENSE).
-- **Style data** (`styles/`, and the copies in `web/data/` and built pages): traced from fonts under the SIL Open Font License 1.1, so it is a modified version of those fonts and stays under the OFL. [styles/LICENSE.md](styles/LICENSE.md) lists each font's copyright and holds the licence. It may be used, changed and redistributed, also commercially and with any software, but not sold on its own, and it must keep those notices. The styles have their own names because "Parisienne", "Petit Formal Script" and "Monsieur La Doulaise" are Reserved Font Names.
+- **Style data** (`cursive/styles/`, and the copies in `web/data/`, built pages and installed packages): traced from fonts under the SIL Open Font License 1.1, so it is a modified version of those fonts and stays under the OFL. [cursive/styles/LICENSE.md](cursive/styles/LICENSE.md) lists each font's copyright and holds the licence. It may be used, changed and redistributed, also commercially and with any software, but not sold on its own, and it must keep those notices. The styles have their own names because "Parisienne", "Petit Formal Script" and "Monsieur La Doulaise" are Reserved Font Names.
 - **Fonts** in `fonts/`: SIL Open Font License, see `fonts/OFL-*.txt`.
 - **numpy-derived code** in `web/cursive/rng.js` and `geometry.js`: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Your writing**: SVGs, PNGs and plotted cards made with this are not covered by any of these licences.
@@ -426,4 +480,5 @@ When distributing, keep the notices with the data:
 
 - The served web page has `web/LICENSES.txt` (all of the above in one file), linked from its footer.
 - The single-file page carries the same text inside it, in a "Licences" section at the bottom and a comment at the top, so sharing just that one HTML file is enough.
-- `tools/build_web.py` regenerates `styles/LICENSE.md` and `web/LICENSES.txt` from `fonts/OFL-*.txt`, `LICENSE` and `THIRD_PARTY_NOTICES.md`. A new style needs its font's `OFL-*.txt` in `fonts/`, matching its `source_font`, or the build stops.
+- The Python package (wheel and sdist) carries `LICENSE`, `THIRD_PARTY_NOTICES.md` and `cursive/styles/LICENSE.md`.
+- `tools/build_web.py` regenerates `cursive/styles/LICENSE.md` and `web/LICENSES.txt` from `fonts/OFL-*.txt`, `LICENSE` and `THIRD_PARTY_NOTICES.md`. A new style needs its font's `OFL-*.txt` in `fonts/`, matching its `source_font`, or the build stops.

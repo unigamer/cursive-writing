@@ -1,5 +1,5 @@
 # On every push and pull request:
-#   - the web data matches styles/
+#   - the web data matches cursive/styles/
 #   - visual snapshots (tools/snapshots.py): which cards draw differently from
 #     tests/snapshots/. This is for review and never fails the build. Changed
 #     cards are listed in the job summary and their before/after pictures
@@ -8,6 +8,7 @@
 #     `snapshot-diffs` branch and shown in a PR comment, which later runs edit
 #     in place.
 #   - the rest of the tests, including the JS engine's parity with Python
+#   - the built wheel installs and writes on its own, outside the repo
 #   - on main, after the tests pass: changed snapshots are accepted, i.e.
 #     regenerated and committed to main. Merging a PR is what accepts its
 #     visual changes; nobody needs to run --update by hand.
@@ -45,7 +46,7 @@ jobs:
       - name: Install the package and test dependencies
         run: pip install ".[dev]"
 
-      - name: Check the committed web data matches styles/
+      - name: Check the committed web data matches cursive/styles/
         run: python tools/build_web.py --check
 
       - name: Visual snapshots
@@ -110,6 +111,18 @@ jobs:
 
       - name: Test
         run: python -m pytest -q
+
+      - name: The wheel works on its own (styles included, outside the repo)
+        run: |
+          pip wheel . --no-deps -w "$RUNNER_TEMP/wheel"
+          python -m venv "$RUNNER_TEMP/clean"
+          "$RUNNER_TEMP/clean/bin/pip" install "$RUNNER_TEMP"/wheel/*.whl
+          cd "$RUNNER_TEMP" && "$RUNNER_TEMP/clean/bin/python" -I -c "
+          import cursive
+          for s in cursive.styles():
+              w = cursive.write('Hello, World', s, 5)
+              assert w.paths and not w.missing, s
+          print('cursive', cursive.__version__, len(cursive.styles()), 'styles')"
 
       - name: Accept the snapshot changes on main
         if: >-

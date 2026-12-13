@@ -1,6 +1,6 @@
 """Bundle each style for the web page (web/index.html).
 
-The browser cannot list a directory, so each styles/<name>/ is gathered into
+The browser cannot list a directory, so each cursive/styles/<name>/ is gathered into
 one file, web/data/<name>.json, holding the same style.json, pairs.json and
 glyph files the Python engine reads. Numbers are copied unchanged; only
 bookkeeping fields the engine never reads (glyph "source"/"note"/"edited",
@@ -13,7 +13,7 @@ Re-run after editing glyphs, style.json or pairs.json, and after bumping the
 version in pyproject.toml: the page footer names the release it comes from.
 
 It also writes the licence files that must travel with the style data, which
-is derived from fonts under the SIL Open Font License: styles/LICENSE.md and
+is derived from fonts under the SIL Open Font License: cursive/styles/LICENSE.md and
 web/LICENSES.txt (everything: MIT for the code, OFL for the styles, and the
 third-party notices). The standalone page carries the same text inside it.
 
@@ -35,7 +35,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STYLES = ROOT / "styles"
+STYLES = ROOT / "cursive" / "styles"
 WEB = ROOT / "web"
 OUT = WEB / "data"
 STANDALONE_OUT = ROOT / "dist" / "cursive-writer.html"
@@ -70,7 +70,7 @@ def font_license_file(name: str) -> Path:
     for f in FONTS.glob("OFL-*.txt"):
         if f.stem[4:].lower().replace("-", "") == family:
             return f
-    raise SystemExit(f"styles/{name}: no fonts/OFL-*.txt licence for source_font {src!r}")
+    raise SystemExit(f"cursive/styles/{name}: no fonts/OFL-*.txt licence for source_font {src!r}")
 
 
 def font_copyright(name: str) -> str:
@@ -87,14 +87,14 @@ def _ofl_text() -> str:
 
 
 def styles_license() -> str:
-    """styles/LICENSE.md: the style data is a modified version of OFL fonts."""
+    """cursive/styles/LICENSE.md: the style data is a modified version of OFL fonts."""
     rfns = [m for n in style_names() for m in re.findall(r'Reserved Font Names? "?([^".,]+)', font_copyright(n))]
     quoted = [f'"{r.strip()}"' for r in rfns]
     reserved = (", ".join(quoted[:-1]) + " and " + quoted[-1]) if len(quoted) > 1 else (quoted[0] if quoted else "none here")
     lines = [
         "# Licence for the style data",
         "",
-        "The glyph skeletons, joins and spacing in `styles/` (and the copies of them",
+        "The glyph skeletons, joins and spacing in `cursive/styles/` (and the copies of them",
         "in `web/data/` and in any page built by `tools/build_web.py`) were traced",
         "from the fonts listed below and then edited. That makes them Modified",
         "Versions of those fonts under the SIL Open Font License, Version 1.1, so",
@@ -113,7 +113,7 @@ def styles_license() -> str:
     for name in style_names():
         meta = _style_meta(name)
         lines += [
-            f"## {meta.get('name', name)} (`styles/{name}/`)",
+            f"## {meta.get('name', name)} (`cursive/styles/{name}/`)",
             "",
             f"Traced from {meta.get('source_font', '?')}.",
             "",

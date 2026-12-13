@@ -1,6 +1,6 @@
 """Optimise and inspect the join of every letter pair in a style.
 
-    python tools/pairs.py optimise spencerian            # writes styles/spencerian/pairs.json
+    python tools/pairs.py optimise spencerian            # writes cursive/styles/spencerian/pairs.json
     python tools/pairs.py sheet spencerian -o worst.png  # worst joins, before | after
     python tools/pairs.py sheet spencerian --pairs "Ho ab oa" -o some.png
     python tools/pairs.py stats spencerian

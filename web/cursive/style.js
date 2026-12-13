@@ -1,7 +1,7 @@
 // Glyph and style data: a port of cursive/glyph.py (Style.load) and
 // cursive/spacing.py (even spacing, applied at load as in Python).
 //
-// A style "bundle" is the content of styles/<name>/ gathered into one JSON
+// A style "bundle" is the content of cursive/styles/<name>/ gathered into one JSON
 // object by tools/build_web.py:
 //   { name, style: <style.json>, pairs: <pairs.json "pairs">,
 //     glyphs: [[filename, <glyph json>], ...] }

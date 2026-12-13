@@ -3,7 +3,7 @@
 Every pair a->b is joined in isolation with a candidate parameter set
 (exit/entry cut points, connector tension and arrival, extra spacing, or no
 join at all), scored for how it looks, and the best parameters are kept in
-styles/<style>/pairs.json, which the join engine reads.
+cursive/styles/<style>/pairs.json, which the join engine reads.
 
 The score is a sum of penalties in x-height units; lower is better. A good
 join is short and smooth, does not cross or run along either letter, does not

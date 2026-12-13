@@ -5,3 +5,5 @@ __pycache__/
 /out*.png
 .pytest_cache/
 /dist/
+/build/
+*.egg-info/

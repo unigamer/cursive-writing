@@ -1,6 +1,6 @@
 # Licence for the style data
 
-The glyph skeletons, joins and spacing in `styles/` (and the copies of them
+The glyph skeletons, joins and spacing in `cursive/styles/` (and the copies of them
 in `web/data/` and in any page built by `tools/build_web.py`) were traced
 from the fonts listed below and then edited. That makes them Modified
 Versions of those fonts under the SIL Open Font License, Version 1.1, so
@@ -15,49 +15,49 @@ which is why the styles have their own names.
 Writing produced with these styles (SVG, PNG, plotted ink) is not covered
 by the licence and may be used freely.
 
-## Copperplate (`styles/copperplate/`)
+## Copperplate (`cursive/styles/copperplate/`)
 
 Traced from PinyonScript-Regular.ttf (SIL Open Font License).
 
 - Original font: Copyright 2024 The Pinyon Project Authors (https://github.com/SorkinType/Pinyon)
 - Modifications: Copyright (c) 2026 unigamer
 
-## Flowing (`styles/flowing/`)
+## Flowing (`cursive/styles/flowing/`)
 
 Traced from Allura-Regular.ttf (SIL Open Font License).
 
 - Original font: Copyright 2010 The Allura Project Authors (https://github.com/googlefonts/allura)
 - Modifications: Copyright (c) 2026 unigamer
 
-## Formal (`styles/formal/`)
+## Formal (`cursive/styles/formal/`)
 
 Traced from GreatVibes-Regular.ttf (SIL Open Font License).
 
 - Original font: Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
 - Modifications: Copyright (c) 2026 unigamer
 
-## Modern (`styles/modern/`)
+## Modern (`cursive/styles/modern/`)
 
 Traced from Parisienne-Regular.ttf (SIL Open Font License).
 
 - Original font: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Parisienne"
 - Modifications: Copyright (c) 2026 unigamer
 
-## Roundhand (`styles/roundhand/`)
+## Roundhand (`cursive/styles/roundhand/`)
 
 Traced from PetitFormalScript-Regular.ttf (SIL Open Font License).
 
 - Original font: Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2011, Brenda Gallo. (gbrenda1987@gmail.com), Copyright (c) 2011, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com), with Reserved Font Name Petit Formal Script.
 - Modifications: Copyright (c) 2026 unigamer
 
-## Signature (`styles/signature/`)
+## Signature (`cursive/styles/signature/`)
 
 Traced from AlexBrush-Regular.ttf (SIL Open Font License).
 
 - Original font: Copyright 2011 The Alex Brush Project Authors (https://github.com/googlefonts/alex-brush)
 - Modifications: Copyright (c) 2026 unigamer
 
-## Spencerian (`styles/spencerian/`)
+## Spencerian (`cursive/styles/spencerian/`)
 
 Traced from MonsieurLaDoulaise-Regular.ttf (SIL Open Font License).
 

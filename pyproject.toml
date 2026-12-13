@@ -1,20 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "cursive"
-version = "0.2.7"
+# The import name is `cursive`; the distribution has its own name because
+# "cursive" on PyPI is an unrelated project.
+name = "cursive-writing"
+version = "0.3.0"
 description = "Text to joined, single-line cursive script for pen plotters"
+readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT (code); OFL-1.1 (style data in styles/, see styles/LICENSE.md)" }
-dependencies = ["numpy", "pillow", "scipy"]
+license = "MIT AND OFL-1.1"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "cursive/styles/LICENSE.md"]
+dependencies = ["numpy", "pillow"]
 
 [project.optional-dependencies]
 extract = ["freetype-py", "fonttools", "scikit-image", "scipy", "skan"]
-dev = ["pytest"]
+dev = ["pytest", "scipy"]
+
+[project.urls]
+Homepage = "https://github.com/unigamer/cursive-writing"
+"Web page" = "https://unigamer.github.io/cursive-writing/"
 
 [project.scripts]
 cursive = "cursive.cli:main"
 
 [tool.setuptools]
 packages = ["cursive"]
+
+[tool.setuptools.package-data]
+# what Style.load reads, and the style data's licence; not the extractor's hints
+cursive = [
+    "styles/LICENSE.md",
+    "styles/*/style.json",
+    "styles/*/pairs.json",
+    "styles/*/marks.json",
+    "styles/*/glyphs/*.json",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

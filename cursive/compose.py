@@ -4,7 +4,7 @@ An accented letter is its base glyph (with all its hand edits, alternates and
 positional forms) plus accent marks, drawn after the word like an i-dot. It
 carries `"base"` so it joins, kerns and pairs exactly like the base letter.
 
-Marks live in `styles/<style>/marks.json`, traced from the style's source
+Marks live in `cursive/styles/<style>/marks.json`, traced from the style's source
 font by `tools/compose_glyphs.py` (or synthesised, for the slash of ø).
 Each is stored in the frame of the base letter's main glyph, with that
 glyph's anchor (the horizontal centre of its body); composing onto another

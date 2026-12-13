@@ -1,6 +1,6 @@
 """Extract draft single-line glyphs from an outline script font.
 
-    python tools/extract_glyphs.py fonts/PinyonScript-Regular.ttf styles/copperplate \
+    python tools/extract_glyphs.py fonts/PinyonScript-Regular.ttf cursive/styles/copperplate \
         --chars abc... [--sheet out.png] [--force]
 
 Existing glyph files are left alone unless --force is given, so hand-tuned

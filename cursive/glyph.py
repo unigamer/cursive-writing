@@ -70,6 +70,7 @@ class Glyph:
     hook_retrace: bool = False  # when joined, re-draw the cut lead-in as a flick out and back
     final_trim: float = 0.0  # arc length trimmed from the exit tail when the glyph ends a word
     base: str = ""  # an accented letter composed on this base (é -> e) joins, kerns and pairs like it
+    no_tuck: bool = False  # unjoined, the next letter is kept out from under its ink just above the x-height
 
     @property
     def key(self) -> str:
@@ -101,6 +102,7 @@ class Glyph:
             hook_retrace=bool(d.get("hook_retrace", False)),
             final_trim=float(d.get("final_trim", 0.0)),
             base=d.get("base", ""),
+            no_tuck=bool(d.get("no_tuck", False)),
         )
 
 

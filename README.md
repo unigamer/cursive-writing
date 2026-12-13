@@ -203,7 +203,7 @@ How it stays identical to Python:
    - A "retrace" arrival runs the hairline up a letter's first stem and turns sharply back down it, giving the pointed tops of i, u and t.
    - `tools/pairs.py optimise` chooses the best of these for every pair (see below).
    - Joined t's (tt, ttt) share one crossbar, as a scribe would cross them: one pen lift instead of two.
-   - At the end of a word nothing replaces the exit hairline, so it is cut short: it stops once it has climbed 0.3 x-heights from the bottom of its turn, a finishing flick rather than a stroke reaching for a letter that isn't there. Trailing punctuation doesn't count ("hair," ends in r). Letters that finish on top (o, v, w, a shoulder r), and tails that never climb that far (some of the font's own final forms, like Formal's e), are left as they are.
+   - At the end of a word nothing replaces the exit hairline, so it is cut short: it stops once it has climbed 0.3 x-heights from the bottom of its turn, a finishing flick rather than a stroke reaching for a letter that isn't there. Trailing punctuation doesn't count ("hair," ends in r). A letter before a hyphen or a stop inside a word ends the same way (the e of `Robbie-Jo`, `e.g.`): its full hairline would run up to the mark and read as a join through it. Letters that finish on top (o, v, w, a shoulder r), and tails that never climb that far (some of the font's own final forms, like Formal's e), are left as they are.
    - Dots and accents keep clear of the word's ink. A mark that lands on another stroke (Spencerian cafè, where the f's loop leans over the e) is moved the shortest distance that clears it.
    - Into letters that open with a small hook (c, and some a, d, q), the connector reaches the top. The pen flicks out along the hook and back before drawing the letter's back, which keeps c distinct from e.
 3. **Variation** (`cursive/variation.py`)
@@ -217,13 +217,16 @@ How it stays identical to Python:
    - An apostrophe between two letters that join (`don't`, `we'll`) does not break the word. The letters join, a quarter x-height further apart, and the apostrophe is drawn after the word above the join, kept clear of the ink like an i-dot. Between letters that do not join (`O'Brien`) it keeps its own place.
    - Then the actual ink is checked, flourishes and hairlines included. If any part of a word comes closer to the previous word than the style's `word_clear` (default 0.9 × the letter gap), the word moves right, by at most 1.2 x-heights so spacing stays even. Closer than a letter gap, two words read as one: flowing's exit hairlines and capital lead-ins used to do this ("PaulKevin").
    - Words never touch. A big swash that is still within 0.3 x-heights after that (Spencerian W or J reaching back over the previous word) is pushed further, up to 4 x-heights.
-   - Line breaks count these pushes and the line's whole slanted ink (ascenders leaning past the last word, swashes, t-bars, ink that will be moved in from the left margin), so a line never runs past the page width. Only a single word wider than the line can.
+   - Line breaks count these pushes and the line's whole slanted ink (ascenders leaning past the last word, swashes, t-bars, ink that will be moved in from the left margin), so a line never runs past the page width. Only a single word wider than the line can, and the CLI and the web page warn when one does.
    - Every space counts: two spaces leave twice the word gap, and spaces at the start of a paragraph indent its first line. Trailing spaces, and spaces where a line wraps, take no room. A tab counts as one space.
    - Lines wrap to the page width.
 5. **Even spacing** (`cursive/spacing.py`, `"even_spacing"` in `style.json`)
    - Lowercase letters are re-spaced so the gap between letter bodies is the same for every pair. Bodies are measured without their entry and exit hairlines, since the joins replace those.
    - Round letters tuck in slightly, as they do optically.
    - A capital that doesn't join is kerned tighter, to `capital_gap` (default 0.72 × the letter gap). There's no connector bridging the gap after it, so a full letter gap there reads as too wide.
+   - Punctuation has its own gap, whatever the letter gap: 0.45 x-heights beside `. , ; :`, 0.55 beside `! ?` and 0.6 beside brackets, quotes and other symbols (or the letter gap, if that is smaller). In a widely spaced hand a full stop at the letter gap floats free of its word. A hyphen sits at 0.4 × the letter gap.
+   - A glyph marked `"no_tuck": true` keeps the next letter out from under its ink just above the x-height. Spencerian's F ends its crossbar in a small curl, and a letter tucked under it reads as accented ("Fe" as "Fé"). Most capitals' arms tuck over the next letter well (copperplate W, N), so this is opt-in.
+   - Marks keep further from their neighbours' ink than letters do: 0.3 x-heights, and 0.45 for a hyphen. A hyphen lies along the line at the height of the hairlines, so closer than that it meets them end to end and reads as a join running through it.
 
 Glyphs are plain JSON in `styles/<style>/glyphs/`, in x-height units (baseline y=0, x-height y=1). Variants sit beside the main file:
 
@@ -304,6 +307,7 @@ Each style has about 1,650 pairs: every lowercase pair, plus every capital follo
 - connectors that run backwards
 - extra spacing
 - cutting the top off a letter that starts with a downstroke (an h would turn into an n)
+- cutting into the closed oval an o, a, d, g, q or œ starts on, which leaves it open (an o reads as a c)
 
 For each pair, a search tries alternatives to the defaults and keeps the best:
 
@@ -321,7 +325,7 @@ The search starts from several points (the defaults, and each entry form forced 
 
 The search runs one worker process per CPU (`-j N` to change that); `--capitals` re-runs only the pairs that start with a capital, which are the slowest. The results go in `pairs.json`, which the join engine reads. Re-run `optimise` after editing glyphs. Entries marked `"manual": true` are hand-tuned and are never overwritten.
 
-Pairs that don't join are then kerned so they are spaced like normal letters, with a small clearance for flourishes. The body gap is the style's letter gap, or its tighter `capital_gap` after a capital. Re-run this after changing either in `style.json`:
+Pairs that don't join are then kerned so they are spaced like normal letters, with a small clearance for flourishes. The body gap is the style's letter gap, its tighter `capital_gap` after a capital, or the punctuation gap beside a mark (see *Even spacing*). Re-run this after changing either in `style.json`:
 
 ```bash
 python tools/pairs.py kern spencerian
@@ -366,7 +370,7 @@ Minimum x-height (mm) so 95% of counters keep at least half a pen width of white
 | spencerian | 1.3 | 2.2 | 3.1 |
 | copperplate | 1.6 | 2.6 | 3.6 |
 | formal | 2.1 | 3.5 | 4.9 |
-| modern | 2.1 | 3.5 | 4.9 |
+| modern | 2.1 | 3.6 | 5.0 |
 | signature | 1.8 | 2.9 | 4.1 |
 | flowing | 1.2 | 2.1 | 2.9 |
 | roundhand | 1.4 | 2.3 | 3.2 |
@@ -392,6 +396,8 @@ For fixes that should come from the extractor itself, use `styles/<style>/extrac
 ## Notes on the letter forms
 
 - Pen order comes from heuristics plus hand edits. `python tools/audit.py` lists glyphs whose path looks unusual (for example a stroke drawn up and back down the same line, which is how pointed tops are made), and the editor is the way to change them.
+- Spencerian's F is drawn in one pass: down the stem from its top, round the bottom swash and the left loops, back along the crossbar through the stem and out into the curl that ends it. The traced path went up and back down the stem, and after the curl dropped a spur onto the next letter and came back along the bar, so "Felix" was plotted with a doubled bar and a barb on the e.
+- Spencerian's o in the middle of a word is the word-final o's smooth closed oval followed by the original exit. The traced o crossed itself where the pen came back round, so a join into it left a point on the right and it read as an a ("good" as "gaad").
 - Some source fonts don't connect every letter. To make them join, a few letters have exits that the fonts don't have:
   - Allura (`flowing`): b ends in a small loop at the top of its bowl; d and p end on the baseline instead of a downward flick; s runs back along its base.
   - Alex Brush (`signature`) and Petit Formal Script (`roundhand`): g, j, y (and q in roundhand) get a descender loop that comes back up through the stem; p closes its bowl and leaves along the baseline.

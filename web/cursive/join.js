@@ -291,6 +291,8 @@ export function deferredStrokes(placed, joins) {
       const sx = last[last.length - 1][0] - end[0];
       const sy = last[last.length - 1][1] - end[1];
       out.push([i, bar.map(([x, y], j) => [x + (a[j] / total) * sx, y + (a[j] / total) * sy])]);
+      // apostrophes over these letters' joins (matt's) are still drawn
+      for (let j = i; j <= k; j++) for (const d of placed[j].marks ?? []) out.push([j, d]);
       i = k + 1;
       continue;
     }
@@ -299,6 +301,22 @@ export function deferredStrokes(placed, joins) {
     i++;
   }
   return out;
+}
+
+// The letter's exit where no join carries it on: its hairline trimmed by
+// final_trim, or else ended once it has turned up. A letter with no exit (a
+// closed word-final o, a capital O or V) has no hairline to trim.
+export function unjoinedTail(stroke, glyph) {
+  if (glyph.final_trim > 0) return cutEnd(stroke, glyph.final_trim);
+  if (glyph.exit !== "none") return trimFinalTail(stroke, glyph.lead_out);
+  return stroke;
+}
+
+// Is placed[i] a letter followed by an unjoined mark inside the word (a hyphen,
+// a stop in "e.g.")? Its tail is tidied as at a word's end.
+function endsBeforeMark(placed, i) {
+  return i + 1 < placed.length && /^\p{L}+$/u.test(placed[i].glyph.key)
+    && !/^[\p{L}\p{N}]+$/u.test(placed[i + 1].glyph.key);
 }
 
 export function assembleWord(placed, style) {
@@ -321,13 +339,13 @@ export function assembleWord(placed, style) {
     let arrive = "auto";
     if (joinedIn) [stroke, arrive] = entryStroke(stroke, pg.glyph, placed[i - 1].glyph, prmIn, style.glyph_slant);
     if (joinsOut) stroke = cutEnd(stroke, prmOut.lead_out);
-    // tidy word-final tail, also before trailing punctuation ("Thank,")
-    else if (i === lastLetter && pg.glyph.final_trim > 0) stroke = cutEnd(stroke, pg.glyph.final_trim);
-    else if (i === lastLetter && pg.glyph.exit !== "none") {
-      // a letter with no exit (a closed word-final o, a capital O or V) has no
-      // hairline to trim or carry on: its lead_out, if any, is part of the letter
-      stroke = trimFinalTail(stroke, pg.glyph.lead_out);
-      if (pg.flourish > 0) stroke = flourishClearOfMarks(stroke, pg);
+    else if (i === lastLetter || endsBeforeMark(placed, i)) {
+      // tidy word-final tail, also before trailing punctuation ("Thank,")
+      // and before a mark inside the word (the e of "Robbie-Jo")
+      stroke = unjoinedTail(stroke, pg.glyph);
+      if (i === lastLetter && !(pg.glyph.final_trim > 0) && pg.glyph.exit !== "none" && pg.flourish > 0) {
+        stroke = flourishClearOfMarks(stroke, pg);
+      }
     }
     if (joinedIn && current !== null) {
       const bridge = connector(current, stroke, prmIn.tension, style.glyph_slant, arrive);

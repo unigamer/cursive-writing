@@ -24,6 +24,9 @@ export const DEFAULTS = {
 };
 
 const WHITE_FRAC = 0.5; // cursive/legibility.py
+// cursive/cli.py: lines break on their ink, so only a word wider than the line
+// passes the right margin; this much allows for the wobble added afterwards
+const RIGHT_SLACK_MM = 0.5;
 
 /** Smallest x-height (mm) at which this style's counters stay open. */
 export const minSizeFor = (counterWidth, penMm) => (counterWidth > 0 ? ((1 + WHITE_FRAC) * penMm) / counterWidth : 0.0);
@@ -76,6 +79,11 @@ export function generate(text, style, opts = {}) {
   for (const paths of mm) for (const p of paths) for (const q of p) if (q[1] > bottom) bottom = q[1];
   if (bottom > ph - o.margin) {
     warnings.push(`Text runs past the bottom margin (${bottom.toFixed(0)} mm of ${ph} mm).`);
+  }
+  let right = 0;
+  for (const paths of mm) for (const p of paths) for (const q of p) if (q[0] > right) right = q[0];
+  if (right > pw - o.margin + RIGHT_SLACK_MM) {
+    warnings.push(`A word is wider than the line and runs past the right margin (${right.toFixed(0)} mm of ${pw} mm).`);
   }
   return { svg, mm, page, stats: stats(mm), lines: lines.length, warnings };
 }

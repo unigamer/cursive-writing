@@ -23,7 +23,12 @@ def page_size(spec: str) -> tuple[float, float]:
     if s in PAGES_MM:
         w, h = PAGES_MM[s]
     else:
-        w, h = (float(v) for v in s.split("x"))
+        try:
+            w, h = (float(v) for v in s.split("x"))
+        except ValueError:
+            raise ValueError(f'bad page size "{spec}"') from None
+        if not (np.isfinite(w) and np.isfinite(h) and w > 0 and h > 0):
+            raise ValueError(f'bad page size "{spec}"')
     return (h, w) if land else (w, h)
 
 

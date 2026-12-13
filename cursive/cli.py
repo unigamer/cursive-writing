@@ -16,6 +16,10 @@ from .glyph import STYLES_DIR, Style, missing_chars_warning
 from .layout import layout
 from .render import lines_to_mm, page_size, stats, to_svg
 
+# Lines break on their ink, so only a single word wider than the line passes the
+# right margin; this much is allowed for the wobble added after line breaking.
+RIGHT_SLACK_MM = 0.5
+
 
 def main(argv=None):
     styles = sorted(p.name for p in STYLES_DIR.iterdir() if (p / "glyphs").is_dir()) if STYLES_DIR.exists() else []
@@ -48,13 +52,23 @@ def main(argv=None):
     if args.style == "all":
         ap.error("--style all only works with --list-chars")
 
+    for name, value, least in (("--size", args.size, None), ("--pen", args.pen, None), ("--margin", args.margin, 0.0),
+                               ("--shade", args.shade, 0.0), ("--variation", args.variation, 0.0)):
+        if not np.isfinite(value) or (value <= 0 if least is None else value < least):
+            ap.error(f"{name} must be {'more than 0' if least is None else 'at least 0'} (got {value:g})")
+    try:
+        pw, ph = page_size(args.page)
+    except ValueError as e:
+        ap.error(f"{e}: use a4, a5, a4-landscape, letter or WxH in mm")
+    if 2 * args.margin >= pw:
+        ap.error(f"--margin {args.margin:g} leaves no room on a page {pw:g}mm wide")
+
     text = sys.stdin.read() if args.text == "-" else args.text.replace("\\n", "\n")
     style = Style.load(args.style)
     missing = style.missing_chars(text)
     if missing:
         msg = missing_chars_warning(style.name, missing)
         print(f"warning: {msg[0].lower()}{msg[1:-1]} (see --list-chars)", file=sys.stderr)
-    pw, ph = page_size(args.page)
     lines, mm = make_page(text, style, size=args.size, page=(pw, ph), margin=args.margin, align=args.align,
                           valign=args.valign, seed=args.seed, variation=args.variation, pen=args.pen, shade=args.shade)
     Path(args.out).write_text(to_svg(mm, (pw, ph), args.pen, title=text[:60]))
@@ -71,10 +85,14 @@ def main(argv=None):
                   file=sys.stderr)
     if bottom > ph - args.margin:
         print(f"warning: text runs past the bottom margin ({bottom:.0f}mm of {ph}mm)", file=sys.stderr)
+    right = max((float(p[:, 0].max()) for paths in mm for p in paths), default=0)
+    if right > pw - args.margin + RIGHT_SLACK_MM:
+        print(f"warning: a word is wider than the line and runs past the right margin ({right:.0f}mm of {pw}mm)",
+              file=sys.stderr)
     print(f"{args.out}: {len(lines)} lines, {s['paths']} pen strokes, "
           f"{s['pen_down_mm'] / 1000:.2f} m drawn")
     if args.png:
-        save_png(mm, (pw, ph), args.png)
+        save_png(mm, (pw, ph), args.png, pen_mm=args.pen)
 
 
 def print_chars(style: Style) -> None:

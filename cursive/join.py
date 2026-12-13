@@ -317,6 +317,26 @@ def trim_final_tail(stroke: np.ndarray, lead_out: float) -> np.ndarray:
     return stroke
 
 
+def unjoined_tail(stroke: np.ndarray, glyph: Glyph) -> np.ndarray:
+    """The letter's exit where no join carries it on: its hairline trimmed by
+    final_trim, or else ended once it has turned up (`trim_final_tail`). A
+    letter with no exit (a closed word-final o, a capital O or V) has no
+    hairline to trim: its lead_out, if any, is part of the letter itself."""
+    if glyph.final_trim > 0:
+        return cut_end(stroke, glyph.final_trim)
+    if glyph.exit != "none":
+        return trim_final_tail(stroke, glyph.lead_out)
+    return stroke
+
+
+def ends_before_mark(placed: list[PlacedGlyph], i: int) -> bool:
+    """Is placed[i] a letter followed by an unjoined mark inside the word (a
+    hyphen, a stop in "e.g.")? Its full exit hairline would run up to the mark
+    and read as joined to it, so its tail is tidied as at a word's end."""
+    return (i + 1 < len(placed) and placed[i].glyph.key.isalpha()
+            and not placed[i + 1].glyph.key.isalnum())
+
+
 def _bar_only(pg: PlacedGlyph) -> bool:
     """A t whose only deferred stroke is its crossbar."""
     return pg.glyph.key == "t" and len(pg.deferred) == 1 and len(pg.deferred[0]) > 1
@@ -341,6 +361,8 @@ def deferred_strokes(placed: list[PlacedGlyph], joins: list[tuple[int, int]]) ->
             t = a / a[-1]
             shift = placed[k].deferred[0][-1] - bar[-1]
             out.append((i, bar + t[:, None] * shift))
+            # apostrophes over these letters' joins (matt's) are still drawn
+            out.extend((j, d) for j in range(i, k + 1) for d in placed[j].marks)
             i = k + 1
             continue
         out.extend((i, d) for d in placed[i].deferred)
@@ -369,15 +391,11 @@ def assemble_word(placed: list[PlacedGlyph], style: Style) -> Word:
             stroke, arrive = entry_stroke(stroke, pg.glyph, placed[i - 1].glyph, prm_in, style.glyph_slant)
         if joins_out:
             stroke = cut_end(stroke, prm_out["lead_out"])
-        elif i == last_letter and pg.glyph.final_trim > 0:
+        elif i == last_letter or ends_before_mark(placed, i):
             # tidy word-final tail, also before trailing punctuation ("Thank,")
-            stroke = cut_end(stroke, pg.glyph.final_trim)
-        elif i == last_letter and pg.glyph.exit != "none":
-            # a letter with no exit (a closed word-final o, a capital O or V)
-            # has no hairline to trim or carry on: its lead_out, if any, is
-            # part of the letter itself
-            stroke = trim_final_tail(stroke, pg.glyph.lead_out)
-            if pg.flourish > 0:
+            # and before a mark inside the word (the e of "Robbie-Jo")
+            stroke = unjoined_tail(stroke, pg.glyph)
+            if i == last_letter and pg.glyph.final_trim <= 0 and pg.glyph.exit != "none" and pg.flourish > 0:
                 stroke = flourish_clear_of_marks(stroke, pg)
         if joined_in and current is not None:
             bridge = connector(current, stroke, prm_in["tension"], style.glyph_slant, arrive)

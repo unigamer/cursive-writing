@@ -24,9 +24,9 @@ from .join import connector, cut_end, entry_stroke, pair_params, top_start_varia
 from .spacing import unjoined_dx
 
 NO_JOIN_LOWER = 6.0  # cost of lifting the pen between two lowercase letters
-NO_JOIN_CAPITAL = 1.6
+NO_JOIN_CAPITAL = 1.6  # after a capital, standing alone is often traditional
 OPEN_LOOP = 4.0  # cost of cutting an o/a/d/œ open where a join enters it
-GRID_ABOVE = 0.8  # pairs still scoring worse than this get a joint grid search  # after a capital, standing alone is often traditional
+GRID_ABOVE = 0.8  # pairs still scoring worse than this get a joint grid search
 
 
 # ------------------------------------------------------------- geometry bits
@@ -98,16 +98,41 @@ class JoinResult:
     nxt: np.ndarray  # second glyph as drawn
 
 
-_LOW_LOOP: dict[int, bool] = {}
+# per-glyph caches, keyed by id(glyph); each entry keeps the glyph itself, so
+# its id cannot be reused by another glyph while the entry exists
+_LOW_LOOP: dict[int, tuple[Glyph, bool]] = {}
+_ON_LOOP: dict[tuple[int, float], tuple[Glyph, bool]] = {}
+
+OVAL_LETTERS = "adgoqæœ"  # letters whose opening oval a join must not cut (e opens with a loop but is entered low)
 
 
 def _opens_with_low_loop(b: Glyph) -> bool:
     """Does the letter start low on a closed oval (o, a, d, g, q in many hands)?"""
-    k = id(b)
-    if k not in _LOW_LOOP:
-        # e also opens with a small loop, but is meant to be entered low
-        _LOW_LOOP[k] = b.char in "adgoqæœ" and top_start_variant(b.main.points) is not None
-    return _LOW_LOOP[k]
+    hit = _LOW_LOOP.get(id(b))
+    if hit is None or hit[0] is not b:
+        hit = _LOW_LOOP[id(b)] = (b, b.char in OVAL_LETTERS and top_start_variant(b.main.points) is not None)
+    return hit[1]
+
+
+def _cut_is_on_loop(b: Glyph, lead_in: float) -> bool:
+    """Is the ink between b's own lead-in and `lead_in` part of a closed loop,
+    one the pen comes back past (within 0.08 x-heights) after going round?
+    Cutting it leaves the loop open, wherever the oval starts (roundhand's o
+    starts at its top, so top_start_variant does not apply)."""
+    key = (id(b), round(lead_in, 4))
+    hit = _ON_LOOP.get(key)
+    if hit is None or hit[0] is not b:
+        p = g.resample(b.main.points, 0.02)
+        a = g.arc_lengths(p)
+        cut = np.flatnonzero((a >= b.lead_in + 0.02) & (a <= lead_in))
+        on = False
+        for i in cut:
+            later = a > a[i] + 0.8
+            if later.any() and float(np.min(np.linalg.norm(p[later] - p[i], axis=1))) < 0.08:
+                on = True
+                break
+        hit = _ON_LOOP[key] = (b, on)
+    return hit[1]
 
 
 def _cuts_open_loop(a: Glyph, b: Glyph, prm: dict, slant: float) -> bool:
@@ -115,7 +140,7 @@ def _cuts_open_loop(a: Glyph, b: Glyph, prm: dict, slant: float) -> bool:
     part is the right side of the oval (o, a, d) or the climb into the next
     loop (œ), so the letter is left open. Entering over the top (the
     top-start variant) keeps the oval whole."""
-    if prm["lead_in"] <= b.lead_in + 1e-6 or not _opens_with_low_loop(b):
+    if prm["lead_in"] <= b.lead_in + 1e-6 or b.char not in OVAL_LETTERS:
         return False
     over = prm["over"]
     if over is None:
@@ -124,7 +149,7 @@ def _cuts_open_loop(a: Glyph, b: Glyph, prm: dict, slant: float) -> bool:
         mode = over if over in ("corner", "bottom") else "top"
         if top_start_variant(b.main.points, mode, slant) is not None:
             return False  # lead_in is ignored on this path
-    return True
+    return _opens_with_low_loop(b) or _cut_is_on_loop(b, prm["lead_in"])
 
 
 def _downstroke_start(b: Glyph) -> float:

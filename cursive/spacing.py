@@ -14,7 +14,7 @@ from __future__ import annotations
 import numpy as np
 
 from . import geometry as g
-from .join import cut_end, cut_start
+from .join import cut_end, cut_start, unjoined_tail
 
 HEIGHTS = np.linspace(0.15, 0.85, 8)
 
@@ -94,6 +94,24 @@ def ink_edges(paths, slant: float, side: str) -> float | None:
 
 
 HYPHEN_GAP = 0.4  # x letter_gap: a hyphen binds the two halves of one word
+# Body gap in x-heights next to punctuation, whatever the style's letter gap
+# (the smaller wins). Letters are spaced for their connectors; a full stop or
+# comma at that distance floats free of its word, more so in a widely spaced
+# hand. Marks that stand taller or enclose the word sit a little further off.
+PUNCT_GAPS = {".,;:…": 0.45, "!?": 0.55}
+PUNCT_GAP = 0.6  # brackets, quotes, apostrophes and other symbols
+LETTER_CLEAR = 0.2  # nearest two unjoined letters' ink may come, in x-heights
+MARK_CLEAR = 0.3  # nearest punctuation's ink may come to a neighbour's
+# A hyphen lies along the line at the height of the hairlines, end to end with
+# them: at less than this it reads as a join running through it ("Robbie-J").
+HYPHEN_CLEAR = 0.45
+
+
+def punct_gap(c: str) -> float:
+    """Body gap wanted beside character c (infinite for letters and digits)."""
+    if c.isalnum():
+        return float("inf")
+    return next((v for k, v in PUNCT_GAPS.items() if c in k), PUNCT_GAP)
 
 
 def kern_gap(style, a, b) -> float:
@@ -101,20 +119,30 @@ def kern_gap(style, a, b) -> float:
     lowercase letter has no connector bridging the space, so the same gap as
     between joined letters reads too wide; it gets the tighter capital gap.
     A hyphen is a short mark with no joins either side; at the full letter gap
-    it reads as two separate words ("vibe - coding"), so it sits closer."""
+    it reads as two separate words ("vibe - coding"), so it sits closer.
+    Punctuation keeps its own gap (`punct_gap`), so it stays with its word."""
     if a.char == "-" or b.char == "-":
         return HYPHEN_GAP * style.letter_gap
+    if not (a.char.isalnum() and b.char.isalnum()):
+        return min(style.letter_gap, punct_gap(a.char), punct_gap(b.char))
     if a.char.isupper() and b.char.islower():
         return style.capital_gap
     return style.letter_gap
 
 
-def unjoined_dx(style, a, b, gap: float | None = None, clear: float = 0.2) -> float:
+def unjoined_dx(style, a, b, gap: float | None = None, clear: float | None = None) -> float:
     """Spacing adjustment for a pair drawn WITHOUT a join, so it is kerned like
     normal letters: the body gap matches `kern_gap`, and no part of either
-    letter (flourishes included) comes closer than `clear`."""
+    letter (flourishes included) comes closer than `clear` (LETTER_CLEAR, or
+    MARK_CLEAR beside punctuation)."""
     gap = kern_gap(style, a, b) if gap is None else gap
+    if clear is None:
+        clear = (HYPHEN_CLEAR if "-" in (a.key, b.key) else
+                 LETTER_CLEAR if a.key.isalnum() and b.key.isalnum() else MARK_CLEAR)
     A = [s.points for s in a.strokes]
+    if a.key.isalpha() and not b.key.isalnum():
+        # a letter before a mark ends its tail as at a word's end (join.ends_before_mark)
+        A = [unjoined_tail(p, a) if s is a.main else p for s, p in zip(a.strokes, A)]
     B = [s.points for s in b.strokes]
     ra = ink_edges(A, style.glyph_slant, "right")
     lb = ink_edges(B, style.glyph_slant, "left")
@@ -122,6 +150,7 @@ def unjoined_dx(style, a, b, gap: float | None = None, clear: float = 0.2) -> fl
     dx = 0.0 if ra is None or lb is None else gap + ra - lb - base
     Ap = np.vstack([g.resample(p, 0.03) if len(p) > 1 else p for p in A])
     Bp = np.vstack([g.resample(p, 0.03) if len(p) > 1 else p for p in B])
+    over = overhang_dx(style, Ap, Bp, base, clear) if a.no_tuck and b.key.islower() else -np.inf
     # only the facing sides can touch
     Ap = Ap[Ap[:, 0] > Ap[:, 0].max() - 4.0]
     Bp = Bp[Bp[:, 0] < Bp[:, 0].min() + 4.0]
@@ -145,4 +174,21 @@ def unjoined_dx(style, a, b, gap: float | None = None, clear: float = 0.2) -> fl
                 dx -= 0.02
             else:
                 break
-    return round(float(dx), 3)
+    return round(float(max(dx, over)), 3)
+
+
+ACCENT_BAND = (0.95, 1.8)  # just above the x-height, where a stroke reads as an accent
+
+
+def overhang_dx(style, Ap, Bp, base: float, clear: float) -> float:
+    """Least dx that keeps a glyph's ink just above the x-height from hanging
+    over the lowercase letter after it, for glyphs marked `"no_tuck"`: tucked
+    under Spencerian F, the curl ending its crossbar reads as an accent ("Fe"
+    as "Fé"). Most capitals' arms tuck over the next letter well (copperplate
+    W, N), so this is opt-in. Measured upright, against the upper half of the
+    next letter's body: what the eye sees directly under the stroke."""
+    hang = Ap[(Ap[:, 1] > ACCENT_BAND[0]) & (Ap[:, 1] < ACCENT_BAND[1])]
+    top = Bp[(Bp[:, 1] >= 0.4) & (Bp[:, 1] <= 1.0)]
+    if not len(hang) or not len(top):
+        return -np.inf
+    return float(hang[:, 0].max() + clear - top[:, 0].min() - base)

@@ -539,6 +539,19 @@ def test_contractions_join_under_the_apostrophe(style, text):
     assert lo - 0.35 < centre < hi + 0.35, (lo, centre, hi)
 
 
+@pytest.mark.parametrize("text", ["matt's", "putt'll"])
+def test_apostrophe_after_a_shared_crossbar_is_drawn(style, text):
+    """Joined t's share one crossbar; the apostrophe over the join after them
+    used to be dropped with the t's own deferred strokes (matt's -> matts)."""
+    word = joined_word(style, text)
+    plain = joined_word(style, text.replace("'", ""))
+    if "'" in word.keys:
+        pytest.skip(f"the letters either side of the apostrophe do not join in {style.name}")
+    apostrophe = len(style.options("'", "medi")[0].strokes)
+    deferred = sum(kind == "deferred" for _, kind, _ in word.pieces)
+    assert deferred == sum(kind == "deferred" for _, kind, _ in plain.pieces) + apostrophe
+
+
 def test_apostrophe_between_unjoined_letters_keeps_its_place(style):
     a, b = style.options("O", "init")[0], style.options("B", "medi")[0]
     from cursive.join import pair_params
@@ -560,3 +573,89 @@ def test_quote_marks_keep_their_word_space(style, text):
         xa = mark_x(A[A[:, 1] > -0.05], style.glyph_slant)
         xb = mark_x(B[B[:, 1] > -0.05], style.glyph_slant)
         assert xb.min() - xa.max() > 0.8 * style.word_space, text
+
+
+def test_stored_pair_scores_are_current(style):
+    """Every optimised pair still scores about what pairs.json recorded when it
+    was optimised. A glyph edit or scorer change since then leaves stale
+    joins (after a despur, formal's d joins were stored at 0 and scored 7):
+    re-run tools/pairs.py optimise on the pairs named."""
+    from cursive.join import pair_params
+    from cursive.pairs import evaluate
+
+    stale = []
+    for key, v in style.pairs.items():
+        if "score" not in v or v.get("manual") or len(key) != 2 or not all(c in style.glyphs for c in key):
+            continue
+        a, b = style.glyphs[key[0]][0], style.glyphs[key[1]][0]
+        now = evaluate(style, a, b, pair_params(style, a, b)).score
+        if now > v["score"] + 0.5:
+            stale.append(f"{key}: {v['score']:.1f} -> {now:.1f}")
+    assert not stale, f"{style.name}: pairs.json is stale for " + ", ".join(stale)
+
+
+@pytest.mark.parametrize("pair", ["e-", "-J", "a-", "-b", "y-", "o.", "e,", "y?", "s!", "(a", "e)", "s;"])
+def test_punctuation_kerning_is_current(style, pair):
+    """pairs.json kerning next to punctuation matches `unjoined_dx` (re-run
+    tools/pairs.py kern after a spacing change)."""
+    from cursive.join import pair_params
+    from cursive.spacing import unjoined_dx
+
+    if style.missing_chars(pair) or style.pairs.get(pair, {}).get("manual"):
+        pytest.skip("not in this style")
+    a, b = style.glyphs[pair[0]][0], style.glyphs[pair[1]][0]
+    prm = pair_params(style, a, b)
+    if prm["join"]:
+        pytest.skip("joined")
+    assert prm["dx"] == pytest.approx(unjoined_dx(style, a, b), abs=1e-6)
+
+
+@pytest.mark.parametrize("text", ["Robbie-Jo", "a-b", "Mary-Jane", "well-known", "e.g."])
+def test_marks_inside_a_word_stand_clear(style, text):
+    """A letter before a hyphen (or a stop inside "e.g.") ends its exit
+    hairline as at a word's end, and the mark keeps clear of the letters on
+    both sides. Spencerian's e ran its full hairline up to the hyphen, and the
+    hyphen's tail met the J, so "Robbie-J" read as joined through it."""
+    from cursive.spacing import MARK_CLEAR
+
+    if style.missing_chars(text):
+        pytest.skip("not in this style")
+    word = joined_word(style, text)
+    glyphs = [(p, i) for p, kind, i in word.pieces if kind in ("glyph", "conn")]
+    for m, c in enumerate(text):
+        if c.isalnum():
+            continue
+        mark = np.vstack([g.resample(p, 0.01) for p, i in glyphs if i == m])
+        rest = np.vstack([g.resample(p, 0.01) for p, i in glyphs if i != m and text[i].isalnum()])
+        d = float(np.min(np.linalg.norm(mark[:, None] - rest[None], axis=2)))
+        assert d >= MARK_CLEAR - 0.03, (style.name, text, c, d)
+        if m > 0 and text[m - 1].isalpha():
+            # the letter before the mark ends its tail as at a word's end
+            from cursive.join import unjoined_tail
+
+            tail = [p for p, kind, i in word.pieces if kind == "glyph" and i == m - 1][0]
+            ends = [unjoined_tail(o.main.points, o)[-1] + [word.glyph_x[m - 1], 0.0]
+                    for o in style.options(text[m - 1], "medi")]
+            assert any(np.allclose(tail[-1], e, atol=1e-9) for e in ends), (style.name, text, "tail runs on to the mark")
+
+
+def test_spencerian_F_is_one_clean_pass_clear_of_the_next_letter():
+    """Spencerian F: no spur after the crossbar's curl and no stretch of the
+    stem or bar drawn twice, and the next letter is not tucked under the curl
+    (where it read as an accent: "Felix" as "Félix")."""
+    st = available("spencerian")
+    if st is None:
+        pytest.skip("style spencerian not built")
+    F = st.glyphs["F"][0]
+    p = g.resample(F.main.points, 0.02)
+    a = g.arc_lengths(p)
+    for i in range(0, len(p), 5):  # no point is passed again soon after, the way a retrace is
+        near = (a > a[i] + 0.15) & (a < a[i] + 1.5)
+        if near.any():
+            assert np.min(np.linalg.norm(p[near] - p[i], axis=1)) > 0.03, ("retraced near", p[i])
+    word = joined_word(st, "Fe")
+    curl = np.vstack([q for q, kind, i in word.pieces if kind == "glyph" and i == 0])
+    e = np.vstack([q for q, kind, i in word.pieces if kind == "glyph" and i == 1])
+    hang = curl[(curl[:, 1] > 0.95) & (curl[:, 1] < 1.8)]
+    top = e[(e[:, 1] >= 0.4) & (e[:, 1] <= 1.0)]
+    assert top[:, 0].min() > hang[:, 0].max(), "the e sits under the F's curl"

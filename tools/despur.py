@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cursive import geometry as g  # noqa: E402
 from cursive.despur import despur, remap  # noqa: E402
 from cursive.glyph import STYLES_DIR, glyph_name  # noqa: E402
+from cursive.pairs import split_pair  # noqa: E402
 
 
 def from_end(value: float, old_len: float, new_len: float, cuts) -> float:
@@ -65,15 +66,15 @@ def clean_style(name: str, dry_run: bool = False) -> int:
             for key in ("lead_out", "final_trim"):
                 if d.get(key):
                     d[key] = round(from_end(d[key], old_len, new_len, cuts), 4)
-            # the pair table holds cut points for the letter's main glyph only
-            if f.stem == glyph_name(d["char"]):
-                ch = d["char"]
+            # the pair table holds cut points for the letter's main glyph and
+            # its word-final form ("t.fina")
+            name = d["char"] + f.stem[len(glyph_name(d["char"])):]
+            if name in (d["char"], d["char"] + ".fina"):
                 for pk, e in pairs.items():
-                    if len(pk) != 2:
-                        continue
-                    if pk[0] == ch and e.get("lead_out"):
+                    first, second = split_pair(pk)
+                    if first == name and e.get("lead_out"):
                         e["lead_out"] = round(from_end(e["lead_out"], old_len, new_len, cuts), 4)
-                    if pk[1] == ch and e.get("lead_in"):
+                    if second == name and e.get("lead_in"):
                         e["lead_in"] = round(remap(e["lead_in"], cuts), 4)
             print(f"  {f.name}: {len(cuts)} barb(s), stroke {old_len:.3f} -> {new_len:.3f}")
         if changed and not dry_run:

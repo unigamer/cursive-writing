@@ -26,6 +26,7 @@ from .spacing import unjoined_dx
 NO_JOIN_LOWER = 6.0  # cost of lifting the pen between two lowercase letters
 NO_JOIN_CAPITAL = 1.6  # after a capital, standing alone is often traditional
 OPEN_LOOP = 4.0  # cost of cutting an o/a/d/œ open where a join enters it
+WRONG_SIDE = 5.0  # cost per x-height of connector drawn inside or beyond the next letter
 GRID_ABOVE = 0.8  # pairs still scoring worse than this get a joint grid search
 
 
@@ -84,6 +85,36 @@ def _turning(p: np.ndarray) -> tuple[float, float]:
     ang = np.arctan2(d[:, 1], d[:, 0])
     da = np.abs((np.diff(ang) + np.pi) % (2 * np.pi) - np.pi)
     return float(da.sum()), float(da.max() / 0.02)
+
+
+def _left_edge(P: np.ndarray, y: np.ndarray) -> np.ndarray:
+    """Leftmost x of polyline P at each height in y (inf where P has no ink)."""
+    if len(P) < 2 or not len(y):
+        return np.full(len(y), np.inf)
+    a, b = P[:-1], P[1:]
+    dy = b[:, 1] - a[:, 1]
+    flat = np.abs(dy) < 1e-9
+    t = (y[:, None] - a[None, :, 1]) / np.where(flat, 1.0, dy)[None, :]
+    hit = (t >= 0) & (t <= 1) & ~flat[None, :]
+    return np.where(hit, a[None, :, 0] + t * (b[:, 0] - a[:, 0])[None, :], np.inf).min(axis=1)
+
+
+ASCENDER_LOOPS = "bfhkl"  # their hairline may climb close by on the right and loop over to the left
+
+
+def wrong_side(conn: np.ndarray, nxt: np.ndarray) -> float:
+    """Length of the connector that runs inside or beyond the next letter: to
+    the right of its left edge at the same height. The pen should come up on
+    the near side. Slashing through a bowl (c-a) or slipping under the foot of
+    a stem and climbing its far side (formal r-m) need not cross any ink away
+    from the joint, so the crossing count misses it. Near the top of the
+    x-height a connector may pass over the letter, so that is left out."""
+    q = g.resample(conn, 0.01)
+    y = q[:, 1]
+    m = (y > -0.05) & (y < 0.8)
+    if not m.any():
+        return 0.0
+    return 0.01 * float(np.sum(q[m, 0] - _left_edge(g.resample(nxt, 0.02), y[m]) > 0.04))
 
 
 # ------------------------------------------------------------------- scoring
@@ -201,6 +232,11 @@ def evaluate(style: Style, a: Glyph, b: Glyph, prm: dict) -> JoinResult:
     crossings = _segments_cross(C_in, A_b) + cross_b
     parts["cross"] = 2.5 * crossings
 
+    # the pen comes up on the near side of the next letter, not through it
+    # (an ascender loop crosses its own stem low down, then climbs beside it)
+    free = 0.35 if loop_ok and b.key in ASCENDER_LOOPS else 0.1
+    parts["wrong_side"] = WRONG_SIDE * max(0.0, wrong_side(conn, nxt) - free)
+
     # running on top of a letter (some hugging under an oval is natural, so mild)
     if len(C_in):
         dA = np.min(np.linalg.norm(C_in[:, None, :] - A_b[None, ::2, :], axis=2), axis=1) if len(A_b) else np.full(len(C_in), 9.0)
@@ -231,7 +267,7 @@ def evaluate(style: Style, a: Glyph, b: Glyph, prm: dict) -> JoinResult:
     # below the baseline is only a fault if the connector sinks there itself;
     # rising from a tail that already ends low (capital H, L, Q, U) is natural
     floor = min(-0.05, float(conn[0, 1]) - 0.12)
-    parts["dip"] = 3.0 * max(0.0, floor - lo)
+    parts["dip"] = 8.0 * max(0.0, floor - lo)
     body_end = float(cut_end(A, a.lead_out)[-1, 1])
     if body_end > 0.2:
         # after b, o, v, w the pen is already up in the body of the letter:
@@ -240,7 +276,7 @@ def evaluate(style: Style, a: Glyph, b: Glyph, prm: dict) -> JoinResult:
     if conn[-1, 1] < 0.45 and _opens_with_low_loop(b):
         # sliding in along the baseline under an o/a/d/g/q reads as a tail on
         # the letter; the hairline should rise to the top of the oval instead
-        parts["under"] = 0.8
+        parts["under"] = 2.5
     top_ok = max(conn[0, 1], conn[-1, 1]) + (0.6 if loop_ok else 0.25)
     parts["overshoot"] = 2.0 * max(0.0, hi - top_ok)
 
@@ -308,7 +344,7 @@ def _candidates(style: Style, a: Glyph, b: Glyph, base: dict) -> dict[str, list]
         "lead_out": lo,
         "lead_in": li,
         "tension": [0.3, 0.45, 0.6],
-        "arrive": ["auto", "glyph", "slant", "chord", "retrace"],
+        "arrive": ["auto", "glyph", "slant", "chord", "retrace", "horizontal"],
         # capitals, and two descender loops side by side (fj, gj, jj), may
         # need more room
         "dx": [-0.15, 0.0, 0.15, 0.3, 0.45, 0.6]
@@ -383,9 +419,21 @@ def own_letters(style: Style) -> tuple[list[str], list[str]]:
     return lower, upper
 
 
+def split_pair(key: str) -> tuple[str, str]:
+    """The two glyph names of a pair key: "ab" -> a, b; "at.fina" -> a, t.fina;
+    "t.fina!" -> t.fina, !."""
+    n = 6 if key[1:6] == ".fina" and len(key) > 6 else 1
+    return key[:n], key[n:]
+
+
+def final_forms(style: Style) -> list[str]:
+    """Names of the word-final forms that have their own pair entries."""
+    return sorted(f"{c}.fina" for (c, form), v in style.forms.items() if form == "fina" and not v[0].base)
+
+
 def all_pairs(style: Style) -> list[tuple[str, str]]:
     lower, upper = own_letters(style)
-    return [(x, y) for x in lower + upper for y in lower]
+    return [(x, y) for x in lower + upper for y in lower + final_forms(style)]
 
 
 _WORKER_STYLE: Style | None = None
@@ -399,7 +447,7 @@ def _init_worker(style: Style) -> None:
 def _optimise_one(pair: tuple[str, str]):
     x, y = pair
     style = _WORKER_STYLE
-    a, b = style.glyphs[x][0], style.glyphs[y][0]
+    a, b = style.glyph(x), style.glyph(y)
     best, r, d = optimise_pair(style, a, b)
     return best, r.score, d.score
 
@@ -423,10 +471,11 @@ def optimise_style(style: Style, pairs=None, min_gain: float = 0.15, progress=No
         pool, results = None, map(_optimise_one, pairs)
     try:
         for k, ((x, y), (best, r_score, d_score)) in enumerate(zip(pairs, results)):
-            a, b = style.glyphs[x][0], style.glyphs[y][0]
+            a, b = style.glyph(x), style.glyph(y)
             defaults = pair_params(replace(style, pairs={}), a, b)
             report.append((x + y, d_score, r_score, best))
-            if d_score - r_score > min_gain:
+            # (a form always gets an entry: without one it would use the plain letter's)
+            if d_score - r_score > min_gain or "." in y:
                 keep = {key: best[key] for key in ("join", "dx", "lead_out", "lead_in", "tension", "arrive", "over")
                         if best[key] != defaults[key]}
                 keep["score"] = round(r_score, 3)

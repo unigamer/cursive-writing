@@ -70,6 +70,7 @@ class Glyph:
     hook_retrace: bool = False  # when joined, re-draw the cut lead-in as a flick out and back
     final_trim: float = 0.0  # arc length trimmed from the exit tail when the glyph ends a word
     base: str = ""  # an accented letter composed on this base (é -> e) joins, kerns and pairs like it
+    form: str = ""  # "init" or "fina" for a word-position form (set by Style.load from the file name)
     no_tuck: bool = False  # unjoined, the next letter is kept out from under its ink just above the x-height
 
     @property
@@ -151,6 +152,7 @@ class Style:
             gl = Glyph.from_dict(json.loads(f.read_text()))
             form = form_of(f.stem)
             if form != "base":
+                gl.form = form
                 forms.setdefault((gl.char, form), []).append(gl)
                 continue
             glyphs.setdefault(gl.char, [])
@@ -193,9 +195,26 @@ class Style:
             return self.forms[(ch, position)]
         return self.glyphs.get(ch, [])
 
+    def pair_entry(self, a: Glyph, b: Glyph) -> dict | None:
+        """The stored settings (pairs.json) for a->b. A word-final form may have
+        its own ("at.fina", "t.fina!"), as it can start or end quite unlike the
+        letter's usual form; otherwise it shares the plain pair's."""
+        if b.form == "fina" and (o := self.pairs.get(f"{a.key}{b.key}.fina")) is not None:
+            return o
+        if a.form == "fina" and (o := self.pairs.get(f"{a.key}.fina{b.key}")) is not None:
+            return o
+        return self.pairs.get(a.key + b.key)
+
+    def glyph(self, name: str) -> Glyph:
+        """A glyph by its name in a pair key: "t", or "t.fina" for a form."""
+        ch, form = name[0], name[2:]
+        return self.forms[(ch, form)][0] if form else self.glyphs[ch][0]
+
     def can_join(self, a: Glyph, b: Glyph) -> bool:
         if not (a.char.isalpha() and b.char.isalpha()):
             return False  # digits, punctuation and symbols always stand alone
+        if b.char.isupper():
+            return False  # nothing joins into a capital (USA, McAdam): its pen path starts anywhere
         if a.exit == "none" or b.entry == "none":
             return False
         if a.key in self.no_join_after or b.key in self.no_join_before:

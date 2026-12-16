@@ -1,9 +1,41 @@
 {
- "char": "ß",
+ "char": "\u00df",
  "advance": 0.9966,
  "strokes": [
   {
    "points": [
+    [
+     0.2513,
+     0.9649
+    ],
+    [
+     -0.0145,
+     0.3163
+    ],
+    [
+     -0.1003,
+     0.1322
+    ],
+    [
+     -0.183,
+     -0.0132
+    ],
+    [
+     -0.2484,
+     -0.1059
+    ],
+    [
+     -0.3235,
+     -0.1809
+    ],
+    [
+     -0.3784,
+     -0.2171
+    ],
+    [
+     -0.4126,
+     -0.231
+    ],
     [
      -0.5045,
      -0.25
@@ -283,8 +315,9 @@
  ],
  "lead_in": 0.0,
  "lead_out": 0.0,
- "entry": "low",
+ "entry": "high",
  "exit": "low",
- "source": "PetitFormalScript-Regular.ttf; exit stroke added (fonts' ß has none)",
- "edited": true
+ "source": "PetitFormalScript-Regular.ttf; exit stroke added (fonts' \u00df has none)",
+ "edited": true,
+ "note": "starts on the stem at the x-height, so the letter before joins there"
 }

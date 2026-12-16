@@ -514,7 +514,7 @@ def test_contractions_join_under_the_apostrophe(style, text):
     """An apostrophe between letters that join does not break the word (it
     read as "don 't"): the letters join and the apostrophe is drawn after the
     word, clear of the ink, over the gap between them."""
-    from cursive.join import MARK_CLEAR, _gap2, _sample, pair_params
+    from cursive.join import MARK_CLEAR, _gap2, pair_params, sample
     from cursive.layout import body_extent, mark_x
 
     k = next(i for i, c in enumerate(text) if c in "'’")
@@ -529,7 +529,7 @@ def test_contractions_join_under_the_apostrophe(style, text):
     assert marks, "apostrophe not drawn"
     apos = marks[-1]
     others = [p for p in word.paths if p is not apos]
-    gap = _gap2(_sample(apos), np.vstack([_sample(p) for p in others])) ** 0.5
+    gap = _gap2(sample(apos), np.vstack([sample(p) for p in others])) ** 0.5
     assert gap >= MARK_CLEAR - 0.01
     glyphs = {i: p for p, kind, i in word.pieces if kind == "glyph"}
     lo = body_extent([glyphs[left]], style.glyph_slant)[1]
@@ -537,6 +537,31 @@ def test_contractions_join_under_the_apostrophe(style, text):
     x = mark_x(apos, style.glyph_slant)
     centre = (x.min() + x.max()) / 2
     assert lo - 0.35 < centre < hi + 0.35, (lo, centre, hi)
+
+
+@pytest.mark.parametrize("text", ["Matt's", "Dad's", "it's", "book's", "girl's", "half's", "don't", "we'll"])
+def test_apostrophe_stands_between_its_letters(style, text):
+    """In a steep hand a tall letter leans out over the gap after it: the
+    apostrophe of copperplate "Matt's" stood on top of the t. At its own
+    height it must be wholly to the right of the letter before it and to the
+    left of the one after, and not past the top of a short letter after it."""
+    k = text.index("'")
+    word = joined_word(style, text)
+    if "'" in word.keys:
+        pytest.skip("the letters either side do not join")
+    mark = g.resample([p for p, kind, i in word.pieces if kind == "deferred" and i == k - 1][-1], 0.02)
+    glyphs = {i: g.resample(p, 0.02) for p, kind, i in word.pieces if kind == "glyph"}
+
+    def beside(p):
+        return p[(p[:, 1] > mark[:, 1].min()) & (p[:, 1] < mark[:, 1].max())]
+
+    for q in beside(glyphs[k - 1]):
+        level = mark[np.abs(mark[:, 1] - q[1]) < 0.05]
+        assert level[:, 0].min() > q[0] + 0.05, (style.name, text, "on the letter before")
+    for q in beside(glyphs[k]):
+        level = mark[np.abs(mark[:, 1] - q[1]) < 0.05]
+        assert level[:, 0].max() < q[0] - 0.05, (style.name, text, "on the letter after")
+    assert mark[:, 0].min() < glyphs[k][:, 0].max(), (style.name, text, "past the letter after")
 
 
 @pytest.mark.parametrize("text", ["matt's", "putt'll"])
@@ -581,13 +606,13 @@ def test_stored_pair_scores_are_current(style):
     joins (after a despur, formal's d joins were stored at 0 and scored 7):
     re-run tools/pairs.py optimise on the pairs named."""
     from cursive.join import pair_params
-    from cursive.pairs import evaluate
+    from cursive.pairs import evaluate, split_pair
 
     stale = []
     for key, v in style.pairs.items():
-        if "score" not in v or v.get("manual") or len(key) != 2 or not all(c in style.glyphs for c in key):
+        if "score" not in v or v.get("manual"):
             continue
-        a, b = style.glyphs[key[0]][0], style.glyphs[key[1]][0]
+        a, b = map(style.glyph, split_pair(key))
         now = evaluate(style, a, b, pair_params(style, a, b)).score
         if now > v["score"] + 0.5:
             stale.append(f"{key}: {v['score']:.1f} -> {now:.1f}")
@@ -659,3 +684,63 @@ def test_spencerian_F_is_one_clean_pass_clear_of_the_next_letter():
     hang = curl[(curl[:, 1] > 0.95) & (curl[:, 1] < 1.8)]
     top = e[(e[:, 1] >= 0.4) & (e[:, 1] <= 1.0)]
     assert top[:, 0].min() > hang[:, 0].max(), "the e sits under the F's curl"
+
+
+@pytest.mark.parametrize("text", ["USA", "HELLO", "McAdam", "MARY", "RSVP"])
+def test_nothing_joins_into_a_capital(style, text):
+    """Capitals were joined to capitals with untuned defaults, so connectors
+    slashed right across the letters of any word in capitals."""
+    word = joined_word(style, text)
+    assert not [j for _, j in word.joins if text[j].isupper()]
+
+
+def test_connectors_come_up_on_the_near_side(style):
+    """No connector runs through the next letter or climbs its far side
+    (formal "rm", "can"; signature "today"), whichever forms of the letters
+    are drawn: word-final, word-initial and alternates as well as the main ones."""
+    from tools.audit import through_joins
+
+    # j.init + q: no word starts "jq"
+    bad = [f"{pr} {w}" for w, pr in through_joins(style) if pr != "j.init q"]
+    assert not bad, f"{style.name}: re-run tools/pairs.py optimise on {', '.join(bad)}"
+
+
+def test_letters_have_no_specks_or_near_misses(style):
+    """No stray pen dots (formal h had one at its foot), and no capital's
+    flourish stopping just short of the stem it springs from (spencerian M)."""
+    from tools.audit import all_forms, near_miss, specks
+
+    assert not [n for n, gl in all_forms(style) if specks(gl)]
+    assert not [n for n, gl in all_forms(style) if gl.key.isupper() and near_miss(gl)]
+
+
+@pytest.mark.parametrize("style", STYLES)
+def test_letters_open_without_a_hanging_stub(style):
+    """A lead-in drawn top down and back is left dangling beside the join
+    (copperplate and formal "er", flowing "ev")."""
+    from tools.audit import all_forms, hanging_stub
+
+    assert not [n for n, gl in all_forms(Style.load(style)) if hanging_stub(gl)]
+
+
+def test_spencerian_swirls_meet_their_stems():
+    st = available("spencerian")
+    if st is None:
+        pytest.skip("style spencerian not built")
+    for c in "AKMNÆ":
+        main, swirl = (g.resample(s.points, 0.01) for s in st.glyphs[c][0].strokes)
+        assert np.linalg.norm(main - swirl[-1], axis=1).min() < 0.02, c
+
+
+def test_final_forms_have_their_own_pair_settings():
+    """Formal's word-final t starts at the left end of its crossbar, so the
+    settings of the ordinary t gave it a backward hook ("at", "left")."""
+    st = available("formal")
+    if st is None:
+        pytest.skip("style formal not built")
+    a, t, fina = st.glyph("a"), st.glyph("t"), st.glyph("t.fina")
+    assert fina.form == "fina" and st.pair_entry(a, fina) is st.pairs["at.fina"]
+    assert st.pair_entry(a, t) is st.pairs.get("at")
+    assert st.pair_entry(fina, st.glyph("!")) is st.pairs["t.fina!"]
+    conn = [p for p, kind, i in joined_word(st, "at").pieces if kind == "conn"][0]
+    assert np.diff(conn[:, 0]).min() > -0.01, "the hairline bends back on its way up"

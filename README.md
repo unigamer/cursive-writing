@@ -58,9 +58,9 @@ The same card in each style (x-height 5 mm, seed 3, no shading):
 The Python package is called `cursive-writing` and is imported as `cursive`. The styles are installed with it. Each release attaches a wheel, so another project can pin a version:
 
 ```sh
-pip install "cursive-writing @ https://github.com/unigamer/cursive-writing/releases/download/v0.3.0/cursive_writing-0.3.0-py3-none-any.whl"
+pip install "cursive-writing @ https://github.com/unigamer/cursive-writing/releases/download/v0.3.1/cursive_writing-0.3.1-py3-none-any.whl"
 # or straight from a tag (builds it locally)
-pip install "cursive-writing @ git+https://github.com/unigamer/cursive-writing@v0.3.0"
+pip install "cursive-writing @ git+https://github.com/unigamer/cursive-writing@v0.3.1"
 ```
 
 Either line also works in a `requirements.txt` or under `dependencies` in a `pyproject.toml`. The package needs only numpy and pillow.
@@ -215,9 +215,10 @@ How it stays identical to Python:
 
 - Letters join only **within a word**. A space, line break, punctuation, digit or symbol always lifts the pen.
 - Capitals join only where the style says that's traditional: `"join_capitals"` in `style.json` (Spencerian: H I J L Q U V). Other capitals stand alone, kerned a little tighter than ordinary letters (see *Even spacing*).
+- Nothing joins into a capital, so words typed in capitals ("USA") and names like "McAdam" lift the pen before each one.
 - Each glyph declares whether it can be joined into (`entry`) and whether it joins onward (`exit`). `"none"` means never.
 - `style.json` can block more joins:
-  - `no_join_after`: characters that never join to the next letter (punctuation and digits by default)
+  - `no_join_after`: characters that never join to the next letter (punctuation and digits by default, plus capitals whose exit can't be joined well, such as modern D, whose pen ends under its own bowl)
   - `no_join_before`: characters that never accept a join from the previous letter
   - `no_join_pairs`: individual pairs such as `"Bo"`
 - Everywhere else, letters join.
@@ -268,7 +269,7 @@ How it stays identical to Python:
    - Plus a smooth displacement field applied to whole lines after joining. It wobbles the line without ever breaking a join.
 4. **Layout** (`cursive/layout.py`)
    - Word gaps are measured on the ink in the x-height band, with the slant removed, so descender loops and t-bars don't distort spacing. Punctuation counts in full: quote marks sit above the band, and without them a quote crowded the word beside it (`it's"quite"café`). Marks above the letters are taken to stand upright over the gap below them, not out along the slant.
-   - An apostrophe between two letters that join (`don't`, `we'll`) does not break the word. The letters join, a quarter x-height further apart, and the apostrophe is drawn after the word above the join, kept clear of the ink like an i-dot. Between letters that do not join (`O'Brien`) it keeps its own place.
+   - An apostrophe between two letters that join (`don't`, `we'll`) does not break the word. The letters join, a quarter x-height further apart, and the apostrophe is drawn after the word above the join, kept clear of the ink like an i-dot. A tall letter before it (t, d, l) leans out over that gap in a steep hand, so the apostrophe stays to the right of that letter at its own height, and the next letter moves further along if it needs the room (`Matt's`). Between letters that do not join (`O'Brien`) it keeps its own place.
    - Then the actual ink is checked, flourishes and hairlines included. If any part of a word comes closer to the previous word than the style's `word_clear` (default 0.9 × the letter gap), the word moves right, by at most 1.2 x-heights so spacing stays even. Closer than a letter gap, two words read as one: flowing's exit hairlines and capital lead-ins used to do this ("PaulKevin").
    - Words never touch. A big swash that is still within 0.3 x-heights after that (Spencerian W or J reaching back over the previous word) is pushed further, up to 4 x-heights.
    - Line breaks count these pushes and the line's whole slanted ink (ascenders leaning past the last word, swashes, t-bars, ink that will be moved in from the left margin), so a line never runs past the page width. Only a single word wider than the line can, and the CLI and the web page warn when one does.
@@ -333,9 +334,11 @@ Saving marks the glyph `"edited"` and keeps a timestamped backup in `cursive/sty
 python tools/sheets.py glyphs  copperplate -o glyphs.png [--chars ABC | --all]  # lead-in/out red, start green
 python tools/sheets.py bigrams copperplate -o bigrams.png       # all 26x26 lowercase joins
 python tools/sheets.py word    copperplate hello block -o w.png # letters blue/green, connectors red
-python tools/audit.py [style ...]                               # flags suspicious pen paths
+python tools/audit.py [style ...]                               # flags suspicious pen paths, near misses, hanging stubs and bad joins
 python tools/despur.py [style ...] [--dry-run]                  # cut skeleton barbs at stroke crossings
 ```
+
+Besides odd pen paths, `tools/audit.py` looks for stray pen dots, for capitals' flourishes that stop just short of the stem they spring from, and for joins whose connector runs through the next letter. It draws every pair that joins, in every form of both letters (alternates, word-initial and word-final). The tests fail on these last three.
 
 `tools/despur.py` finds the short out-and-back barbs that skeletonizing leaves where strokes cross (`cursive/despur.py`; extraction runs the same pass) and cuts them out of each glyph, edited ones included. It moves `lead_in`, `lead_out`, `final_trim` and the matching `pairs.json` entries along with the shortened stroke. Re-run `tools/compose_glyphs.py` afterwards.
 
@@ -351,6 +354,7 @@ python tools/pairs.py sheet spencerian --pairs "Ho oa bo" -o some.png
 Each style has about 1,650 pairs: every lowercase pair, plus every capital followed by a lowercase letter (a–z and A–Z, plus æ, œ, ß, Æ and Œ; composed letters such as é use their base letter's pairs). Each join is scored automatically (`cursive/pairs.py`), adding penalties for:
 
 - the connector crossing a letter, or running along on top of one
+- the connector running inside or beyond the next letter instead of coming up on its near side. It may slash through a bowl or slip under a foot without crossing any ink, so counting crossings misses it. Ascenders are allowed a little, as their loops cross low down
 - letters colliding
 - loops, kinks and too much turning
 - connectors that are too long or too far
@@ -378,6 +382,8 @@ For each pair, a search tries alternatives to the defaults and keeps the best:
 The search starts from several points (the defaults, and each entry form forced on) so it doesn't get stuck. Pairs still scoring poorly then get a joint grid search over exit cut, arrival, entry form and spacing, since some fixes need two settings to change at once. In every style, lowercase pairs average a join score of about 0.1, and every lowercase pair joins. Capitals listed in `join_capitals` join; the rest (K, M, N…) end in a flourish that curls under or back to the left, so joining them would cut through the letter, and standing alone is traditional for them.
 
 The search runs one worker process per CPU (`-j N` to change that); `--capitals` re-runs only the pairs that start with a capital, which are the slowest. The results go in `pairs.json`, which the join engine reads. Re-run `optimise` after editing glyphs. Entries marked `"manual": true` are hand-tuned and are never overwritten.
+
+A word-final form can start or end quite unlike the letter's usual form: formal's final t starts at the left end of its crossbar. So these forms have entries of their own, named `at.fina` (a, then the final t) and `t.fina!` (the final t, then a mark). Without one, the plain pair's entry is used.
 
 Pairs that don't join are then kerned so they are spaced like normal letters, with a small clearance for flourishes. The body gap is the style's letter gap, its tighter `capital_gap` after a capital, or the punctuation gap beside a mark (see *Even spacing*). Re-run this after changing either in `style.json`:
 

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 # The import name is `cursive`; the distribution has its own name because
 # "cursive" on PyPI is an unrelated project.
 name = "cursive-writing"
-version = "0.3.0"
+version = "0.3.1"
 description = "Text to joined, single-line cursive script for pen plotters"
 readme = "README.md"
 requires-python = ">=3.10"

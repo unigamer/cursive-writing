@@ -371,6 +371,10 @@
     [
      1.3182,
      0.5591
+    ],
+    [
+     1.3479,
+     0.628
     ]
    ],
    "deferred": false,
@@ -378,9 +382,11 @@
   }
  ],
  "lead_in": 0.294,
- "lead_out": 0.6689,
+ "lead_out": 0.7439,
  "entry": "high",
  "exit": "low",
  "hook_retrace": true,
- "source": "GreatVibes-Regular.ttf [g.alt]"
+ "source": "GreatVibes-Regular.ttf [g.alt]",
+ "edited": true,
+ "note": "tail lengthened to match g's, whose exit cuts it shares"
 }

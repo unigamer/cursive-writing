@@ -5,6 +5,34 @@
   {
    "points": [
     [
+     0.8784,
+     1.5171
+    ],
+    [
+     0.4786,
+     0.9431
+    ],
+    [
+     0.2351,
+     0.5842
+    ],
+    [
+     -0.1733,
+     0.0138
+    ],
+    [
+     -0.3502,
+     -0.2427
+    ],
+    [
+     -0.3702,
+     -0.2628
+    ],
+    [
+     -0.3944,
+     -0.2766
+    ],
+    [
      -0.4909,
      -0.3091
     ],
@@ -327,7 +355,9 @@
  ],
  "lead_in": 0.0,
  "lead_out": 0.894,
- "entry": "low",
+ "entry": "high",
  "exit": "low",
- "source": "PinyonScript-Regular.ttf"
+ "source": "PinyonScript-Regular.ttf",
+ "edited": true,
+ "note": "starts on the stem at the x-height, so the letter before joins there"
 }

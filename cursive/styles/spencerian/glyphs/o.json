@@ -445,7 +445,7 @@
  "lead_out": 0.9038,
  "entry": "low",
  "exit": "low",
- "final_trim": 0.85,
+ "final_trim": 0.92,
  "source": "MonsieurLaDoulaise-Regular.ttf [o: the word-final smooth closed oval, then the original exit]",
  "edited": true
 }

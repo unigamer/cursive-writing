@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from cursive.glyph import STYLES_DIR, Style  # noqa: E402
 from cursive.join import pair_params  # noqa: E402
-from cursive.pairs import all_pairs, evaluate, optimise_style, own_letters  # noqa: E402
+from cursive.pairs import all_pairs, evaluate, final_forms, optimise_style, own_letters, split_pair  # noqa: E402
 
 
 def draw_pair(d, res, ox, oy, scale, label):
@@ -45,7 +45,7 @@ def sheet(style: Style, pairs: list[str], path: str, cols: int = 6, cell=(300, 2
     d = ImageDraw.Draw(img)
     scale = 38
     for k, pr in enumerate(pairs):
-        a, b = style.glyphs[pr[0]][0], style.glyphs[pr[1]][0]
+        a, b = map(style.glyph, split_pair(pr))
         r0 = evaluate(style, a, b, pair_params(base, a, b))
         r1 = evaluate(style, a, b, pair_params(style, a, b))
         cx, cy = (k % cols) * cell[0] * 2, (k // cols) * cell[1]
@@ -76,7 +76,7 @@ def main():
     sdir = STYLES_DIR / args.style
 
     if args.cmd == "optimise":
-        pairs = [tuple(p) for p in args.pairs.split()] if args.pairs else all_pairs(style)
+        pairs = [split_pair(p) for p in args.pairs.split()] if args.pairs else all_pairs(style)
         if args.capitals:
             pairs = [p for p in pairs if p[0].isupper()]
         t0 = time.time()
@@ -118,17 +118,22 @@ def main():
         letters = lower + upper
         # composed letters (é) share their base letter's entries
         others = [c for c, v in style.glyphs.items() if not c.isalpha() and not v[0].base]
-        firsts = letters + others
-        seconds = letters + others
+        finals = final_forms(style)
+        firsts = letters + others + finals
+        seconds = letters + others + finals
         n = 0
         for x in firsts:
             for y in seconds:
-                a, b = style.glyphs[x][0], style.glyphs[y][0]
+                if x in finals and y not in others:
+                    continue  # a word-final form is only ever followed by a mark
+                a, b = style.glyph(x), style.glyph(y)
                 if pair_params(style, a, b)["join"] or table.get(x + y, {}).get("manual"):
                     continue
                 if x in others and y in others and not (x.isdigit() and y.isdigit()):
                     continue  # symbol next to symbol: rare, default spacing will do
                 entry = table.setdefault(x + y, {})
+                if not style.can_join(a, b):
+                    entry.clear()  # settings of a join since ruled out (no_join_after)
                 entry["join"] = False
                 entry["dx"] = unjoined_dx(style, a, b)
                 n += 1
@@ -141,7 +146,7 @@ def main():
     names = args.pairs.split() if args.pairs else ["".join(p) for p in all_pairs(style)]
     scored = []
     for pr in names:
-        a, b = style.glyphs[pr[0]][0], style.glyphs[pr[1]][0]
+        a, b = map(style.glyph, split_pair(pr))
         s0 = evaluate(style, a, b, pair_params(base, a, b)).score
         s1 = evaluate(style, a, b, pair_params(style, a, b)).score
         scored.append((pr, s0, s1))

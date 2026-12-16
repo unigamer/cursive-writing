@@ -60,6 +60,7 @@ export function loadStyle(bundle) {
     const gl = glyphFromDict(data);
     const form = formOf(stem);
     if (form !== "base") {
+      gl.form = form;
       const k = `${gl.char}|${form}`;
       if (!forms.has(k)) forms.set(k, []);
       forms.get(k).push(gl);
@@ -107,8 +108,22 @@ export function options(style, ch, position) {
   return style.glyphs.get(ch) ?? [];
 }
 
+/** Stored settings for a->b; a word-final form may have its own (see Style.pair_entry). */
+export function pairEntry(style, a, b) {
+  if (b.form === "fina") {
+    const o = style.pairs[`${a.key}${b.key}.fina`];
+    if (o) return o;
+  }
+  if (a.form === "fina") {
+    const o = style.pairs[`${a.key}.fina${b.key}`];
+    if (o) return o;
+  }
+  return style.pairs[a.key + b.key];
+}
+
 export function canJoin(style, a, b) {
   if (!(isAlpha(a.char) && isAlpha(b.char))) return false;
+  if (isUpper(b.char)) return false; // nothing joins into a capital (USA, McAdam)
   if (a.exit === "none" || b.entry === "none") return false;
   if (style.no_join_after.has(a.key) || style.no_join_before.has(b.key)) return false;
   return !style.no_join_pairs.has(a.key + b.key);

@@ -5,7 +5,7 @@
 // replaced by one connector curve. Joins never cross word boundaries.
 
 import * as g from "./geometry.js";
-import { canJoin } from "./style.js";
+import { canJoin, pairEntry } from "./style.js";
 
 const TANGENT_PROBE = 0.06;
 
@@ -66,7 +66,7 @@ export function pairParams(style, a, b) {
     arrive: "auto",
     over: null,
   };
-  const o = style.pairs[a.key + b.key];
+  const o = pairEntry(style, a, b);
   if (o) {
     for (const k of Object.keys(o)) if (k in p) p[k] = o[k];
     if (!canJoin(style, a, b)) p.join = false;
@@ -171,7 +171,7 @@ const FLOURISH_MARK_CLEAR = 0.35;
 const MARK_NUDGE = [[0.0, 1.0], [0.6, 0.8], [-0.6, 0.8], [1.0, 0.0], [-1.0, 0.0]];
 const MARK_NUDGE_STEPS = 15;
 
-const sample = (p) => (p.length > 1 ? g.resample(p, 0.02) : p);
+export const sample = (p) => (p.length > 1 ? g.resample(p, 0.02) : p);
 
 /** Squared distance between the closest points of two point sets. */
 function gap2(a, b, ox = 0.0, oy = 0.0) {

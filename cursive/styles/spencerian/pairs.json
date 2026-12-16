@@ -165,6 +165,10 @@
    "join": false,
    "dx": -0.918
   },
+  "!o.fina": {
+   "join": false,
+   "dx": -0.918
+  },
   "!p": {
    "join": false,
    "dx": -0.583
@@ -390,6 +394,10 @@
    "dx": 0.0
   },
   "\"o": {
+   "join": false,
+   "dx": 0.0
+  },
+  "\"o.fina": {
    "join": false,
    "dx": 0.0
   },
@@ -621,6 +629,10 @@
    "join": false,
    "dx": -0.861
   },
+  "#o.fina": {
+   "join": false,
+   "dx": -0.861
+  },
   "#p": {
    "join": false,
    "dx": -0.586
@@ -846,6 +858,10 @@
    "dx": -0.257
   },
   "$o": {
+   "join": false,
+   "dx": -0.537
+  },
+  "$o.fina": {
    "join": false,
    "dx": -0.537
   },
@@ -1077,6 +1093,10 @@
    "join": false,
    "dx": -0.414
   },
+  "%o.fina": {
+   "join": false,
+   "dx": -0.415
+  },
   "%p": {
    "join": false,
    "dx": -0.079
@@ -1302,6 +1322,10 @@
    "dx": -0.094
   },
   "&o": {
+   "join": false,
+   "dx": -0.374
+  },
+  "&o.fina": {
    "join": false,
    "dx": -0.374
   },
@@ -1533,6 +1557,10 @@
    "join": false,
    "dx": 0.0
   },
+  "'o.fina": {
+   "join": false,
+   "dx": 0.0
+  },
   "'p": {
    "join": false,
    "dx": 0.0
@@ -1639,7 +1667,7 @@
   },
   "(K": {
    "join": false,
-   "dx": -0.491
+   "dx": -0.531
   },
   "(L": {
    "join": false,
@@ -1651,7 +1679,7 @@
   },
   "(N": {
    "join": false,
-   "dx": -0.341
+   "dx": -0.421
   },
   "(O": {
    "join": false,
@@ -1758,6 +1786,10 @@
    "dx": -0.725
   },
   "(o": {
+   "join": false,
+   "dx": -1.005
+  },
+  "(o.fina": {
    "join": false,
    "dx": -1.005
   },
@@ -1989,6 +2021,10 @@
    "join": false,
    "dx": -1.009
   },
+  ")o.fina": {
+   "join": false,
+   "dx": -1.009
+  },
   ")p": {
    "join": false,
    "dx": -0.673
@@ -2214,6 +2250,10 @@
    "dx": 0.0
   },
   "*o": {
+   "join": false,
+   "dx": 0.0
+  },
+  "*o.fina": {
    "join": false,
    "dx": 0.0
   },
@@ -2445,6 +2485,10 @@
    "join": false,
    "dx": -1.213
   },
+  "+o.fina": {
+   "join": false,
+   "dx": -1.213
+  },
   "+p": {
    "join": false,
    "dx": -0.878
@@ -2670,6 +2714,10 @@
    "dx": -0.188
   },
   ",o": {
+   "join": false,
+   "dx": -0.468
+  },
+  ",o.fina": {
    "join": false,
    "dx": -0.468
   },
@@ -2901,6 +2949,10 @@
    "join": false,
    "dx": -0.16
   },
+  "-o.fina": {
+   "join": false,
+   "dx": -0.16
+  },
   "-p": {
    "join": false,
    "dx": 0.296
@@ -3129,6 +3181,10 @@
    "join": false,
    "dx": -0.402
   },
+  ".o.fina": {
+   "join": false,
+   "dx": -0.402
+  },
   ".p": {
    "join": false,
    "dx": -0.066
@@ -3354,6 +3410,10 @@
    "dx": -0.485
   },
   "/o": {
+   "join": false,
+   "dx": -0.765
+  },
+  "/o.fina": {
    "join": false,
    "dx": -0.765
   },
@@ -3625,6 +3685,10 @@
    "join": false,
    "dx": -0.337
   },
+  "0o.fina": {
+   "join": false,
+   "dx": -0.337
+  },
   "0p": {
    "join": false,
    "dx": -0.001
@@ -3890,6 +3954,10 @@
    "dx": -0.203
   },
   "1o": {
+   "join": false,
+   "dx": -0.483
+  },
+  "1o.fina": {
    "join": false,
    "dx": -0.483
   },
@@ -4161,6 +4229,10 @@
    "join": false,
    "dx": -0.245
   },
+  "2o.fina": {
+   "join": false,
+   "dx": -0.245
+  },
   "2p": {
    "join": false,
    "dx": 0.09
@@ -4211,7 +4283,7 @@
   },
   "2\u00df": {
    "join": false,
-   "dx": -0.166
+   "dx": -0.165
   },
   "2\u00e6": {
    "join": false,
@@ -4426,6 +4498,10 @@
    "dx": -0.126
   },
   "3o": {
+   "join": false,
+   "dx": -0.406
+  },
+  "3o.fina": {
    "join": false,
    "dx": -0.406
   },
@@ -4697,6 +4773,10 @@
    "join": false,
    "dx": 0.01
   },
+  "4o.fina": {
+   "join": false,
+   "dx": 0.009
+  },
   "4p": {
    "join": false,
    "dx": 0.345
@@ -4962,6 +5042,10 @@
    "dx": -0.252
   },
   "5o": {
+   "join": false,
+   "dx": -0.532
+  },
+  "5o.fina": {
    "join": false,
    "dx": -0.532
   },
@@ -5233,6 +5317,10 @@
    "join": false,
    "dx": -0.185
   },
+  "6o.fina": {
+   "join": false,
+   "dx": -0.185
+  },
   "6p": {
    "join": false,
    "dx": 0.31
@@ -5501,6 +5589,10 @@
    "join": false,
    "dx": -0.653
   },
+  "7o.fina": {
+   "join": false,
+   "dx": -0.653
+  },
   "7p": {
    "join": false,
    "dx": -0.318
@@ -5551,7 +5643,7 @@
   },
   "7\u00df": {
    "join": false,
-   "dx": -0.654
+   "dx": -0.653
   },
   "7\u00e6": {
    "join": false,
@@ -5766,6 +5858,10 @@
    "dx": 0.027
   },
   "8o": {
+   "join": false,
+   "dx": -0.253
+  },
+  "8o.fina": {
    "join": false,
    "dx": -0.253
   },
@@ -6037,6 +6133,10 @@
    "join": false,
    "dx": -0.479
   },
+  "9o.fina": {
+   "join": false,
+   "dx": -0.479
+  },
   "9p": {
    "join": false,
    "dx": -0.143
@@ -6262,6 +6362,10 @@
    "dx": -0.186
   },
   ":o": {
+   "join": false,
+   "dx": -0.466
+  },
+  ":o.fina": {
    "join": false,
    "dx": -0.466
   },
@@ -6493,6 +6597,10 @@
    "join": false,
    "dx": -0.553
   },
+  ";o.fina": {
+   "join": false,
+   "dx": -0.553
+  },
   ";p": {
    "join": false,
    "dx": -0.218
@@ -6543,7 +6651,7 @@
   },
   ";\u00df": {
    "join": false,
-   "dx": -0.534
+   "dx": -0.533
   },
   ";\u00e6": {
    "join": false,
@@ -6718,6 +6826,10 @@
    "dx": 0.0
   },
   "=o": {
+   "join": false,
+   "dx": 0.0
+  },
+  "=o.fina": {
    "join": false,
    "dx": 0.0
   },
@@ -6949,6 +7061,10 @@
    "join": false,
    "dx": -1.449
   },
+  "?o.fina": {
+   "join": false,
+   "dx": -1.449
+  },
   "?p": {
    "join": false,
    "dx": -1.114
@@ -6999,7 +7115,7 @@
   },
   "?\u00df": {
    "join": false,
-   "dx": -1.45
+   "dx": -1.449
   },
   "?\u00e6": {
    "join": false,
@@ -7177,6 +7293,10 @@
    "join": false,
    "dx": -0.37
   },
+  "@o.fina": {
+   "join": false,
+   "dx": -0.37
+  },
   "@p": {
    "join": false,
    "dx": -0.035
@@ -7227,7 +7347,7 @@
   },
   "@\u00df": {
    "join": false,
-   "dx": -0.371
+   "dx": -0.37
   },
   "@\u00e6": {
    "join": false,
@@ -7443,7 +7563,7 @@
   },
   "AU": {
    "join": false,
-   "dx": 0.2
+   "dx": 0.42
   },
   "AV": {
    "join": false,
@@ -7459,7 +7579,7 @@
   },
   "AY": {
    "join": false,
-   "dx": 0.069
+   "dx": 0.289
   },
   "AZ": {
    "join": false,
@@ -7522,6 +7642,10 @@
    "dx": -0.178
   },
   "Ao": {
+   "join": false,
+   "dx": -0.457
+  },
+  "Ao.fina": {
    "join": false,
    "dx": -0.457
   },
@@ -7925,6 +8049,10 @@
    "join": false,
    "dx": -0.079
   },
+  "Bo.fina": {
+   "join": false,
+   "dx": -0.08
+  },
   "Bp": {
    "join": false,
    "dx": 0.256
@@ -8161,6 +8289,110 @@
    "join": false,
    "dx": 0.141
   },
+  "CA": {
+   "join": false,
+   "dx": 0.536
+  },
+  "CB": {
+   "join": false,
+   "dx": 0.335
+  },
+  "CC": {
+   "join": false,
+   "dx": 0.408
+  },
+  "CD": {
+   "join": false,
+   "dx": -0.556
+  },
+  "CE": {
+   "join": false,
+   "dx": 0.448
+  },
+  "CF": {
+   "join": false,
+   "dx": 0.361
+  },
+  "CG": {
+   "join": false,
+   "dx": 0.296
+  },
+  "CH": {
+   "join": false,
+   "dx": 0.759
+  },
+  "CI": {
+   "join": false,
+   "dx": 0.486
+  },
+  "CJ": {
+   "join": false,
+   "dx": 0.886
+  },
+  "CK": {
+   "join": false,
+   "dx": 0.335
+  },
+  "CL": {
+   "join": false,
+   "dx": -0.192
+  },
+  "CM": {
+   "join": false,
+   "dx": 0.443
+  },
+  "CN": {
+   "join": false,
+   "dx": 0.445
+  },
+  "CO": {
+   "join": false,
+   "dx": 1.947
+  },
+  "CP": {
+   "join": false,
+   "dx": 0.278
+  },
+  "CQ": {
+   "join": false,
+   "dx": 0.213
+  },
+  "CR": {
+   "join": false,
+   "dx": 0.335
+  },
+  "CS": {
+   "join": false,
+   "dx": 0.291
+  },
+  "CT": {
+   "join": false,
+   "dx": 0.24
+  },
+  "CU": {
+   "join": false,
+   "dx": 3.207
+  },
+  "CV": {
+   "join": false,
+   "dx": 0.483
+  },
+  "CW": {
+   "join": false,
+   "dx": 1.213
+  },
+  "CX": {
+   "join": false,
+   "dx": 1.222
+  },
+  "CY": {
+   "join": false,
+   "dx": 3.075
+  },
+  "CZ": {
+   "join": false,
+   "dx": 0.445
+  },
   "Ca": {
    "join": false,
    "dx": -0.391,
@@ -8290,6 +8522,16 @@
    "score": 1.6,
    "was": 14.43
   },
+  "Co.fina": {
+   "join": false,
+   "dx": -0.391,
+   "lead_out": 0.6,
+   "tension": 0.3,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.6,
+   "was": 17.182
+  },
   "Cp": {
    "join": false,
    "dx": -0.055,
@@ -8412,15 +8654,18 @@
    "join": false,
    "dx": -0.958
   },
+  "C\u00c6": {
+   "join": false,
+   "dx": 0.535
+  },
   "C\u00df": {
    "join": false,
    "dx": -0.391,
    "lead_out": 0.15,
-   "lead_in": 0.3,
-   "tension": 0.6,
-   "arrive": "chord",
+   "tension": 0.3,
+   "arrive": "retrace",
    "score": 1.6,
-   "was": 23.226
+   "was": 12.153
   },
   "C\u00e6": {
    "join": false,
@@ -8430,6 +8675,10 @@
    "tension": 0.6,
    "score": 1.6,
    "was": 17.624
+  },
+  "C\u0152": {
+   "join": false,
+   "dx": 1.944
   },
   "C\u0153": {
    "join": false,
@@ -8595,7 +8844,7 @@
   },
   "DA": {
    "join": false,
-   "dx": 0.132
+   "dx": -0.088
   },
   "DB": {
    "join": false,
@@ -8615,7 +8864,7 @@
   },
   "DF": {
    "join": false,
-   "dx": -0.083
+   "dx": -0.063
   },
   "DG": {
    "join": false,
@@ -8635,7 +8884,7 @@
   },
   "DK": {
    "join": false,
-   "dx": 0.251
+   "dx": -0.049
   },
   "DL": {
    "join": false,
@@ -8643,11 +8892,11 @@
   },
   "DM": {
    "join": false,
-   "dx": 0.2
+   "dx": -0.06
   },
   "DN": {
    "join": false,
-   "dx": 0.381
+   "dx": 0.061
   },
   "DO": {
    "join": false,
@@ -8757,6 +9006,10 @@
    "join": false,
    "dx": -1.034
   },
+  "Do.fina": {
+   "join": false,
+   "dx": -1.034
+  },
   "Dp": {
    "join": false,
    "dx": -0.699
@@ -8823,11 +9076,11 @@
   },
   "D\u00c6": {
    "join": false,
-   "dx": 0.151
+   "dx": -0.089
   },
   "D\u00df": {
    "join": false,
-   "dx": -1.035
+   "dx": -1.034
   },
   "D\u00e6": {
    "join": false,
@@ -8993,6 +9246,110 @@
    "join": false,
    "dx": 0.004
   },
+  "EA": {
+   "join": false,
+   "dx": 0.399
+  },
+  "EB": {
+   "join": false,
+   "dx": 0.198
+  },
+  "EC": {
+   "join": false,
+   "dx": 0.571
+  },
+  "ED": {
+   "join": false,
+   "dx": -0.333
+  },
+  "EE": {
+   "join": false,
+   "dx": 0.311
+  },
+  "EF": {
+   "join": false,
+   "dx": 0.224
+  },
+  "EG": {
+   "join": false,
+   "dx": 0.179
+  },
+  "EH": {
+   "join": false,
+   "dx": 1.002
+  },
+  "EI": {
+   "join": false,
+   "dx": 0.349
+  },
+  "EJ": {
+   "join": false,
+   "dx": 1.009
+  },
+  "EK": {
+   "join": false,
+   "dx": 0.198
+  },
+  "EL": {
+   "join": false,
+   "dx": -0.329
+  },
+  "EM": {
+   "join": false,
+   "dx": 0.306
+  },
+  "EN": {
+   "join": false,
+   "dx": 0.308
+  },
+  "EO": {
+   "join": false,
+   "dx": 2.19
+  },
+  "EP": {
+   "join": false,
+   "dx": 0.141
+  },
+  "EQ": {
+   "join": false,
+   "dx": 0.436
+  },
+  "ER": {
+   "join": false,
+   "dx": 0.198
+  },
+  "ES": {
+   "join": false,
+   "dx": 0.154
+  },
+  "ET": {
+   "join": false,
+   "dx": 0.103
+  },
+  "EU": {
+   "join": false,
+   "dx": 3.43
+  },
+  "EV": {
+   "join": false,
+   "dx": 0.346
+  },
+  "EW": {
+   "join": false,
+   "dx": 1.296
+  },
+  "EX": {
+   "join": false,
+   "dx": 1.385
+  },
+  "EY": {
+   "join": false,
+   "dx": 3.298
+  },
+  "EZ": {
+   "join": false,
+   "dx": 0.308
+  },
   "Ea": {
    "join": false,
    "dx": -0.528,
@@ -9122,6 +9479,15 @@
    "score": 1.6,
    "was": 9.039
   },
+  "Eo.fina": {
+   "join": false,
+   "dx": -0.528,
+   "tension": 0.3,
+   "arrive": "slant",
+   "over": "bottom",
+   "score": 1.6,
+   "was": 11.792
+  },
   "Ep": {
    "join": false,
    "dx": -0.192,
@@ -9243,14 +9609,17 @@
    "join": false,
    "dx": -1.095
   },
+  "E\u00c6": {
+   "join": false,
+   "dx": 0.398
+  },
   "E\u00df": {
    "join": false,
    "dx": -0.528,
    "lead_out": 0.15,
-   "lead_in": 0.3,
    "arrive": "chord",
    "score": 1.6,
-   "was": 23.92
+   "was": 13.373
   },
   "E\u00e6": {
    "join": false,
@@ -9260,6 +9629,10 @@
    "tension": 0.3,
    "score": 1.6,
    "was": 18.483
+  },
+  "E\u0152": {
+   "join": false,
+   "dx": 2.187
   },
   "E\u0153": {
    "join": false,
@@ -9325,7 +9698,7 @@
   },
   "F&": {
    "join": false,
-   "dx": 0.993
+   "dx": 1.113
   },
   "F'": {
    "join": false,
@@ -9333,7 +9706,7 @@
   },
   "F(": {
    "join": false,
-   "dx": 2.372
+   "dx": 2.552
   },
   "F)": {
    "join": false,
@@ -9361,7 +9734,7 @@
   },
   "F/": {
    "join": false,
-   "dx": 2.314
+   "dx": 2.414
   },
   "F0": {
    "join": false,
@@ -9417,7 +9790,7 @@
   },
   "F?": {
    "join": false,
-   "dx": 3.659
+   "dx": 4.019
   },
   "F@": {
    "join": false,
@@ -9425,23 +9798,23 @@
   },
   "FA": {
    "join": false,
-   "dx": 2.204
+   "dx": 2.064
   },
   "FB": {
    "join": false,
-   "dx": 1.903
+   "dx": 2.083
   },
   "FC": {
    "join": false,
-   "dx": 3.976
+   "dx": 4.036
   },
   "FD": {
    "join": false,
-   "dx": 2.673
+   "dx": 2.893
   },
   "FE": {
    "join": false,
-   "dx": 3.296
+   "dx": 3.336
   },
   "FF": {
    "join": false,
@@ -9449,7 +9822,7 @@
   },
   "FG": {
    "join": false,
-   "dx": 3.805
+   "dx": 3.825
   },
   "FH": {
    "join": false,
@@ -9465,19 +9838,19 @@
   },
   "FK": {
    "join": false,
-   "dx": 2.343
+   "dx": 2.123
   },
   "FL": {
    "join": false,
-   "dx": 2.096
+   "dx": 2.176
   },
   "FM": {
    "join": false,
-   "dx": 2.331
+   "dx": 2.151
   },
   "FN": {
    "join": false,
-   "dx": 2.493
+   "dx": 2.253
   },
   "FO": {
    "join": false,
@@ -9485,23 +9858,23 @@
   },
   "FP": {
    "join": false,
-   "dx": 1.726
+   "dx": 1.946
   },
   "FQ": {
    "join": false,
-   "dx": 3.261
+   "dx": 3.441
   },
   "FR": {
    "join": false,
-   "dx": 1.903
+   "dx": 2.083
   },
   "FS": {
    "join": false,
-   "dx": -1.16
+   "dx": 0.18
   },
   "FT": {
    "join": false,
-   "dx": 1.709
+   "dx": -0.451
   },
   "FU": {
    "join": false,
@@ -9509,15 +9882,15 @@
   },
   "FV": {
    "join": false,
-   "dx": 2.431
+   "dx": 2.711
   },
   "FW": {
    "join": false,
-   "dx": 3.882
+   "dx": 4.082
   },
   "FX": {
    "join": false,
-   "dx": 4.011
+   "dx": 4.091
   },
   "FY": {
    "join": false,
@@ -9525,230 +9898,115 @@
   },
   "FZ": {
    "join": false,
-   "dx": 2.233
+   "dx": 2.453
   },
   "Fa": {
    "join": false,
-   "dx": 0.077,
-   "lead_out": 0.45,
-   "tension": 0.3,
-   "arrive": "glyph",
-   "over": "bottom",
-   "score": 1.6,
-   "was": 16.944
+   "dx": 0.077
   },
   "Fb": {
    "join": false,
-   "dx": -0.011,
-   "lead_out": 1.612,
-   "arrive": "chord",
-   "score": 4.6,
-   "was": 12.127
+   "dx": -0.011
   },
   "Fc": {
    "join": false,
-   "dx": 0.071,
-   "lead_out": 1.612,
-   "lead_in": 0.765,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 17.065
+   "dx": 0.071
   },
   "Fd": {
    "join": false,
-   "dx": 0.077,
-   "lead_out": 0.0,
-   "lead_in": 0.15,
-   "tension": 0.3,
-   "score": 1.6,
-   "was": 17.233
+   "dx": 0.077
   },
   "Fe": {
    "join": false,
-   "dx": 0.066,
-   "lead_out": 1.612,
-   "arrive": "chord",
-   "score": 1.6,
-   "was": 28.049
+   "dx": 0.066
   },
   "Ff": {
    "join": false,
-   "dx": 0.013,
-   "lead_out": 1.612,
-   "arrive": "chord",
-   "score": 4.6,
-   "was": 17.489
+   "dx": 0.013
   },
   "Fg": {
    "join": false,
-   "dx": 0.086,
-   "lead_out": 0.631,
-   "lead_in": 0.15,
-   "tension": 0.3,
-   "over": "bottom",
-   "score": 1.6,
-   "was": 17.023
+   "dx": 0.086
   },
   "Fh": {
    "join": false,
-   "dx": 0.019,
-   "lead_out": 1.612,
-   "arrive": "chord",
-   "score": 4.6,
-   "was": 17.064
+   "dx": 0.019
   },
   "Fi": {
    "join": false,
-   "dx": 0.069,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "arrive": "retrace",
-   "score": 1.6,
-   "was": 14.704
+   "dx": 0.069
   },
   "Fj": {
    "join": false,
-   "dx": 0.047,
-   "lead_out": 1.612,
-   "lead_in": 0.15,
-   "arrive": "chord",
-   "score": 1.6,
-   "was": 14.579
+   "dx": 0.047
   },
   "Fk": {
    "join": false,
-   "dx": 0.018,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 4.6,
-   "was": 17.066
+   "dx": 0.018
   },
   "Fl": {
    "join": false,
-   "dx": -0.007,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "score": 4.6,
-   "was": 12.125
+   "dx": -0.007
   },
   "Fm": {
    "join": false,
-   "dx": 0.474,
-   "lead_out": 1.612,
-   "lead_in": 1.024,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 11.781
+   "dx": 0.474
   },
   "Fn": {
    "join": false,
-   "dx": 0.489,
-   "lead_out": 1.612,
-   "lead_in": 0.929,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 11.773
+   "dx": 0.489
   },
   "Fo": {
    "join": false,
    "dx": 0.04
   },
+  "Fo.fina": {
+   "join": false,
+   "dx": 0.05
+  },
   "Fp": {
    "join": false,
-   "dx": 0.512,
-   "lead_out": 1.612,
-   "lead_in": 1.186,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 11.675
+   "dx": 0.512
   },
   "Fq": {
    "join": false,
-   "dx": 0.079,
-   "lead_out": 0.45,
-   "tension": 0.3,
-   "arrive": "slant",
-   "score": 1.6,
-   "was": 21.17
+   "dx": 0.079
   },
   "Fr": {
    "join": false,
-   "dx": 0.473,
-   "lead_out": 1.612,
-   "lead_in": 1.143,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 11.666
+   "dx": 0.473
   },
   "Fs": {
    "join": false,
-   "dx": 0.406,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 1.6,
-   "was": 11.845
+   "dx": 0.406
   },
   "Ft": {
    "join": false,
-   "dx": 0.014,
-   "lead_out": 0.0,
-   "lead_in": 0.15,
-   "arrive": "glyph",
-   "score": 4.6,
-   "was": 16.614
+   "dx": 0.014
   },
   "Fu": {
    "join": false,
-   "dx": 0.058,
-   "lead_out": 1.612,
-   "lead_in": 0.15,
-   "arrive": "retrace",
-   "score": 1.6,
-   "was": 14.543
+   "dx": 0.058
   },
   "Fv": {
    "join": false,
-   "dx": 0.475,
-   "lead_out": 1.612,
-   "lead_in": 0.801,
-   "arrive": "chord",
-   "score": 1.6,
-   "was": 11.87
+   "dx": 0.475
   },
   "Fw": {
    "join": false,
-   "dx": 0.512,
-   "lead_out": 1.612,
-   "lead_in": 1.065,
-   "score": 1.6,
-   "was": 11.81
+   "dx": 0.512
   },
   "Fx": {
    "join": false,
-   "dx": 0.577,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 11.75
+   "dx": 0.577
   },
   "Fy": {
    "join": false,
-   "dx": 0.511,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 1.6,
-   "was": 11.834
+   "dx": 0.511
   },
   "Fz": {
    "join": false,
-   "dx": 0.479,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "score": 1.6,
-   "was": 11.627
+   "dx": 0.479
   },
   "F\u00a1": {
    "join": false,
@@ -9772,25 +10030,15 @@
   },
   "F\u00c6": {
    "join": false,
-   "dx": 2.203
+   "dx": 2.063
   },
   "F\u00df": {
    "join": false,
-   "dx": 0.049,
-   "lead_out": 0.0,
-   "lead_in": 0.15,
-   "tension": 0.3,
-   "arrive": "retrace",
-   "score": 4.6,
-   "was": 23.551
+   "dx": 0.042
   },
   "F\u00e6": {
    "join": false,
-   "dx": 0.074,
-   "lead_out": 0.0,
-   "lead_in": 0.212,
-   "score": 1.6,
-   "was": 17.244
+   "dx": 0.074
   },
   "F\u0152": {
    "join": false,
@@ -9798,12 +10046,7 @@
   },
   "F\u0153": {
    "join": false,
-   "dx": 0.053,
-   "lead_out": 1.612,
-   "tension": 0.6,
-   "over": "bottom",
-   "score": 1.6,
-   "was": 15.464
+   "dx": 0.053
   },
   "F\u2013": {
    "join": false,
@@ -10121,6 +10364,10 @@
    "join": false,
    "dx": -0.47
   },
+  "Go.fina": {
+   "join": false,
+   "dx": -0.47
+  },
   "Gp": {
    "join": false,
    "dx": -0.135
@@ -10191,7 +10438,7 @@
   },
   "G\u00df": {
    "join": false,
-   "dx": -0.451
+   "dx": -0.45
   },
   "G\u00e6": {
    "join": false,
@@ -10357,13 +10604,117 @@
    "join": false,
    "dx": 0.013
   },
+  "HA": {
+   "join": false,
+   "dx": 0.408
+  },
+  "HB": {
+   "join": false,
+   "dx": 0.207
+  },
+  "HC": {
+   "join": false,
+   "dx": 0.92
+  },
+  "HD": {
+   "join": false,
+   "dx": -0.084
+  },
+  "HE": {
+   "join": false,
+   "dx": 0.32
+  },
+  "HF": {
+   "join": false,
+   "dx": 0.233
+  },
+  "HG": {
+   "join": false,
+   "dx": 0.668
+  },
+  "HH": {
+   "join": false,
+   "dx": 1.351
+  },
+  "HI": {
+   "join": false,
+   "dx": 0.358
+  },
+  "HJ": {
+   "join": false,
+   "dx": 1.418
+  },
+  "HK": {
+   "join": false,
+   "dx": 0.207
+  },
+  "HL": {
+   "join": false,
+   "dx": -0.32
+  },
+  "HM": {
+   "join": false,
+   "dx": 0.315
+  },
+  "HN": {
+   "join": false,
+   "dx": 0.317
+  },
+  "HO": {
+   "join": false,
+   "dx": 2.659
+  },
+  "HP": {
+   "join": false,
+   "dx": 0.15
+  },
+  "HQ": {
+   "join": false,
+   "dx": 0.485
+  },
+  "HR": {
+   "join": false,
+   "dx": 0.207
+  },
+  "HS": {
+   "join": false,
+   "dx": 0.163
+  },
+  "HT": {
+   "join": false,
+   "dx": 0.112
+  },
+  "HU": {
+   "join": false,
+   "dx": 1.099
+  },
+  "HV": {
+   "join": false,
+   "dx": 0.355
+  },
+  "HW": {
+   "join": false,
+   "dx": 1.185
+  },
+  "HX": {
+   "join": false,
+   "dx": 1.314
+  },
+  "HY": {
+   "join": false,
+   "dx": 0.967
+  },
+  "HZ": {
+   "join": false,
+   "dx": 0.317
+  },
   "Ha": {
    "lead_out": 0.6,
    "tension": 0.3,
    "arrive": "chord",
    "over": "bottom",
-   "score": 0.853,
-   "was": 2.886
+   "score": 2.553,
+   "was": 7.236
   },
   "Hb": {
    "lead_out": 0.6,
@@ -10402,12 +10753,11 @@
    "was": 15.06
   },
   "Hg": {
+   "dx": 0.3,
    "lead_out": 0.6,
-   "tension": 0.3,
-   "arrive": "chord",
-   "over": "bottom",
-   "score": 0.892,
-   "was": 13.606
+   "over": true,
+   "score": 1.723,
+   "was": 17.451
   },
   "Hh": {
    "lead_out": 0.6,
@@ -10424,10 +10774,12 @@
    "was": 4.806
   },
   "Hj": {
-   "lead_out": 0.15,
-   "arrive": "glyph",
-   "score": 5.442,
-   "was": 7.709
+   "dx": 1.2,
+   "lead_out": 0.6,
+   "tension": 0.3,
+   "arrive": "retrace",
+   "score": 1.801,
+   "was": 12.059
   },
   "Hk": {
    "lead_out": 0.6,
@@ -10459,12 +10811,20 @@
    "was": 2.349
   },
   "Ho": {
-   "lead_out": 0.45,
-   "tension": 0.3,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.802,
-   "was": 1.277
+   "dx": 0.15,
+   "lead_out": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.685,
+   "was": 5.477
+  },
+  "Ho.fina": {
+   "dx": 0.15,
+   "lead_out": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.685,
+   "was": 5.473
   },
   "Hp": {
    "dx": 0.45,
@@ -10476,10 +10836,13 @@
    "was": 10.532
   },
   "Hq": {
+   "dx": 0.6,
    "lead_out": 0.6,
-   "arrive": "chord",
-   "score": 0.834,
-   "was": 6.56
+   "tension": 0.3,
+   "arrive": "glyph",
+   "over": true,
+   "score": 1.482,
+   "was": 7.61
   },
   "Hr": {
    "dx": 0.15,
@@ -10499,12 +10862,12 @@
    "was": 7.357
   },
   "Ht": {
-   "dx": 0.45,
+   "dx": 0.8,
    "lead_out": 0.15,
    "tension": 0.3,
-   "arrive": "slant",
-   "score": 2.12,
-   "was": 3.907
+   "arrive": "retrace",
+   "score": 2.384,
+   "was": 8.907
   },
   "Hu": {
    "dx": 0.15,
@@ -10575,13 +10938,17 @@
    "join": false,
    "dx": 0.414
   },
+  "H\u00c6": {
+   "join": false,
+   "dx": 0.407
+  },
   "H\u00df": {
-   "dx": 1.2,
-   "lead_out": 0.15,
+   "dx": 0.8,
+   "lead_out": 0.6,
    "tension": 0.3,
-   "arrive": "retrace",
-   "score": 5.612,
-   "was": 9.622
+   "arrive": "chord",
+   "score": 1.428,
+   "was": 33.014
   },
   "H\u00e6": {
    "dx": 1.2,
@@ -10592,12 +10959,17 @@
    "score": 2.09,
    "was": 7.156
   },
+  "H\u0152": {
+   "join": false,
+   "dx": 2.656
+  },
   "H\u0153": {
-   "lead_out": 0.15,
-   "lead_in": 0.0,
+   "lead_out": 0.45,
+   "tension": 0.3,
    "arrive": "slant",
-   "score": 0.8,
-   "was": 3.061
+   "over": "bottom",
+   "score": 2.502,
+   "was": 7.511
   },
   "H\u2013": {
    "join": false,
@@ -10751,6 +11123,110 @@
    "join": false,
    "dx": 0.222
   },
+  "IA": {
+   "join": false,
+   "dx": 1.035
+  },
+  "IB": {
+   "join": false,
+   "dx": 1.074
+  },
+  "IC": {
+   "join": false,
+   "dx": 2.927
+  },
+  "ID": {
+   "join": false,
+   "dx": -0.017
+  },
+  "IE": {
+   "join": false,
+   "dx": 2.107
+  },
+  "IF": {
+   "join": false,
+   "dx": 1.06
+  },
+  "IG": {
+   "join": false,
+   "dx": 2.615
+  },
+  "IH": {
+   "join": false,
+   "dx": 3.358
+  },
+  "II": {
+   "join": false,
+   "dx": 0.565
+  },
+  "IJ": {
+   "join": false,
+   "dx": 2.905
+  },
+  "IK": {
+   "join": false,
+   "dx": 1.074
+  },
+  "IL": {
+   "join": false,
+   "dx": 1.087
+  },
+  "IM": {
+   "join": false,
+   "dx": 1.082
+  },
+  "IN": {
+   "join": false,
+   "dx": 1.204
+  },
+  "IO": {
+   "join": false,
+   "dx": 4.146
+  },
+  "IP": {
+   "join": false,
+   "dx": 1.017
+  },
+  "IQ": {
+   "join": false,
+   "dx": 2.612
+  },
+  "IR": {
+   "join": false,
+   "dx": 1.074
+  },
+  "IS": {
+   "join": false,
+   "dx": 0.37
+  },
+  "IT": {
+   "join": false,
+   "dx": 0.639
+  },
+  "IU": {
+   "join": false,
+   "dx": 4.146
+  },
+  "IV": {
+   "join": false,
+   "dx": 2.002
+  },
+  "IW": {
+   "join": false,
+   "dx": 3.312
+  },
+  "IX": {
+   "join": false,
+   "dx": 3.441
+  },
+  "IY": {
+   "join": false,
+   "dx": 4.014
+  },
+  "IZ": {
+   "join": false,
+   "dx": 1.664
+  },
   "Ia": {
    "lead_out": 0.0,
    "tension": 0.6,
@@ -10787,6 +11263,14 @@
    "over": true,
    "score": 0.11,
    "was": 6.557
+  },
+  "Io.fina": {
+   "lead_out": 0.0,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.452
   },
   "Iq": {
    "lead_out": 0.6,
@@ -10830,12 +11314,20 @@
    "join": false,
    "dx": -0.936
   },
+  "I\u00c6": {
+   "join": false,
+   "dx": 1.034
+  },
   "I\u00df": {
-   "lead_out": 0.45,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "score": 2.569,
-   "was": 5.197
+   "lead_out": 1.049,
+   "tension": 0.6,
+   "arrive": "chord",
+   "score": 0.022,
+   "was": 0.179
+  },
+  "I\u0152": {
+   "join": false,
+   "dx": 4.143
   },
   "I\u0153": {
    "lead_out": 0.0,
@@ -10997,13 +11489,118 @@
    "join": false,
    "dx": 0.077
   },
+  "JA": {
+   "join": false,
+   "dx": 0.792
+  },
+  "JB": {
+   "join": false,
+   "dx": 0.871
+  },
+  "JC": {
+   "join": false,
+   "dx": 2.724
+  },
+  "JD": {
+   "join": false,
+   "dx": -0.339
+  },
+  "JE": {
+   "join": false,
+   "dx": 1.944
+  },
+  "JF": {
+   "join": false,
+   "dx": 0.717
+  },
+  "JG": {
+   "join": false,
+   "dx": 2.452
+  },
+  "JH": {
+   "join": false,
+   "dx": 3.156
+  },
+  "JI": {
+   "join": false,
+   "dx": 0.422
+  },
+  "JJ": {
+   "join": false,
+   "dx": 2.482
+  },
+  "JK": {
+   "join": false,
+   "dx": 0.831
+  },
+  "JL": {
+   "join": false,
+   "dx": 0.864
+  },
+  "JM": {
+   "join": false,
+   "dx": 0.859
+  },
+  "JN": {
+   "join": false,
+   "dx": 0.961
+  },
+  "JO": {
+   "join": false,
+   "dx": 4.003
+  },
+  "JP": {
+   "join": false,
+   "dx": 0.774
+  },
+  "JQ": {
+   "join": false,
+   "dx": 2.269
+  },
+  "JR": {
+   "join": false,
+   "dx": 0.871
+  },
+  "JS": {
+   "join": false,
+   "dx": 0.227
+  },
+  "JT": {
+   "join": false,
+   "dx": 0.417
+  },
+  "JU": {
+   "join": false,
+   "dx": 4.003
+  },
+  "JV": {
+   "join": false,
+   "dx": 1.599
+  },
+  "JW": {
+   "join": false,
+   "dx": 2.95
+  },
+  "JX": {
+   "join": false,
+   "dx": 3.079
+  },
+  "JY": {
+   "join": false,
+   "dx": 4.071
+  },
+  "JZ": {
+   "join": false,
+   "dx": 1.321
+  },
   "Ja": {
-   "lead_in": 0.15,
+   "join": false,
+   "dx": -0.455,
    "tension": 0.3,
    "arrive": "chord",
    "over": "bottom",
-   "score": 4.465,
-   "was": 8.681
+   "score": 6.0,
+   "was": 16.099
   },
   "Jb": {
    "tension": 0.3,
@@ -11083,6 +11680,13 @@
    "over": true,
    "score": 3.511,
    "was": 6.887
+  },
+  "Jo.fina": {
+   "tension": 0.3,
+   "arrive": "retrace",
+   "over": true,
+   "score": 3.511,
+   "was": 12.04
   },
   "Jp": {
    "lead_in": 0.15,
@@ -11183,20 +11787,25 @@
    "join": false,
    "dx": -0.561
   },
-  "J\u00df": {
+  "J\u00c6": {
    "join": false,
-   "dx": -0.175,
-   "lead_in": 0.3,
+   "dx": 0.791
+  },
+  "J\u00df": {
    "tension": 0.3,
    "arrive": "chord",
-   "score": 6.0,
-   "was": 15.439
+   "score": 3.163,
+   "was": 5.877
   },
   "J\u00e6": {
    "lead_in": 0.573,
    "tension": 0.3,
    "score": 3.525,
    "was": 3.899
+  },
+  "J\u0152": {
+   "join": false,
+   "dx": 4.0
   },
   "J\u0153": {
    "lead_out": 0.45,
@@ -11357,6 +11966,110 @@
    "join": false,
    "dx": 0.057
   },
+  "KA": {
+   "join": false,
+   "dx": 0.452
+  },
+  "KB": {
+   "join": false,
+   "dx": 0.451
+  },
+  "KC": {
+   "join": false,
+   "dx": 2.283
+  },
+  "KD": {
+   "join": false,
+   "dx": 1.36
+  },
+  "KE": {
+   "join": false,
+   "dx": 1.524
+  },
+  "KF": {
+   "join": false,
+   "dx": 0.416
+  },
+  "KG": {
+   "join": false,
+   "dx": 2.032
+  },
+  "KH": {
+   "join": false,
+   "dx": 2.735
+  },
+  "KI": {
+   "join": false,
+   "dx": 0.402
+  },
+  "KJ": {
+   "join": false,
+   "dx": 2.502
+  },
+  "KK": {
+   "join": false,
+   "dx": 0.411
+  },
+  "KL": {
+   "join": false,
+   "dx": 0.444
+  },
+  "KM": {
+   "join": false,
+   "dx": 0.439
+  },
+  "KN": {
+   "join": false,
+   "dx": 0.54
+  },
+  "KO": {
+   "join": false,
+   "dx": 4.003
+  },
+  "KP": {
+   "join": false,
+   "dx": 0.374
+  },
+  "KQ": {
+   "join": false,
+   "dx": 2.028
+  },
+  "KR": {
+   "join": false,
+   "dx": 0.451
+  },
+  "KS": {
+   "join": false,
+   "dx": 0.207
+  },
+  "KT": {
+   "join": false,
+   "dx": 0.156
+  },
+  "KU": {
+   "join": false,
+   "dx": 4.182
+  },
+  "KV": {
+   "join": false,
+   "dx": 1.559
+  },
+  "KW": {
+   "join": false,
+   "dx": 2.809
+  },
+  "KX": {
+   "join": false,
+   "dx": 2.898
+  },
+  "KY": {
+   "join": false,
+   "dx": 4.051
+  },
+  "KZ": {
+   "join": false,
+   "dx": 1.081
+  },
   "Ka": {
    "join": false,
    "dx": -0.475,
@@ -11492,6 +12205,16 @@
    "score": 1.6,
    "was": 16.933
   },
+  "Ko.fina": {
+   "join": false,
+   "dx": -0.475,
+   "lead_in": 0.15,
+   "tension": 0.6,
+   "arrive": "slant",
+   "over": "bottom",
+   "score": 1.6,
+   "was": 19.635
+  },
   "Kp": {
    "join": false,
    "dx": -0.14,
@@ -11612,15 +12335,18 @@
    "join": false,
    "dx": 0.438
   },
+  "K\u00c6": {
+   "join": false,
+   "dx": 0.451
+  },
   "K\u00df": {
    "join": false,
    "dx": -0.475,
    "lead_out": 0.6,
-   "lead_in": 0.15,
    "tension": 0.3,
-   "arrive": "slant",
+   "arrive": "retrace",
    "score": 4.6,
-   "was": 34.803
+   "was": 24.061
   },
   "K\u00e6": {
    "join": false,
@@ -11629,6 +12355,10 @@
    "lead_in": 0.15,
    "score": 1.6,
    "was": 26.279
+  },
+  "K\u0152": {
+   "join": false,
+   "dx": 4.02
   },
   "K\u0153": {
    "join": false,
@@ -11789,13 +12519,116 @@
    "join": false,
    "dx": -0.063
   },
+  "LA": {
+   "join": false,
+   "dx": 0.332
+  },
+  "LB": {
+   "join": false,
+   "dx": 0.131
+  },
+  "LC": {
+   "join": false,
+   "dx": 0.324
+  },
+  "LD": {
+   "join": false,
+   "dx": -0.519
+  },
+  "LE": {
+   "join": false,
+   "dx": 0.244
+  },
+  "LF": {
+   "join": false,
+   "dx": 0.157
+  },
+  "LG": {
+   "join": false,
+   "dx": 0.093
+  },
+  "LH": {
+   "join": false,
+   "dx": 0.756
+  },
+  "LI": {
+   "join": false,
+   "dx": 0.282
+  },
+  "LJ": {
+   "join": false,
+   "dx": 0.802
+  },
+  "LK": {
+   "join": false,
+   "dx": 0.131
+  },
+  "LL": {
+   "join": false,
+   "dx": -0.396
+  },
+  "LM": {
+   "join": false,
+   "dx": 0.239
+  },
+  "LN": {
+   "join": false,
+   "dx": 0.241
+  },
+  "LO": {
+   "join": false,
+   "dx": 1.963
+  },
+  "LP": {
+   "join": false,
+   "dx": 0.074
+  },
+  "LQ": {
+   "join": false,
+   "dx": 0.169
+  },
+  "LR": {
+   "join": false,
+   "dx": 0.131
+  },
+  "LS": {
+   "join": false,
+   "dx": 0.087
+  },
+  "LT": {
+   "join": false,
+   "dx": 0.037
+  },
+  "LU": {
+   "join": false,
+   "dx": 3.163
+  },
+  "LV": {
+   "join": false,
+   "dx": 0.279
+  },
+  "LW": {
+   "join": false,
+   "dx": 1.11
+  },
+  "LX": {
+   "join": false,
+   "dx": 1.139
+  },
+  "LY": {
+   "join": false,
+   "dx": 3.031
+  },
+  "LZ": {
+   "join": false,
+   "dx": 0.241
+  },
   "La": {
    "lead_out": 0.15,
-   "lead_in": 0.15,
    "arrive": "slant",
    "over": "bottom",
-   "score": 0.8,
-   "was": 2.82
+   "score": 2.5,
+   "was": 7.326
   },
   "Lb": {
    "lead_out": 0.6,
@@ -11890,6 +12723,13 @@
    "over": true,
    "score": 0.163,
    "was": 1.319
+  },
+  "Lo.fina": {
+   "lead_out": 0.45,
+   "tension": 0.3,
+   "over": true,
+   "score": 0.163,
+   "was": 3.869
   },
   "Lp": {
    "lead_out": 0.6,
@@ -11990,13 +12830,16 @@
    "join": false,
    "dx": -0.741
   },
+  "L\u00c6": {
+   "join": false,
+   "dx": 0.331
+  },
   "L\u00df": {
-   "dx": 0.3,
    "lead_out": 0.6,
    "tension": 0.3,
-   "arrive": "retrace",
-   "score": 4.99,
-   "was": 11.431
+   "arrive": "chord",
+   "score": 0.03,
+   "was": 13.295
   },
   "L\u00e6": {
    "lead_out": 0.45,
@@ -12005,13 +12848,18 @@
    "score": 0.13,
    "was": 1.238
   },
+  "L\u0152": {
+   "join": false,
+   "dx": 1.96
+  },
   "L\u0153": {
+   "dx": 0.15,
    "lead_out": 0.15,
-   "lead_in": 0.0,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.8,
-   "was": 2.652
+   "tension": 0.6,
+   "arrive": "glyph",
+   "over": true,
+   "score": 1.956,
+   "was": 7.602
   },
   "L\u2013": {
    "join": false,
@@ -12329,6 +13177,10 @@
    "join": false,
    "dx": -0.543
   },
+  "Mo.fina": {
+   "join": false,
+   "dx": -0.543
+  },
   "Mp": {
    "join": false,
    "dx": 0.533
@@ -12399,7 +13251,7 @@
   },
   "M\u00df": {
    "join": false,
-   "dx": 0.257
+   "dx": 0.277
   },
   "M\u00e6": {
    "join": false,
@@ -12565,6 +13417,110 @@
    "join": false,
    "dx": -0.237
   },
+  "NA": {
+   "join": false,
+   "dx": 2.258
+  },
+  "NB": {
+   "join": false,
+   "dx": 2.137
+  },
+  "NC": {
+   "join": false,
+   "dx": 4.03
+  },
+  "ND": {
+   "join": false,
+   "dx": 3.147
+  },
+  "NE": {
+   "join": false,
+   "dx": 3.15
+  },
+  "NF": {
+   "join": false,
+   "dx": 2.263
+  },
+  "NG": {
+   "join": false,
+   "dx": 3.659
+  },
+  "NH": {
+   "join": false,
+   "dx": 4.022
+  },
+  "NI": {
+   "join": false,
+   "dx": 0.108
+  },
+  "NJ": {
+   "join": false,
+   "dx": -1.232
+  },
+  "NK": {
+   "join": false,
+   "dx": 2.277
+  },
+  "NL": {
+   "join": false,
+   "dx": 2.27
+  },
+  "NM": {
+   "join": false,
+   "dx": 2.286
+  },
+  "NN": {
+   "join": false,
+   "dx": 2.387
+  },
+  "NO": {
+   "join": false,
+   "dx": 4.09
+  },
+  "NP": {
+   "join": false,
+   "dx": 2.121
+  },
+  "NQ": {
+   "join": false,
+   "dx": 3.955
+  },
+  "NR": {
+   "join": false,
+   "dx": 2.138
+  },
+  "NS": {
+   "join": false,
+   "dx": 1.094
+  },
+  "NT": {
+   "join": false,
+   "dx": 1.663
+  },
+  "NU": {
+   "join": false,
+   "dx": 4.089
+  },
+  "NV": {
+   "join": false,
+   "dx": 3.866
+  },
+  "NW": {
+   "join": false,
+   "dx": 4.156
+  },
+  "NX": {
+   "join": false,
+   "dx": 4.165
+  },
+  "NY": {
+   "join": false,
+   "dx": 4.158
+  },
+  "NZ": {
+   "join": false,
+   "dx": 3.187
+  },
   "Na": {
    "join": false,
    "dx": -0.768,
@@ -12696,6 +13652,16 @@
    "score": 1.6,
    "was": 16.772
   },
+  "No.fina": {
+   "join": false,
+   "dx": -0.768,
+   "lead_out": 0.6,
+   "tension": 0.3,
+   "arrive": "slant",
+   "over": "bottom",
+   "score": 1.6,
+   "was": 19.522
+  },
   "Np": {
    "join": false,
    "dx": -0.433,
@@ -12820,15 +13786,18 @@
    "join": false,
    "dx": -1.335
   },
+  "N\u00c6": {
+   "join": false,
+   "dx": 2.258
+  },
   "N\u00df": {
    "join": false,
-   "dx": -0.769,
+   "dx": -0.768,
    "lead_out": 0.15,
-   "lead_in": 0.3,
    "tension": 0.6,
    "arrive": "chord",
    "score": 4.6,
-   "was": 26.962
+   "was": 15.842
   },
   "N\u00e6": {
    "join": false,
@@ -12838,6 +13807,10 @@
    "tension": 0.6,
    "score": 1.6,
    "was": 18.314
+  },
+  "N\u0152": {
+   "join": false,
+   "dx": 4.086
   },
   "N\u0153": {
    "join": false,
@@ -13166,6 +14139,10 @@
    "join": false,
    "dx": -0.812
   },
+  "Oo.fina": {
+   "join": false,
+   "dx": -0.812
+  },
   "Op": {
    "join": false,
    "dx": -0.476
@@ -13404,7 +14381,7 @@
   },
   "PA": {
    "join": false,
-   "dx": 2.107
+   "dx": 1.887
   },
   "PB": {
    "join": false,
@@ -13424,7 +14401,7 @@
   },
   "PF": {
    "join": false,
-   "dx": 1.892
+   "dx": 1.912
   },
   "PG": {
    "join": false,
@@ -13444,7 +14421,7 @@
   },
   "PK": {
    "join": false,
-   "dx": 2.226
+   "dx": 1.926
   },
   "PL": {
    "join": false,
@@ -13452,11 +14429,11 @@
   },
   "PM": {
    "join": false,
-   "dx": 2.174
+   "dx": 1.914
   },
   "PN": {
    "join": false,
-   "dx": 2.356
+   "dx": 2.036
   },
   "PO": {
    "join": false,
@@ -13480,7 +14457,7 @@
   },
   "PT": {
    "join": false,
-   "dx": 1.231
+   "dx": 1.371
   },
   "PU": {
    "join": false,
@@ -13566,6 +14543,10 @@
    "join": false,
    "dx": -0.72
   },
+  "Po.fina": {
+   "join": false,
+   "dx": -0.72
+  },
   "Pp": {
    "join": false,
    "dx": -0.384
@@ -13632,11 +14613,11 @@
   },
   "P\u00c6": {
    "join": false,
-   "dx": 2.126
+   "dx": 1.886
   },
   "P\u00df": {
    "join": false,
-   "dx": -0.52
+   "dx": -0.5
   },
   "P\u00e6": {
    "join": false,
@@ -13802,12 +14783,116 @@
    "join": false,
    "dx": 0.051
   },
+  "QA": {
+   "join": false,
+   "dx": 0.446
+  },
+  "QB": {
+   "join": false,
+   "dx": 0.245
+  },
+  "QC": {
+   "join": false,
+   "dx": 0.318
+  },
+  "QD": {
+   "join": false,
+   "dx": -0.346
+  },
+  "QE": {
+   "join": false,
+   "dx": 0.358
+  },
+  "QF": {
+   "join": false,
+   "dx": 0.271
+  },
+  "QG": {
+   "join": false,
+   "dx": 0.206
+  },
+  "QH": {
+   "join": false,
+   "dx": 0.109
+  },
+  "QI": {
+   "join": false,
+   "dx": 0.396
+  },
+  "QJ": {
+   "join": false,
+   "dx": 0.856
+  },
+  "QK": {
+   "join": false,
+   "dx": 0.245
+  },
+  "QL": {
+   "join": false,
+   "dx": -0.282
+  },
+  "QM": {
+   "join": false,
+   "dx": 0.353
+  },
+  "QN": {
+   "join": false,
+   "dx": 0.355
+  },
+  "QO": {
+   "join": false,
+   "dx": 0.177
+  },
+  "QP": {
+   "join": false,
+   "dx": 0.188
+  },
+  "QQ": {
+   "join": false,
+   "dx": -0.317
+  },
+  "QR": {
+   "join": false,
+   "dx": 0.245
+  },
+  "QS": {
+   "join": false,
+   "dx": 0.201
+  },
+  "QT": {
+   "join": false,
+   "dx": 0.15
+  },
+  "QU": {
+   "join": false,
+   "dx": 1.457
+  },
+  "QV": {
+   "join": false,
+   "dx": 0.393
+  },
+  "QW": {
+   "join": false,
+   "dx": -0.097
+  },
+  "QX": {
+   "join": false,
+   "dx": -0.408
+  },
+  "QY": {
+   "join": false,
+   "dx": 1.325
+  },
+  "QZ": {
+   "join": false,
+   "dx": 0.355
+  },
   "Qa": {
    "tension": 0.3,
    "arrive": "slant",
    "over": "bottom",
-   "score": 0.8,
-   "was": 2.3
+   "score": 2.5,
+   "was": 6.85
   },
   "Qb": {
    "lead_out": 0.6,
@@ -13847,11 +14932,10 @@
   },
   "Qg": {
    "lead_out": 0.6,
-   "lead_in": 0.15,
-   "arrive": "chord",
-   "over": "bottom",
-   "score": 0.8,
-   "was": 7.59
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.048,
+   "was": 11.583
   },
   "Qh": {
    "lead_out": 0.6,
@@ -13903,6 +14987,20 @@
    "score": 0.607,
    "was": 1.297
   },
+  "Qo": {
+   "lead_out": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.1,
+   "was": 5.237
+  },
+  "Qo.fina": {
+   "lead_out": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.1,
+   "was": 5.237
+  },
   "Qp": {
    "dx": 0.15,
    "lead_out": 0.6,
@@ -13912,10 +15010,10 @@
    "was": 8.73
   },
   "Qq": {
-   "lead_out": 0.35,
-   "arrive": "chord",
-   "score": 0.804,
-   "was": 6.137
+   "lead_out": 0.6,
+   "over": true,
+   "score": 1.125,
+   "was": 7.237
   },
   "Qr": {
    "lead_out": 0.6,
@@ -13933,11 +15031,12 @@
    "was": 1.403
   },
   "Qt": {
-   "dx": 0.15,
+   "dx": 0.3,
+   "lead_out": 0.6,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 1.427,
-   "was": 2.626
+   "arrive": "retrace",
+   "score": 1.693,
+   "was": 8.226
   },
   "Qu": {
    "lead_out": 0.6,
@@ -14006,12 +15105,17 @@
    "join": false,
    "dx": -0.208
   },
+  "Q\u00c6": {
+   "join": false,
+   "dx": 0.445
+  },
   "Q\u00df": {
-   "dx": 0.8,
+   "dx": 0.15,
+   "lead_out": 0.6,
    "tension": 0.3,
-   "arrive": "retrace",
-   "score": 4.952,
-   "was": 10.987
+   "arrive": "chord",
+   "score": 0.656,
+   "was": 12.743
   },
   "Q\u00e6": {
    "lead_out": 0.6,
@@ -14020,12 +15124,17 @@
    "score": 0.651,
    "was": 1.195
   },
+  "Q\u0152": {
+   "join": false,
+   "dx": 0.174
+  },
   "Q\u0153": {
-   "lead_in": 0.0,
+   "dx": 0.3,
    "tension": 0.6,
-   "arrive": "slant",
-   "score": 0.8,
-   "was": 2.535
+   "arrive": "glyph",
+   "over": true,
+   "score": 1.769,
+   "was": 7.785
   },
   "Q\u2013": {
    "join": false,
@@ -14343,6 +15452,10 @@
    "join": false,
    "dx": -0.504
   },
+  "Ro.fina": {
+   "join": false,
+   "dx": -0.504
+  },
   "Rp": {
    "join": false,
    "dx": 0.872
@@ -14413,7 +15526,7 @@
   },
   "R\u00df": {
    "join": false,
-   "dx": 0.536
+   "dx": 0.516
   },
   "R\u00e6": {
    "join": false,
@@ -14579,6 +15692,110 @@
    "join": false,
    "dx": -0.013
   },
+  "SA": {
+   "join": false,
+   "dx": 0.563
+  },
+  "SB": {
+   "join": false,
+   "dx": 0.561
+  },
+  "SC": {
+   "join": false,
+   "dx": 2.434
+  },
+  "SD": {
+   "join": false,
+   "dx": 1.531
+  },
+  "SE": {
+   "join": false,
+   "dx": 1.574
+  },
+  "SF": {
+   "join": false,
+   "dx": 0.627
+  },
+  "SG": {
+   "join": false,
+   "dx": 2.083
+  },
+  "SH": {
+   "join": false,
+   "dx": 2.866
+  },
+  "SI": {
+   "join": false,
+   "dx": 0.332
+  },
+  "SJ": {
+   "join": false,
+   "dx": 2.873
+  },
+  "SK": {
+   "join": false,
+   "dx": 0.602
+  },
+  "SL": {
+   "join": false,
+   "dx": 0.614
+  },
+  "SM": {
+   "join": false,
+   "dx": 0.61
+  },
+  "SN": {
+   "join": false,
+   "dx": 0.731
+  },
+  "SO": {
+   "join": false,
+   "dx": 4.094
+  },
+  "SP": {
+   "join": false,
+   "dx": 0.525
+  },
+  "SQ": {
+   "join": false,
+   "dx": 2.279
+  },
+  "SR": {
+   "join": false,
+   "dx": 0.562
+  },
+  "SS": {
+   "join": false,
+   "dx": 0.138
+  },
+  "ST": {
+   "join": false,
+   "dx": 0.107
+  },
+  "SU": {
+   "join": false,
+   "dx": 3.173
+  },
+  "SV": {
+   "join": false,
+   "dx": 1.95
+  },
+  "SW": {
+   "join": false,
+   "dx": 3.16
+  },
+  "SX": {
+   "join": false,
+   "dx": 1.069
+  },
+  "SY": {
+   "join": false,
+   "dx": 3.042
+  },
+  "SZ": {
+   "join": false,
+   "dx": 1.372
+  },
   "Sa": {
    "join": false,
    "dx": -0.544,
@@ -14710,6 +15927,15 @@
    "score": 1.6,
    "was": 15.987
   },
+  "So.fina": {
+   "join": false,
+   "dx": -0.544,
+   "lead_out": 0.3,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.6,
+   "was": 18.787
+  },
   "Sp": {
    "join": false,
    "dx": -0.209,
@@ -14831,15 +16057,17 @@
    "join": false,
    "dx": -1.071
   },
+  "S\u00c6": {
+   "join": false,
+   "dx": 0.582
+  },
   "S\u00df": {
    "join": false,
-   "dx": -0.545,
+   "dx": -0.544,
    "lead_out": 0.3,
-   "lead_in": 0.3,
-   "tension": 0.6,
    "arrive": "chord",
    "score": 1.6,
-   "was": 23.156
+   "was": 11.993
   },
   "S\u00e6": {
    "join": false,
@@ -14848,6 +16076,10 @@
    "lead_in": 0.573,
    "score": 1.6,
    "was": 12.528
+  },
+  "S\u0152": {
+   "join": false,
+   "dx": 4.091
   },
   "S\u0153": {
    "join": false,
@@ -14913,7 +16145,7 @@
   },
   "T&": {
    "join": false,
-   "dx": 1.63
+   "dx": 1.83
   },
   "T'": {
    "join": false,
@@ -14921,7 +16153,7 @@
   },
   "T(": {
    "join": false,
-   "dx": 2.869
+   "dx": 3.149
   },
   "T)": {
    "join": false,
@@ -14949,7 +16181,7 @@
   },
   "T/": {
    "join": false,
-   "dx": 3.092
+   "dx": 3.212
   },
   "T0": {
    "join": false,
@@ -15010,6 +16242,110 @@
   "T@": {
    "join": false,
    "dx": -0.234
+  },
+  "TA": {
+   "join": false,
+   "dx": 2.842
+  },
+  "TB": {
+   "join": false,
+   "dx": 2.661
+  },
+  "TC": {
+   "join": false,
+   "dx": 4.033
+  },
+  "TD": {
+   "join": false,
+   "dx": 3.47
+  },
+  "TE": {
+   "join": false,
+   "dx": 4.073
+  },
+  "TF": {
+   "join": false,
+   "dx": 2.426
+  },
+  "TG": {
+   "join": false,
+   "dx": 4.122
+  },
+  "TH": {
+   "join": false,
+   "dx": 4.025
+  },
+  "TI": {
+   "join": false,
+   "dx": 0.112
+  },
+  "TJ": {
+   "join": false,
+   "dx": -1.228
+  },
+  "TK": {
+   "join": false,
+   "dx": 2.901
+  },
+  "TL": {
+   "join": false,
+   "dx": 2.994
+  },
+  "TM": {
+   "join": false,
+   "dx": 2.949
+  },
+  "TN": {
+   "join": false,
+   "dx": 3.05
+  },
+  "TO": {
+   "join": false,
+   "dx": 4.093
+  },
+  "TP": {
+   "join": false,
+   "dx": 2.504
+  },
+  "TQ": {
+   "join": false,
+   "dx": 4.018
+  },
+  "TR": {
+   "join": false,
+   "dx": 2.661
+  },
+  "TS": {
+   "join": false,
+   "dx": -0.083
+  },
+  "TT": {
+   "join": false,
+   "dx": 2.346
+  },
+  "TU": {
+   "join": false,
+   "dx": 4.092
+  },
+  "TV": {
+   "join": false,
+   "dx": 3.129
+  },
+  "TW": {
+   "join": false,
+   "dx": 4.159
+  },
+  "TX": {
+   "join": false,
+   "dx": 4.168
+  },
+  "TY": {
+   "join": false,
+   "dx": -0.239
+  },
+  "TZ": {
+   "join": false,
+   "dx": 2.971
   },
   "Ta": {
    "join": false,
@@ -15139,6 +16475,15 @@
    "score": 1.6,
    "was": 13.984
   },
+  "To.fina": {
+   "join": false,
+   "dx": -0.765,
+   "lead_out": 0.15,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.6,
+   "was": 16.784
+  },
   "Tp": {
    "join": false,
    "dx": -0.43,
@@ -15264,15 +16609,17 @@
    "join": false,
    "dx": -1.332
   },
+  "T\u00c6": {
+   "join": false,
+   "dx": 2.841
+  },
   "T\u00df": {
    "join": false,
    "dx": -0.765,
    "lead_out": 0.15,
-   "lead_in": 0.3,
-   "tension": 0.6,
    "arrive": "chord",
    "score": 1.6,
-   "was": 22.619
+   "was": 11.447
   },
   "T\u00e6": {
    "join": false,
@@ -15281,6 +16628,10 @@
    "lead_in": 0.573,
    "score": 1.6,
    "was": 11.985
+  },
+  "T\u0152": {
+   "join": false,
+   "dx": 4.09
   },
   "T\u0153": {
    "join": false,
@@ -15442,14 +16793,118 @@
    "join": false,
    "dx": 0.072
   },
+  "UA": {
+   "join": false,
+   "dx": 0.467
+  },
+  "UB": {
+   "join": false,
+   "dx": 0.266
+  },
+  "UC": {
+   "join": false,
+   "dx": 0.499
+  },
+  "UD": {
+   "join": false,
+   "dx": -0.404
+  },
+  "UE": {
+   "join": false,
+   "dx": 0.379
+  },
+  "UF": {
+   "join": false,
+   "dx": 0.292
+  },
+  "UG": {
+   "join": false,
+   "dx": 0.227
+  },
+  "UH": {
+   "join": false,
+   "dx": 0.93
+  },
+  "UI": {
+   "join": false,
+   "dx": 0.417
+  },
+  "UJ": {
+   "join": false,
+   "dx": 1.657
+  },
+  "UK": {
+   "join": false,
+   "dx": 0.266
+  },
+  "UL": {
+   "join": false,
+   "dx": -0.261
+  },
+  "UM": {
+   "join": false,
+   "dx": 0.374
+  },
+  "UN": {
+   "join": false,
+   "dx": 0.376
+  },
+  "UO": {
+   "join": false,
+   "dx": 2.138
+  },
+  "UP": {
+   "join": false,
+   "dx": 0.209
+  },
+  "UQ": {
+   "join": false,
+   "dx": 0.304
+  },
+  "UR": {
+   "join": false,
+   "dx": 0.266
+  },
+  "US": {
+   "join": false,
+   "dx": 0.222
+  },
+  "UT": {
+   "join": false,
+   "dx": 0.171
+  },
+  "UU": {
+   "join": false,
+   "dx": 1.078
+  },
+  "UV": {
+   "join": false,
+   "dx": 0.414
+  },
+  "UW": {
+   "join": false,
+   "dx": 1.104
+  },
+  "UX": {
+   "join": false,
+   "dx": -0.527
+  },
+  "UY": {
+   "join": false,
+   "dx": 0.946
+  },
+  "UZ": {
+   "join": false,
+   "dx": 0.376
+  },
   "Ua": {
    "dx": 0.3,
    "lead_out": 0.6,
    "tension": 0.3,
    "arrive": "slant",
    "over": "bottom",
-   "score": 1.375,
-   "was": 2.502
+   "score": 3.075,
+   "was": 6.852
   },
   "Ub": {
    "dx": 0.6,
@@ -15459,13 +16914,12 @@
    "was": 7.241
   },
   "Uc": {
-   "dx": 0.15,
-   "lead_out": 0.15,
-   "lead_in": 0.15,
-   "tension": 0.3,
-   "arrive": "slant",
-   "score": 2.961,
-   "was": 7.259
+   "join": false,
+   "dx": -0.46,
+   "lead_in": 0.0,
+   "arrive": "chord",
+   "score": 6.0,
+   "was": 11.259
   },
   "Ud": {
    "dx": 1.2,
@@ -15494,22 +16948,19 @@
    "was": 12.416
   },
   "Ug": {
-   "dx": 0.3,
-   "lead_out": 0.6,
+   "dx": 1.2,
+   "lead_out": 0.35,
    "tension": 0.3,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 1.423,
-   "was": 8.447
+   "over": true,
+   "score": 1.995,
+   "was": 12.29
   },
   "Uh": {
    "dx": 0.6,
-   "lead_out": 0.15,
-   "lead_in": 0.3,
+   "lead_out": 0.6,
    "tension": 0.3,
-   "arrive": "slant",
-   "score": 3.659,
-   "was": 7.435
+   "score": 1.747,
+   "was": 8.785
   },
   "Ui": {
    "dx": 0.8,
@@ -15527,12 +16978,11 @@
    "was": 7.49
   },
   "Uk": {
-   "dx": -0.15,
-   "lead_in": 0.3,
+   "dx": 0.6,
+   "lead_out": 0.6,
    "tension": 0.3,
-   "arrive": "retrace",
-   "score": 3.43,
-   "was": 12.437
+   "score": 1.746,
+   "was": 8.733
   },
   "Ul": {
    "dx": 0.6,
@@ -15557,6 +17007,24 @@
    "score": 1.588,
    "was": 7.471
   },
+  "Uo": {
+   "dx": 1.2,
+   "lead_out": 0.35,
+   "tension": 0.3,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.921,
+   "was": 5.284
+  },
+  "Uo.fina": {
+   "dx": 1.2,
+   "lead_out": 0.35,
+   "tension": 0.3,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.921,
+   "was": 5.284
+  },
   "Up": {
    "dx": 1.2,
    "lead_out": 0.15,
@@ -15566,11 +17034,13 @@
    "was": 10.553
   },
   "Uq": {
+   "dx": 0.8,
    "lead_out": 0.35,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 1.09,
-   "was": 6.536
+   "tension": 0.3,
+   "arrive": "glyph",
+   "over": true,
+   "score": 1.881,
+   "was": 9.286
   },
   "Ur": {
    "dx": 1.2,
@@ -15594,9 +17064,9 @@
    "dx": 0.8,
    "lead_out": 0.15,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 1.777,
-   "was": 2.723
+   "arrive": "retrace",
+   "score": 2.385,
+   "was": 8.123
   },
   "Uu": {
    "dx": 0.8,
@@ -15671,13 +17141,17 @@
    "join": false,
    "dx": 0.753
   },
+  "U\u00c6": {
+   "join": false,
+   "dx": 0.466
+  },
   "U\u00df": {
    "dx": 1.2,
-   "lead_out": 0.15,
+   "lead_out": 0.35,
    "tension": 0.3,
    "arrive": "retrace",
-   "score": 5.254,
-   "was": 9.269
+   "score": 1.875,
+   "was": 23.291
   },
   "U\u00e6": {
    "dx": 1.2,
@@ -15688,13 +17162,19 @@
    "score": 1.861,
    "was": 6.947
   },
+  "U\u0152": {
+   "join": false,
+   "dx": 2.135
+  },
   "U\u0153": {
-   "lead_out": 0.15,
+   "dx": 0.15,
+   "lead_out": 0.6,
    "lead_in": 0.0,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 0.8,
-   "was": 2.871
+   "arrive": "slant",
+   "over": "bottom",
+   "score": 2.786,
+   "was": 7.171
   },
   "U\u2013": {
    "join": false,
@@ -15848,6 +17328,110 @@
    "join": false,
    "dx": 0.074
   },
+  "VA": {
+   "join": false,
+   "dx": 0.667
+  },
+  "VB": {
+   "join": false,
+   "dx": 0.465
+  },
+  "VC": {
+   "join": false,
+   "dx": 1.338
+  },
+  "VD": {
+   "join": false,
+   "dx": -0.305
+  },
+  "VE": {
+   "join": false,
+   "dx": 0.578
+  },
+  "VF": {
+   "join": false,
+   "dx": 0.491
+  },
+  "VG": {
+   "join": false,
+   "dx": 0.687
+  },
+  "VH": {
+   "join": false,
+   "dx": 1.71
+  },
+  "VI": {
+   "join": false,
+   "dx": 0.616
+  },
+  "VJ": {
+   "join": false,
+   "dx": 1.097
+  },
+  "VK": {
+   "join": false,
+   "dx": 0.466
+  },
+  "VL": {
+   "join": false,
+   "dx": -0.062
+  },
+  "VM": {
+   "join": false,
+   "dx": 0.574
+  },
+  "VN": {
+   "join": false,
+   "dx": 0.575
+  },
+  "VO": {
+   "join": false,
+   "dx": 2.778
+  },
+  "VP": {
+   "join": false,
+   "dx": 0.409
+  },
+  "VQ": {
+   "join": false,
+   "dx": 0.443
+  },
+  "VR": {
+   "join": false,
+   "dx": 0.466
+  },
+  "VS": {
+   "join": false,
+   "dx": 0.422
+  },
+  "VT": {
+   "join": false,
+   "dx": 0.371
+  },
+  "VU": {
+   "join": false,
+   "dx": 3.437
+  },
+  "VV": {
+   "join": false,
+   "dx": 1.074
+  },
+  "VW": {
+   "join": false,
+   "dx": 2.304
+  },
+  "VX": {
+   "join": false,
+   "dx": 1.433
+  },
+  "VY": {
+   "join": false,
+   "dx": 3.306
+  },
+  "VZ": {
+   "join": false,
+   "dx": 0.576
+  },
   "Va": {
    "lead_out": 1.101,
    "over": true,
@@ -15881,6 +17465,14 @@
    "over": true,
    "score": 0.011,
    "was": 6.508
+  },
+  "Vo.fina": {
+   "lead_out": 1.301,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.011,
+   "was": 12.208
   },
   "Vq": {
    "lead_out": 1.301,
@@ -15923,12 +17515,13 @@
    "join": false,
    "dx": -0.944
   },
-  "V\u00df": {
-   "lead_out": 1.101,
-   "lead_in": 0.3,
-   "arrive": "chord",
-   "score": 2.549,
-   "was": 5.132
+  "V\u00c6": {
+   "join": false,
+   "dx": 0.666
+  },
+  "V\u0152": {
+   "join": false,
+   "dx": 2.775
   },
   "V\u0153": {
    "lead_out": 1.301,
@@ -16092,7 +17685,7 @@
   },
   "WA": {
    "join": false,
-   "dx": 2.38
+   "dx": 2.16
   },
   "WB": {
    "join": false,
@@ -16112,7 +17705,7 @@
   },
   "WF": {
    "join": false,
-   "dx": 2.005
+   "dx": 2.105
   },
   "WG": {
    "join": false,
@@ -16132,7 +17725,7 @@
   },
   "WK": {
    "join": false,
-   "dx": 2.479
+   "dx": 2.179
   },
   "WL": {
    "join": false,
@@ -16140,11 +17733,11 @@
   },
   "WM": {
    "join": false,
-   "dx": 2.427
+   "dx": 2.167
   },
   "WN": {
    "join": false,
-   "dx": 2.589
+   "dx": 2.269
   },
   "WO": {
    "join": false,
@@ -16168,7 +17761,7 @@
   },
   "WT": {
    "join": false,
-   "dx": 1.225
+   "dx": 1.405
   },
   "WU": {
    "join": false,
@@ -16254,6 +17847,10 @@
    "join": false,
    "dx": -1.047
   },
+  "Wo.fina": {
+   "join": false,
+   "dx": -1.047
+  },
   "Wp": {
    "join": false,
    "dx": -0.711
@@ -16320,7 +17917,7 @@
   },
   "W\u00c6": {
    "join": false,
-   "dx": 2.379
+   "dx": 2.159
   },
   "W\u00df": {
    "join": false,
@@ -16654,6 +18251,10 @@
    "join": false,
    "dx": -0.427
   },
+  "Xo.fina": {
+   "join": false,
+   "dx": -0.427
+  },
   "Xp": {
    "join": false,
    "dx": 1.028
@@ -16892,7 +18493,7 @@
   },
   "YA": {
    "join": false,
-   "dx": 0.806
+   "dx": 0.566
   },
   "YB": {
    "join": false,
@@ -16912,7 +18513,7 @@
   },
   "YF": {
    "join": false,
-   "dx": 0.611
+   "dx": 0.631
   },
   "YG": {
    "join": false,
@@ -16932,7 +18533,7 @@
   },
   "YK": {
    "join": false,
-   "dx": 0.925
+   "dx": 0.605
   },
   "YL": {
    "join": false,
@@ -16940,11 +18541,11 @@
   },
   "YM": {
    "join": false,
-   "dx": 0.873
+   "dx": 0.613
   },
   "YN": {
    "join": false,
-   "dx": 1.055
+   "dx": 0.735
   },
   "YO": {
    "join": false,
@@ -16968,7 +18569,7 @@
   },
   "YT": {
    "join": false,
-   "dx": -0.389
+   "dx": 0.071
   },
   "YU": {
    "join": false,
@@ -17054,6 +18655,10 @@
    "join": false,
    "dx": -1.021
   },
+  "Yo.fina": {
+   "join": false,
+   "dx": -1.021
+  },
   "Yp": {
    "join": false,
    "dx": -0.685
@@ -17120,11 +18725,11 @@
   },
   "Y\u00c6": {
    "join": false,
-   "dx": 0.805
+   "dx": 0.585
   },
   "Y\u00df": {
    "join": false,
-   "dx": -0.881
+   "dx": -0.861
   },
   "Y\u00e6": {
    "join": false,
@@ -17290,6 +18895,110 @@
    "join": false,
    "dx": 0.125
   },
+  "ZA": {
+   "join": false,
+   "dx": 0.718
+  },
+  "ZB": {
+   "join": false,
+   "dx": 0.637
+  },
+  "ZC": {
+   "join": false,
+   "dx": 2.71
+  },
+  "ZD": {
+   "join": false,
+   "dx": 1.447
+  },
+  "ZE": {
+   "join": false,
+   "dx": 2.03
+  },
+  "ZF": {
+   "join": false,
+   "dx": 0.423
+  },
+  "ZG": {
+   "join": false,
+   "dx": 2.518
+  },
+  "ZH": {
+   "join": false,
+   "dx": 3.161
+  },
+  "ZI": {
+   "join": false,
+   "dx": 0.468
+  },
+  "ZJ": {
+   "join": false,
+   "dx": 2.068
+  },
+  "ZK": {
+   "join": false,
+   "dx": 0.777
+  },
+  "ZL": {
+   "join": false,
+   "dx": 0.85
+  },
+  "ZM": {
+   "join": false,
+   "dx": 0.825
+  },
+  "ZN": {
+   "join": false,
+   "dx": 0.927
+  },
+  "ZO": {
+   "join": false,
+   "dx": 4.049
+  },
+  "ZP": {
+   "join": false,
+   "dx": 0.48
+  },
+  "ZQ": {
+   "join": false,
+   "dx": 2.015
+  },
+  "ZR": {
+   "join": false,
+   "dx": 0.637
+  },
+  "ZS": {
+   "join": false,
+   "dx": 0.273
+  },
+  "ZT": {
+   "join": false,
+   "dx": 0.302
+  },
+  "ZU": {
+   "join": false,
+   "dx": 4.049
+  },
+  "ZV": {
+   "join": false,
+   "dx": 1.165
+  },
+  "ZW": {
+   "join": false,
+   "dx": 2.635
+  },
+  "ZX": {
+   "join": false,
+   "dx": 2.744
+  },
+  "ZY": {
+   "join": false,
+   "dx": 4.117
+  },
+  "ZZ": {
+   "join": false,
+   "dx": 0.987
+  },
   "Za": {
    "join": false,
    "dx": -0.409,
@@ -17423,6 +19132,16 @@
    "score": 1.6,
    "was": 7.281
   },
+  "Zo.fina": {
+   "join": false,
+   "dx": -0.409,
+   "lead_out": 0.15,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 1.6,
+   "was": 10.984
+  },
   "Zp": {
    "join": false,
    "dx": -0.073,
@@ -17547,14 +19266,18 @@
    "join": false,
    "dx": -0.974
   },
+  "Z\u00c6": {
+   "join": false,
+   "dx": 0.717
+  },
   "Z\u00df": {
    "join": false,
    "dx": -0.409,
    "lead_out": 0.15,
-   "lead_in": 0.3,
+   "tension": 0.6,
    "arrive": "chord",
    "score": 1.6,
-   "was": 16.13
+   "was": 5.7
   },
   "Z\u00e6": {
    "join": false,
@@ -17564,6 +19287,10 @@
    "tension": 0.6,
    "score": 1.6,
    "was": 5.97
+  },
+  "Z\u0152": {
+   "join": false,
+   "dx": 4.046
   },
   "Z\u0153": {
    "join": false,
@@ -17725,13 +19452,118 @@
    "join": false,
    "dx": 0.775
   },
+  "aA": {
+   "join": false,
+   "dx": 1.25
+  },
+  "aB": {
+   "join": false,
+   "dx": 1.048
+  },
+  "aC": {
+   "join": false,
+   "dx": 1.121
+  },
+  "aD": {
+   "join": false,
+   "dx": 0.358
+  },
+  "aE": {
+   "join": false,
+   "dx": 1.161
+  },
+  "aF": {
+   "join": false,
+   "dx": 1.074
+  },
+  "aG": {
+   "join": false,
+   "dx": 1.01
+  },
+  "aH": {
+   "join": false,
+   "dx": 0.913
+  },
+  "aI": {
+   "join": false,
+   "dx": 1.2
+  },
+  "aJ": {
+   "join": false,
+   "dx": -0.08
+  },
+  "aK": {
+   "join": false,
+   "dx": 1.049
+  },
+  "aL": {
+   "join": false,
+   "dx": 0.522
+  },
+  "aM": {
+   "join": false,
+   "dx": 1.157
+  },
+  "aN": {
+   "join": false,
+   "dx": 1.158
+  },
+  "aO": {
+   "join": false,
+   "dx": 0.981
+  },
+  "aP": {
+   "join": false,
+   "dx": 0.992
+  },
+  "aQ": {
+   "join": false,
+   "dx": 0.386
+  },
+  "aR": {
+   "join": false,
+   "dx": 1.049
+  },
+  "aS": {
+   "join": false,
+   "dx": 1.005
+  },
+  "aT": {
+   "join": false,
+   "dx": 0.954
+  },
+  "aU": {
+   "join": false,
+   "dx": 0.98
+  },
+  "aV": {
+   "join": false,
+   "dx": 1.197
+  },
+  "aW": {
+   "join": false,
+   "dx": 0.447
+  },
+  "aX": {
+   "join": false,
+   "dx": 0.256
+  },
+  "aY": {
+   "join": false,
+   "dx": 0.849
+  },
+  "aZ": {
+   "join": false,
+   "dx": 1.159
+  },
   "aa": {
-   "lead_out": 0.978,
-   "lead_in": 0.15,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.803,
-   "was": 7.54
+   "dx": 0.15,
+   "lead_out": 0.0,
+   "lead_in": 0.3,
+   "tension": 0.6,
+   "over": true,
+   "score": 0.617,
+   "was": 14.89
   },
   "ag": {
    "lead_out": 0.6,
@@ -17763,6 +19595,13 @@
    "over": true,
    "score": 0.23,
    "was": 6.393
+  },
+  "ao.fina": {
+   "lead_out": 0.978,
+   "tension": 0.6,
+   "over": true,
+   "score": 0.23,
+   "was": 12.263
   },
   "aq": {
    "lead_out": 0.978,
@@ -17813,12 +19652,20 @@
    "join": false,
    "dx": -0.323
   },
+  "a\u00c6": {
+   "join": false,
+   "dx": 1.249
+  },
   "a\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.0,
-   "tension": 0.3,
-   "score": 2.824,
-   "was": 5.199
+   "lead_out": 0.978,
+   "tension": 0.6,
+   "arrive": "chord",
+   "score": 0.068,
+   "was": 0.298
+  },
+  "a\u0152": {
+   "join": false,
+   "dx": 0.978
   },
   "a\u0153": {
    "dx": 0.15,
@@ -17981,6 +19828,110 @@
    "join": false,
    "dx": 0.28
   },
+  "bA": {
+   "join": false,
+   "dx": 0.675
+  },
+  "bB": {
+   "join": false,
+   "dx": 0.474
+  },
+  "bC": {
+   "join": false,
+   "dx": 0.547
+  },
+  "bD": {
+   "join": false,
+   "dx": -0.217
+  },
+  "bE": {
+   "join": false,
+   "dx": 0.587
+  },
+  "bF": {
+   "join": false,
+   "dx": 0.5
+  },
+  "bG": {
+   "join": false,
+   "dx": 0.435
+  },
+  "bH": {
+   "join": false,
+   "dx": 0.858
+  },
+  "bI": {
+   "join": false,
+   "dx": 0.625
+  },
+  "bJ": {
+   "join": false,
+   "dx": 0.085
+  },
+  "bK": {
+   "join": false,
+   "dx": 0.474
+  },
+  "bL": {
+   "join": false,
+   "dx": -0.053
+  },
+  "bM": {
+   "join": false,
+   "dx": 0.582
+  },
+  "bN": {
+   "join": false,
+   "dx": 0.584
+  },
+  "bO": {
+   "join": false,
+   "dx": 1.706
+  },
+  "bP": {
+   "join": false,
+   "dx": 0.417
+  },
+  "bQ": {
+   "join": false,
+   "dx": -0.188
+  },
+  "bR": {
+   "join": false,
+   "dx": 0.474
+  },
+  "bS": {
+   "join": false,
+   "dx": 0.43
+  },
+  "bT": {
+   "join": false,
+   "dx": 0.379
+  },
+  "bU": {
+   "join": false,
+   "dx": 2.026
+  },
+  "bV": {
+   "join": false,
+   "dx": 0.802
+  },
+  "bW": {
+   "join": false,
+   "dx": 1.992
+  },
+  "bX": {
+   "join": false,
+   "dx": -0.099
+  },
+  "bY": {
+   "join": false,
+   "dx": 1.894
+  },
+  "bZ": {
+   "join": false,
+   "dx": 0.584
+  },
   "ba": {
    "tension": 0.3,
    "over": true,
@@ -18014,6 +19965,14 @@
    "over": true,
    "score": 0.023,
    "was": 6.954
+  },
+  "bo.fina": {
+   "lead_out": 0.15,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.023,
+   "was": 12.004
   },
   "bq": {
    "lead_out": 0.15,
@@ -18065,18 +20024,24 @@
    "join": false,
    "dx": -0.819
   },
+  "b\u00c6": {
+   "join": false,
+   "dx": 0.674
+  },
   "b\u00df": {
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.565,
-   "was": 5.249
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.165
   },
   "b\u00e6": {
    "lead_out": 0.15,
    "tension": 0.6,
    "score": 0.105,
    "was": 0.255
+  },
+  "b\u0152": {
+   "join": false,
+   "dx": 1.703
   },
   "b\u0153": {
    "lead_out": 0.15,
@@ -18237,6 +20202,110 @@
    "join": false,
    "dx": 0.848
   },
+  "cA": {
+   "join": false,
+   "dx": 1.342
+  },
+  "cB": {
+   "join": false,
+   "dx": 1.141
+  },
+  "cC": {
+   "join": false,
+   "dx": 1.214
+  },
+  "cD": {
+   "join": false,
+   "dx": 0.49
+  },
+  "cE": {
+   "join": false,
+   "dx": 1.254
+  },
+  "cF": {
+   "join": false,
+   "dx": 1.167
+  },
+  "cG": {
+   "join": false,
+   "dx": 1.102
+  },
+  "cH": {
+   "join": false,
+   "dx": 1.005
+  },
+  "cI": {
+   "join": false,
+   "dx": 1.292
+  },
+  "cJ": {
+   "join": false,
+   "dx": -0.008
+  },
+  "cK": {
+   "join": false,
+   "dx": 1.141
+  },
+  "cL": {
+   "join": false,
+   "dx": 0.614
+  },
+  "cM": {
+   "join": false,
+   "dx": 1.249
+  },
+  "cN": {
+   "join": false,
+   "dx": 1.251
+  },
+  "cO": {
+   "join": false,
+   "dx": 1.073
+  },
+  "cP": {
+   "join": false,
+   "dx": 1.084
+  },
+  "cQ": {
+   "join": false,
+   "dx": 0.519
+  },
+  "cR": {
+   "join": false,
+   "dx": 1.141
+  },
+  "cS": {
+   "join": false,
+   "dx": 1.097
+  },
+  "cT": {
+   "join": false,
+   "dx": 1.046
+  },
+  "cU": {
+   "join": false,
+   "dx": 1.073
+  },
+  "cV": {
+   "join": false,
+   "dx": 1.289
+  },
+  "cW": {
+   "join": false,
+   "dx": 0.539
+  },
+  "cX": {
+   "join": false,
+   "dx": 0.348
+  },
+  "cY": {
+   "join": false,
+   "dx": 0.941
+  },
+  "cZ": {
+   "join": false,
+   "dx": 1.251
+  },
   "ca": {
    "dx": 0.15,
    "lead_out": 0.0,
@@ -18289,6 +20358,13 @@
    "score": 0.176,
    "was": 6.343
   },
+  "co.fina": {
+   "lead_out": 1.002,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.195,
+   "was": 12.243
+  },
   "cp": {
    "lead_out": 1.202,
    "lead_in": 1.265,
@@ -18319,11 +20395,11 @@
    "was": 5.263
   },
   "ct": {
-   "lead_out": 0.45,
+   "lead_out": 1.002,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 0.445,
-   "was": 1.537
+   "arrive": "retrace",
+   "score": 0.526,
+   "was": 5.187
   },
   "cu": {
    "lead_out": 1.202,
@@ -18368,18 +20444,25 @@
    "join": false,
    "dx": -0.25
   },
+  "c\u00c6": {
+   "join": false,
+   "dx": 1.341
+  },
   "c\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.45,
-   "tension": 0.3,
-   "score": 1.998,
-   "was": 5.213
+   "lead_out": 1.202,
+   "arrive": "chord",
+   "score": 0.06,
+   "was": 0.744
   },
   "c\u00e6": {
    "lead_out": 1.002,
    "lead_in": 0.212,
    "score": 0.045,
    "was": 0.436
+  },
+  "c\u0152": {
+   "join": false,
+   "dx": 1.07
   },
   "c\u0153": {
    "dx": 0.15,
@@ -18542,13 +20625,118 @@
    "join": false,
    "dx": 0.78
   },
+  "dA": {
+   "join": false,
+   "dx": 1.253
+  },
+  "dB": {
+   "join": false,
+   "dx": 1.052
+  },
+  "dC": {
+   "join": false,
+   "dx": 1.565
+  },
+  "dD": {
+   "join": false,
+   "dx": 0.362
+  },
+  "dE": {
+   "join": false,
+   "dx": 1.165
+  },
+  "dF": {
+   "join": false,
+   "dx": 1.078
+  },
+  "dG": {
+   "join": false,
+   "dx": 1.013
+  },
+  "dH": {
+   "join": false,
+   "dx": 1.856
+  },
+  "dI": {
+   "join": false,
+   "dx": 1.203
+  },
+  "dJ": {
+   "join": false,
+   "dx": 0.943
+  },
+  "dK": {
+   "join": false,
+   "dx": 1.052
+  },
+  "dL": {
+   "join": false,
+   "dx": 0.525
+  },
+  "dM": {
+   "join": false,
+   "dx": 1.16
+  },
+  "dN": {
+   "join": false,
+   "dx": 1.162
+  },
+  "dO": {
+   "join": false,
+   "dx": 2.644
+  },
+  "dP": {
+   "join": false,
+   "dx": 0.995
+  },
+  "dQ": {
+   "join": false,
+   "dx": 0.51
+  },
+  "dR": {
+   "join": false,
+   "dx": 1.052
+  },
+  "dS": {
+   "join": false,
+   "dx": 1.008
+  },
+  "dT": {
+   "join": false,
+   "dx": 0.957
+  },
+  "dU": {
+   "join": false,
+   "dx": 3.004
+  },
+  "dV": {
+   "join": false,
+   "dx": 1.78
+  },
+  "dW": {
+   "join": false,
+   "dx": 2.99
+  },
+  "dX": {
+   "join": false,
+   "dx": 0.899
+  },
+  "dY": {
+   "join": false,
+   "dx": 2.872
+  },
+  "dZ": {
+   "join": false,
+   "dx": 1.162
+  },
   "da": {
-   "lead_out": 0.979,
-   "lead_in": 0.15,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.803,
-   "was": 7.539
+   "dx": 0.15,
+   "lead_out": 0.0,
+   "lead_in": 0.3,
+   "tension": 0.6,
+   "over": true,
+   "score": 0.603,
+   "was": 14.839
   },
   "dg": {
    "lead_out": 0.6,
@@ -18580,6 +20768,13 @@
    "over": true,
    "score": 0.233,
    "was": 6.361
+  },
+  "do.fina": {
+   "lead_out": 0.979,
+   "tension": 0.6,
+   "over": true,
+   "score": 0.233,
+   "was": 12.261
   },
   "dq": {
    "lead_out": 0.979,
@@ -18630,22 +20825,29 @@
    "join": false,
    "dx": -0.319
   },
+  "d\u00c6": {
+   "join": false,
+   "dx": 1.252
+  },
   "d\u00df": {
-   "lead_out": 0.0,
-   "lead_in": 0.3,
-   "tension": 0.3,
+   "lead_out": 0.979,
+   "tension": 0.6,
    "arrive": "chord",
-   "score": 2.596,
-   "was": 5.199
+   "score": 0.068,
+   "was": 0.298
+  },
+  "d\u0152": {
+   "join": false,
+   "dx": 2.641
   },
   "d\u0153": {
-   "lead_out": 0.979,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.807,
-   "was": 2.605
+   "dx": 0.15,
+   "lead_out": 0.0,
+   "tension": 0.6,
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.563,
+   "was": 8.455
   },
   "d\u2013": {
    "join": false,
@@ -18799,6 +21001,110 @@
    "join": false,
    "dx": 0.811
   },
+  "eA": {
+   "join": false,
+   "dx": 1.275
+  },
+  "eB": {
+   "join": false,
+   "dx": 1.074
+  },
+  "eC": {
+   "join": false,
+   "dx": 1.147
+  },
+  "eD": {
+   "join": false,
+   "dx": 0.344
+  },
+  "eE": {
+   "join": false,
+   "dx": 1.187
+  },
+  "eF": {
+   "join": false,
+   "dx": 1.1
+  },
+  "eG": {
+   "join": false,
+   "dx": 1.036
+  },
+  "eH": {
+   "join": false,
+   "dx": 0.939
+  },
+  "eI": {
+   "join": false,
+   "dx": 1.225
+  },
+  "eJ": {
+   "join": false,
+   "dx": -0.115
+  },
+  "eK": {
+   "join": false,
+   "dx": 1.074
+  },
+  "eL": {
+   "join": false,
+   "dx": 0.547
+  },
+  "eM": {
+   "join": false,
+   "dx": 1.182
+  },
+  "eN": {
+   "join": false,
+   "dx": 1.184
+  },
+  "eO": {
+   "join": false,
+   "dx": 1.006
+  },
+  "eP": {
+   "join": false,
+   "dx": 1.017
+  },
+  "eQ": {
+   "join": false,
+   "dx": 0.352
+  },
+  "eR": {
+   "join": false,
+   "dx": 1.074
+  },
+  "eS": {
+   "join": false,
+   "dx": 1.031
+  },
+  "eT": {
+   "join": false,
+   "dx": 0.98
+  },
+  "eU": {
+   "join": false,
+   "dx": 1.006
+  },
+  "eV": {
+   "join": false,
+   "dx": 1.222
+  },
+  "eW": {
+   "join": false,
+   "dx": 0.473
+  },
+  "eX": {
+   "join": false,
+   "dx": 0.282
+  },
+  "eY": {
+   "join": false,
+   "dx": 0.874
+  },
+  "eZ": {
+   "join": false,
+   "dx": 1.184
+  },
   "ea": {
    "lead_out": 0.0,
    "over": true,
@@ -18834,6 +21140,13 @@
    "over": true,
    "score": 0.119,
    "was": 6.332
+  },
+  "eo.fina": {
+   "lead_out": 1.287,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.119,
+   "was": 12.232
   },
   "eq": {
    "lead_out": 0.6,
@@ -18884,12 +21197,19 @@
    "join": false,
    "dx": -0.287
   },
+  "e\u00c6": {
+   "join": false,
+   "dx": 1.274
+  },
   "e\u00df": {
-   "lead_out": 0.3,
-   "lead_in": 0.3,
-   "arrive": "chord",
-   "score": 2.566,
-   "was": 10.261
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.007,
+   "was": 0.376
+  },
+  "e\u0152": {
+   "join": false,
+   "dx": 1.003
   },
   "e\u0153": {
    "lead_out": 0.0,
@@ -19051,20 +21371,125 @@
    "join": false,
    "dx": 0.903
   },
+  "fA": {
+   "join": false,
+   "dx": 1.398
+  },
+  "fB": {
+   "join": false,
+   "dx": 1.197
+  },
+  "fC": {
+   "join": false,
+   "dx": 1.59
+  },
+  "fD": {
+   "join": false,
+   "dx": 0.547
+  },
+  "fE": {
+   "join": false,
+   "dx": 1.31
+  },
+  "fF": {
+   "join": false,
+   "dx": 1.223
+  },
+  "fG": {
+   "join": false,
+   "dx": 1.158
+  },
+  "fH": {
+   "join": false,
+   "dx": 1.802
+  },
+  "fI": {
+   "join": false,
+   "dx": 1.348
+  },
+  "fJ": {
+   "join": false,
+   "dx": 1.388
+  },
+  "fK": {
+   "join": false,
+   "dx": 1.197
+  },
+  "fL": {
+   "join": false,
+   "dx": 0.67
+  },
+  "fM": {
+   "join": false,
+   "dx": 1.305
+  },
+  "fN": {
+   "join": false,
+   "dx": 1.307
+  },
+  "fO": {
+   "join": false,
+   "dx": 2.729
+  },
+  "fP": {
+   "join": false,
+   "dx": 1.14
+  },
+  "fQ": {
+   "join": false,
+   "dx": 0.875
+  },
+  "fR": {
+   "join": false,
+   "dx": 1.197
+  },
+  "fS": {
+   "join": false,
+   "dx": 1.153
+  },
+  "fT": {
+   "join": false,
+   "dx": 1.103
+  },
+  "fU": {
+   "join": false,
+   "dx": 3.289
+  },
+  "fV": {
+   "join": false,
+   "dx": 2.045
+  },
+  "fW": {
+   "join": false,
+   "dx": 3.256
+  },
+  "fX": {
+   "join": false,
+   "dx": 1.165
+  },
+  "fY": {
+   "join": false,
+   "dx": 3.157
+  },
+  "fZ": {
+   "join": false,
+   "dx": 1.307
+  },
   "fa": {
-   "tension": 0.3,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.804,
-   "was": 2.584
+   "dx": 0.15,
+   "lead_out": 0.0,
+   "tension": 0.6,
+   "over": true,
+   "score": 0.785,
+   "was": 7.701
   },
   "fd": {
-   "lead_out": 0.3,
+   "dx": 0.3,
+   "lead_out": 0.15,
    "lead_in": 0.0,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 0.051,
-   "was": 5.7
+   "arrive": "retrace",
+   "score": 0.464,
+   "was": 5.716
   },
   "fe": {
    "lead_out": 1.191,
@@ -19073,12 +21498,13 @@
    "was": 0.211
   },
   "fg": {
-   "lead_out": 0.3,
+   "dx": 0.3,
+   "lead_out": 0.0,
    "tension": 0.3,
    "arrive": "retrace",
    "over": true,
-   "score": 0.095,
-   "was": 2.557
+   "score": 0.561,
+   "was": 5.282
   },
   "fi": {
    "lead_out": 1.191,
@@ -19092,7 +21518,7 @@
    "tension": 0.6,
    "arrive": "retrace",
    "score": 1.2,
-   "was": 5.831
+   "was": 11.531
   },
   "fm": {
    "lead_out": 1.341,
@@ -19114,6 +21540,15 @@
    "score": 0.65,
    "was": 1.189
   },
+  "fo.fina": {
+   "dx": 0.15,
+   "lead_out": 0.0,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.339,
+   "was": 4.571
+  },
   "fp": {
    "dx": 0.15,
    "lead_out": 1.191,
@@ -19122,12 +21557,13 @@
    "was": 1.192
   },
   "fq": {
-   "lead_out": 0.3,
-   "tension": 0.6,
-   "arrive": "slant",
+   "dx": 0.3,
+   "lead_out": 0.0,
+   "tension": 0.3,
+   "arrive": "glyph",
    "over": true,
-   "score": 0.513,
-   "was": 6.515
+   "score": 0.68,
+   "was": 8.176
   },
   "fr": {
    "lead_out": 1.341,
@@ -19200,19 +21636,27 @@
    "join": false,
    "dx": -0.196
   },
+  "f\u00c6": {
+   "join": false,
+   "dx": 1.397
+  },
   "f\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.6,
-   "arrive": "slant",
-   "score": 1.159,
-   "was": 10.383
+   "lead_out": 1.341,
+   "tension": 0.3,
+   "arrive": "chord",
+   "score": 0.05,
+   "was": 23.073
   },
   "f\u00e6": {
-   "lead_out": 0.3,
-   "lead_in": 0.0,
-   "arrive": "chord",
-   "score": 0.052,
-   "was": 5.682
+   "dx": 0.15,
+   "lead_out": 0.6,
+   "lead_in": 0.573,
+   "score": 0.492,
+   "was": 5.882
+  },
+  "f\u0152": {
+   "join": false,
+   "dx": 2.726
   },
   "f\u0153": {
    "dx": 0.15,
@@ -19375,6 +21819,110 @@
    "join": false,
    "dx": 0.475
   },
+  "gA": {
+   "join": false,
+   "dx": 0.87
+  },
+  "gB": {
+   "join": false,
+   "dx": 0.669
+  },
+  "gC": {
+   "join": false,
+   "dx": 0.742
+  },
+  "gD": {
+   "join": false,
+   "dx": -0.061
+  },
+  "gE": {
+   "join": false,
+   "dx": 0.782
+  },
+  "gF": {
+   "join": false,
+   "dx": 0.695
+  },
+  "gG": {
+   "join": false,
+   "dx": 0.63
+  },
+  "gH": {
+   "join": false,
+   "dx": 0.533
+  },
+  "gI": {
+   "join": false,
+   "dx": 0.82
+  },
+  "gJ": {
+   "join": false,
+   "dx": -0.32
+  },
+  "gK": {
+   "join": false,
+   "dx": 0.669
+  },
+  "gL": {
+   "join": false,
+   "dx": 0.142
+  },
+  "gM": {
+   "join": false,
+   "dx": 0.777
+  },
+  "gN": {
+   "join": false,
+   "dx": 0.779
+  },
+  "gO": {
+   "join": false,
+   "dx": 0.601
+  },
+  "gP": {
+   "join": false,
+   "dx": 0.612
+  },
+  "gQ": {
+   "join": false,
+   "dx": -0.033
+  },
+  "gR": {
+   "join": false,
+   "dx": 0.669
+  },
+  "gS": {
+   "join": false,
+   "dx": 0.625
+  },
+  "gT": {
+   "join": false,
+   "dx": 0.574
+  },
+  "gU": {
+   "join": false,
+   "dx": 0.601
+  },
+  "gV": {
+   "join": false,
+   "dx": 0.817
+  },
+  "gW": {
+   "join": false,
+   "dx": 0.067
+  },
+  "gX": {
+   "join": false,
+   "dx": -0.124
+  },
+  "gY": {
+   "join": false,
+   "dx": 0.469
+  },
+  "gZ": {
+   "join": false,
+   "dx": 0.779
+  },
   "ga": {
    "lead_out": 0.0,
    "over": true,
@@ -19410,6 +21958,14 @@
    "over": true,
    "score": 0.0,
    "was": 6.459
+  },
+  "go.fina": {
+   "lead_out": 0.15,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.215
   },
   "gq": {
    "lead_out": 0.89,
@@ -19454,13 +22010,19 @@
    "join": false,
    "dx": -0.623
   },
+  "g\u00c6": {
+   "join": false,
+   "dx": 0.869
+  },
   "g\u00df": {
-   "lead_out": 0.89,
-   "lead_in": 0.3,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 2.569,
-   "was": 5.113
+   "lead_out": 0.15,
+   "arrive": "retrace",
+   "score": 0.0,
+   "was": 0.185
+  },
+  "g\u0152": {
+   "join": false,
+   "dx": 0.598
   },
   "g\u0153": {
    "lead_out": 0.15,
@@ -19622,6 +22184,110 @@
    "join": false,
    "dx": 0.771
   },
+  "hA": {
+   "join": false,
+   "dx": 1.231
+  },
+  "hB": {
+   "join": false,
+   "dx": 1.03
+  },
+  "hC": {
+   "join": false,
+   "dx": 1.103
+  },
+  "hD": {
+   "join": false,
+   "dx": 0.32
+  },
+  "hE": {
+   "join": false,
+   "dx": 1.143
+  },
+  "hF": {
+   "join": false,
+   "dx": 1.056
+  },
+  "hG": {
+   "join": false,
+   "dx": 0.991
+  },
+  "hH": {
+   "join": false,
+   "dx": 0.934
+  },
+  "hI": {
+   "join": false,
+   "dx": 1.181
+  },
+  "hJ": {
+   "join": false,
+   "dx": 0.521
+  },
+  "hK": {
+   "join": false,
+   "dx": 1.03
+  },
+  "hL": {
+   "join": false,
+   "dx": 0.503
+  },
+  "hM": {
+   "join": false,
+   "dx": 1.138
+  },
+  "hN": {
+   "join": false,
+   "dx": 1.14
+  },
+  "hO": {
+   "join": false,
+   "dx": 1.862
+  },
+  "hP": {
+   "join": false,
+   "dx": 0.973
+  },
+  "hQ": {
+   "join": false,
+   "dx": 0.348
+  },
+  "hR": {
+   "join": false,
+   "dx": 1.03
+  },
+  "hS": {
+   "join": false,
+   "dx": 0.986
+  },
+  "hT": {
+   "join": false,
+   "dx": 0.935
+  },
+  "hU": {
+   "join": false,
+   "dx": 2.422
+  },
+  "hV": {
+   "join": false,
+   "dx": 1.198
+  },
+  "hW": {
+   "join": false,
+   "dx": 2.388
+  },
+  "hX": {
+   "join": false,
+   "dx": 0.297
+  },
+  "hY": {
+   "join": false,
+   "dx": 2.29
+  },
+  "hZ": {
+   "join": false,
+   "dx": 1.14
+  },
   "ha": {
    "lead_out": 0.0,
    "over": true,
@@ -19658,6 +22324,14 @@
    "over": true,
    "score": 0.0,
    "was": 6.369
+  },
+  "ho.fina": {
+   "lead_out": 0.6,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.219
   },
   "hq": {
    "lead_out": 0.95,
@@ -19707,13 +22381,19 @@
    "join": false,
    "dx": -0.328
   },
+  "h\u00c6": {
+   "join": false,
+   "dx": 1.23
+  },
   "h\u00df": {
-   "lead_out": 0.6,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.549,
-   "was": 5.173
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.308
+  },
+  "h\u0152": {
+   "join": false,
+   "dx": 1.859
   },
   "h\u0153": {
    "lead_out": 0.0,
@@ -19873,6 +22553,110 @@
    "join": false,
    "dx": 0.777
   },
+  "iA": {
+   "join": false,
+   "dx": 1.252
+  },
+  "iB": {
+   "join": false,
+   "dx": 1.05
+  },
+  "iC": {
+   "join": false,
+   "dx": 1.123
+  },
+  "iD": {
+   "join": false,
+   "dx": 0.36
+  },
+  "iE": {
+   "join": false,
+   "dx": 1.163
+  },
+  "iF": {
+   "join": false,
+   "dx": 1.076
+  },
+  "iG": {
+   "join": false,
+   "dx": 1.012
+  },
+  "iH": {
+   "join": false,
+   "dx": 0.915
+  },
+  "iI": {
+   "join": false,
+   "dx": 1.202
+  },
+  "iJ": {
+   "join": false,
+   "dx": -0.078
+  },
+  "iK": {
+   "join": false,
+   "dx": 1.051
+  },
+  "iL": {
+   "join": false,
+   "dx": 0.524
+  },
+  "iM": {
+   "join": false,
+   "dx": 1.159
+  },
+  "iN": {
+   "join": false,
+   "dx": 1.16
+  },
+  "iO": {
+   "join": false,
+   "dx": 0.983
+  },
+  "iP": {
+   "join": false,
+   "dx": 0.994
+  },
+  "iQ": {
+   "join": false,
+   "dx": 0.408
+  },
+  "iR": {
+   "join": false,
+   "dx": 1.051
+  },
+  "iS": {
+   "join": false,
+   "dx": 1.007
+  },
+  "iT": {
+   "join": false,
+   "dx": 0.956
+  },
+  "iU": {
+   "join": false,
+   "dx": 0.982
+  },
+  "iV": {
+   "join": false,
+   "dx": 1.199
+  },
+  "iW": {
+   "join": false,
+   "dx": 0.449
+  },
+  "iX": {
+   "join": false,
+   "dx": 0.258
+  },
+  "iY": {
+   "join": false,
+   "dx": 0.851
+  },
+  "iZ": {
+   "join": false,
+   "dx": 1.161
+  },
   "ia": {
    "lead_out": 0.0,
    "over": true,
@@ -19909,6 +22693,14 @@
    "over": true,
    "score": 0.021,
    "was": 6.371
+  },
+  "io.fina": {
+   "lead_out": 0.6,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.221
   },
   "iq": {
    "lead_out": 0.864,
@@ -19959,12 +22751,19 @@
    "join": false,
    "dx": -0.321
   },
+  "i\u00c6": {
+   "join": false,
+   "dx": 1.251
+  },
   "i\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.15,
-   "tension": 0.3,
-   "score": 1.997,
-   "was": 5.187
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.311
+  },
+  "i\u0152": {
+   "join": false,
+   "dx": 0.98
   },
   "i\u0153": {
    "lead_out": 0.0,
@@ -20124,6 +22923,110 @@
    "join": false,
    "dx": 0.783
   },
+  "jA": {
+   "join": false,
+   "dx": 1.178
+  },
+  "jB": {
+   "join": false,
+   "dx": 0.977
+  },
+  "jC": {
+   "join": false,
+   "dx": 1.049
+  },
+  "jD": {
+   "join": false,
+   "dx": 0.246
+  },
+  "jE": {
+   "join": false,
+   "dx": 1.089
+  },
+  "jF": {
+   "join": false,
+   "dx": 1.002
+  },
+  "jG": {
+   "join": false,
+   "dx": 0.938
+  },
+  "jH": {
+   "join": false,
+   "dx": 0.841
+  },
+  "jI": {
+   "join": false,
+   "dx": 1.128
+  },
+  "jJ": {
+   "join": false,
+   "dx": -0.012
+  },
+  "jK": {
+   "join": false,
+   "dx": 0.977
+  },
+  "jL": {
+   "join": false,
+   "dx": 0.45
+  },
+  "jM": {
+   "join": false,
+   "dx": 1.085
+  },
+  "jN": {
+   "join": false,
+   "dx": 1.086
+  },
+  "jO": {
+   "join": false,
+   "dx": 0.909
+  },
+  "jP": {
+   "join": false,
+   "dx": 0.92
+  },
+  "jQ": {
+   "join": false,
+   "dx": 0.274
+  },
+  "jR": {
+   "join": false,
+   "dx": 0.977
+  },
+  "jS": {
+   "join": false,
+   "dx": 0.933
+  },
+  "jT": {
+   "join": false,
+   "dx": 0.882
+  },
+  "jU": {
+   "join": false,
+   "dx": 0.908
+  },
+  "jV": {
+   "join": false,
+   "dx": 1.125
+  },
+  "jW": {
+   "join": false,
+   "dx": 0.375
+  },
+  "jX": {
+   "join": false,
+   "dx": 0.184
+  },
+  "jY": {
+   "join": false,
+   "dx": 0.777
+  },
+  "jZ": {
+   "join": false,
+   "dx": 1.087
+  },
   "ja": {
    "lead_out": 0.0,
    "over": true,
@@ -20160,6 +23063,15 @@
    "over": true,
    "score": 0.275,
    "was": 6.338
+  },
+  "jo.fina": {
+   "lead_out": 1.066,
+   "lead_in": 0.816,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.144
   },
   "jq": {
    "lead_out": 1.066,
@@ -20204,13 +23116,20 @@
    "join": false,
    "dx": -0.316
   },
+  "j\u00c6": {
+   "join": false,
+   "dx": 1.177
+  },
   "j\u00df": {
-   "lead_out": 0.866,
-   "lead_in": 0.3,
-   "tension": 0.3,
+   "lead_out": 1.066,
+   "tension": 0.6,
    "arrive": "chord",
-   "score": 2.558,
-   "was": 5.139
+   "score": 0.058,
+   "was": 0.246
+  },
+  "j\u0152": {
+   "join": false,
+   "dx": 0.906
   },
   "j\u0153": {
    "lead_out": 0.6,
@@ -20372,6 +23291,110 @@
    "join": false,
    "dx": 0.825
   },
+  "kA": {
+   "join": false,
+   "dx": 1.22
+  },
+  "kB": {
+   "join": false,
+   "dx": 1.019
+  },
+  "kC": {
+   "join": false,
+   "dx": 1.092
+  },
+  "kD": {
+   "join": false,
+   "dx": 0.288
+  },
+  "kE": {
+   "join": false,
+   "dx": 1.132
+  },
+  "kF": {
+   "join": false,
+   "dx": 1.045
+  },
+  "kG": {
+   "join": false,
+   "dx": 0.98
+  },
+  "kH": {
+   "join": false,
+   "dx": 0.883
+  },
+  "kI": {
+   "join": false,
+   "dx": 1.17
+  },
+  "kJ": {
+   "join": false,
+   "dx": 0.43
+  },
+  "kK": {
+   "join": false,
+   "dx": 1.019
+  },
+  "kL": {
+   "join": false,
+   "dx": 0.492
+  },
+  "kM": {
+   "join": false,
+   "dx": 1.127
+  },
+  "kN": {
+   "join": false,
+   "dx": 1.129
+  },
+  "kO": {
+   "join": false,
+   "dx": 1.771
+  },
+  "kP": {
+   "join": false,
+   "dx": 0.962
+  },
+  "kQ": {
+   "join": false,
+   "dx": 0.317
+  },
+  "kR": {
+   "join": false,
+   "dx": 1.019
+  },
+  "kS": {
+   "join": false,
+   "dx": 0.975
+  },
+  "kT": {
+   "join": false,
+   "dx": 0.924
+  },
+  "kU": {
+   "join": false,
+   "dx": 2.331
+  },
+  "kV": {
+   "join": false,
+   "dx": 1.167
+  },
+  "kW": {
+   "join": false,
+   "dx": 2.297
+  },
+  "kX": {
+   "join": false,
+   "dx": 0.226
+  },
+  "kY": {
+   "join": false,
+   "dx": 2.199
+  },
+  "kZ": {
+   "join": false,
+   "dx": 1.129
+  },
   "ka": {
    "lead_out": 0.0,
    "over": true,
@@ -20404,6 +23427,13 @@
    "over": true,
    "score": 0.0,
    "was": 6.4
+  },
+  "ko.fina": {
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.3
   },
   "kq": {
    "tension": 0.6,
@@ -20447,12 +23477,20 @@
    "join": false,
    "dx": -0.274
   },
+  "k\u00c6": {
+   "join": false,
+   "dx": 1.219
+  },
   "k\u00df": {
-   "lead_out": 0.6,
-   "lead_in": 0.3,
-   "arrive": "chord",
-   "score": 2.554,
-   "was": 5.184
+   "lead_out": 0.0,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "score": 0.0,
+   "was": 0.279
+  },
+  "k\u0152": {
+   "join": false,
+   "dx": 1.768
   },
   "k\u0153": {
    "lead_out": 0.15,
@@ -20614,6 +23652,110 @@
    "join": false,
    "dx": 0.802
   },
+  "lA": {
+   "join": false,
+   "dx": 1.27
+  },
+  "lB": {
+   "join": false,
+   "dx": 1.069
+  },
+  "lC": {
+   "join": false,
+   "dx": 1.901
+  },
+  "lD": {
+   "join": false,
+   "dx": 0.378
+  },
+  "lE": {
+   "join": false,
+   "dx": 1.182
+  },
+  "lF": {
+   "join": false,
+   "dx": 1.094
+  },
+  "lG": {
+   "join": false,
+   "dx": 1.03
+  },
+  "lH": {
+   "join": false,
+   "dx": 2.193
+  },
+  "lI": {
+   "join": false,
+   "dx": 1.22
+  },
+  "lJ": {
+   "join": false,
+   "dx": 1.44
+  },
+  "lK": {
+   "join": false,
+   "dx": 1.069
+  },
+  "lL": {
+   "join": false,
+   "dx": 0.542
+  },
+  "lM": {
+   "join": false,
+   "dx": 1.177
+  },
+  "lN": {
+   "join": false,
+   "dx": 1.178
+  },
+  "lO": {
+   "join": false,
+   "dx": 3.041
+  },
+  "lP": {
+   "join": false,
+   "dx": 1.012
+  },
+  "lQ": {
+   "join": false,
+   "dx": 0.926
+  },
+  "lR": {
+   "join": false,
+   "dx": 1.069
+  },
+  "lS": {
+   "join": false,
+   "dx": 1.025
+  },
+  "lT": {
+   "join": false,
+   "dx": 0.974
+  },
+  "lU": {
+   "join": false,
+   "dx": 3.38
+  },
+  "lV": {
+   "join": false,
+   "dx": 2.137
+  },
+  "lW": {
+   "join": false,
+   "dx": 3.327
+  },
+  "lX": {
+   "join": false,
+   "dx": 1.256
+  },
+  "lY": {
+   "join": false,
+   "dx": 3.249
+  },
+  "lZ": {
+   "join": false,
+   "dx": 1.319
+  },
   "la": {
    "lead_out": 0.0,
    "over": true,
@@ -20648,6 +23790,14 @@
    "over": true,
    "score": 0.0,
    "was": 6.329
+  },
+  "lo.fina": {
+   "lead_out": 0.45,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.179
   },
   "lq": {
    "lead_out": 0.792,
@@ -20720,12 +23870,19 @@
    "join": false,
    "dx": -0.296
   },
+  "l\u00c6": {
+   "join": false,
+   "dx": 1.269
+  },
   "l\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.15,
-   "tension": 0.3,
-   "score": 2.757,
-   "was": 5.18
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.33
+  },
+  "l\u0152": {
+   "join": false,
+   "dx": 3.038
   },
   "l\u0153": {
    "lead_out": 0.0,
@@ -20885,6 +24042,110 @@
    "join": false,
    "dx": 0.751
   },
+  "mA": {
+   "join": false,
+   "dx": 1.202
+  },
+  "mB": {
+   "join": false,
+   "dx": 1.001
+  },
+  "mC": {
+   "join": false,
+   "dx": 1.074
+  },
+  "mD": {
+   "join": false,
+   "dx": 0.271
+  },
+  "mE": {
+   "join": false,
+   "dx": 1.114
+  },
+  "mF": {
+   "join": false,
+   "dx": 1.027
+  },
+  "mG": {
+   "join": false,
+   "dx": 0.962
+  },
+  "mH": {
+   "join": false,
+   "dx": 0.866
+  },
+  "mI": {
+   "join": false,
+   "dx": 1.152
+  },
+  "mJ": {
+   "join": false,
+   "dx": -0.168
+  },
+  "mK": {
+   "join": false,
+   "dx": 1.001
+  },
+  "mL": {
+   "join": false,
+   "dx": 0.474
+  },
+  "mM": {
+   "join": false,
+   "dx": 1.109
+  },
+  "mN": {
+   "join": false,
+   "dx": 1.111
+  },
+  "mO": {
+   "join": false,
+   "dx": 0.933
+  },
+  "mP": {
+   "join": false,
+   "dx": 0.944
+  },
+  "mQ": {
+   "join": false,
+   "dx": 0.299
+  },
+  "mR": {
+   "join": false,
+   "dx": 1.001
+  },
+  "mS": {
+   "join": false,
+   "dx": 0.957
+  },
+  "mT": {
+   "join": false,
+   "dx": 0.907
+  },
+  "mU": {
+   "join": false,
+   "dx": 0.933
+  },
+  "mV": {
+   "join": false,
+   "dx": 1.149
+  },
+  "mW": {
+   "join": false,
+   "dx": 0.4
+  },
+  "mX": {
+   "join": false,
+   "dx": 0.209
+  },
+  "mY": {
+   "join": false,
+   "dx": 0.801
+  },
+  "mZ": {
+   "join": false,
+   "dx": 1.111
+  },
   "ma": {
    "lead_out": 0.0,
    "over": true,
@@ -20922,6 +24183,15 @@
    "over": true,
    "score": 0.118,
    "was": 6.37
+  },
+  "mo.fina": {
+   "lead_out": 0.911,
+   "lead_in": 0.15,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.226
   },
   "mq": {
    "lead_out": 0.911,
@@ -20966,13 +24236,19 @@
    "join": false,
    "dx": -0.348
   },
+  "m\u00c6": {
+   "join": false,
+   "dx": 1.201
+  },
   "m\u00df": {
-   "lead_out": 0.6,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.566,
-   "was": 5.164
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.003,
+   "was": 0.294
+  },
+  "m\u0152": {
+   "join": false,
+   "dx": 0.93
   },
   "m\u0153": {
    "lead_out": 0.0,
@@ -21134,6 +24410,110 @@
    "join": false,
    "dx": 0.808
   },
+  "nA": {
+   "join": false,
+   "dx": 1.203
+  },
+  "nB": {
+   "join": false,
+   "dx": 1.002
+  },
+  "nC": {
+   "join": false,
+   "dx": 1.075
+  },
+  "nD": {
+   "join": false,
+   "dx": 0.271
+  },
+  "nE": {
+   "join": false,
+   "dx": 1.115
+  },
+  "nF": {
+   "join": false,
+   "dx": 1.028
+  },
+  "nG": {
+   "join": false,
+   "dx": 0.963
+  },
+  "nH": {
+   "join": false,
+   "dx": 0.866
+  },
+  "nI": {
+   "join": false,
+   "dx": 1.153
+  },
+  "nJ": {
+   "join": false,
+   "dx": -0.167
+  },
+  "nK": {
+   "join": false,
+   "dx": 1.002
+  },
+  "nL": {
+   "join": false,
+   "dx": 0.475
+  },
+  "nM": {
+   "join": false,
+   "dx": 1.11
+  },
+  "nN": {
+   "join": false,
+   "dx": 1.112
+  },
+  "nO": {
+   "join": false,
+   "dx": 0.934
+  },
+  "nP": {
+   "join": false,
+   "dx": 0.945
+  },
+  "nQ": {
+   "join": false,
+   "dx": 0.3
+  },
+  "nR": {
+   "join": false,
+   "dx": 1.002
+  },
+  "nS": {
+   "join": false,
+   "dx": 0.958
+  },
+  "nT": {
+   "join": false,
+   "dx": 0.907
+  },
+  "nU": {
+   "join": false,
+   "dx": 0.934
+  },
+  "nV": {
+   "join": false,
+   "dx": 1.15
+  },
+  "nW": {
+   "join": false,
+   "dx": 0.4
+  },
+  "nX": {
+   "join": false,
+   "dx": 0.209
+  },
+  "nY": {
+   "join": false,
+   "dx": 0.802
+  },
+  "nZ": {
+   "join": false,
+   "dx": 1.112
+  },
   "na": {
    "lead_out": 0.0,
    "over": true,
@@ -21171,6 +24551,15 @@
    "over": true,
    "score": 0.136,
    "was": 6.357
+  },
+  "no.fina": {
+   "lead_out": 0.372,
+   "lead_in": 0.15,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.157
   },
   "nq": {
    "lead_out": 0.894,
@@ -21215,13 +24604,19 @@
    "join": false,
    "dx": -0.291
   },
+  "n\u00c6": {
+   "join": false,
+   "dx": 1.202
+  },
   "n\u00df": {
-   "lead_out": 0.45,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.572,
-   "was": 5.158
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.29
+  },
+  "n\u0152": {
+   "join": false,
+   "dx": 0.931
   },
   "n\u0153": {
    "lead_out": 0.3,
@@ -21265,7 +24660,7 @@
   },
   "o!": {
    "join": false,
-   "dx": -0.282
+   "dx": -0.335
   },
   "o\"": {
    "join": false,
@@ -21273,19 +24668,19 @@
   },
   "o#": {
    "join": false,
-   "dx": 0.142
+   "dx": 0.088
   },
   "o$": {
    "join": false,
-   "dx": 0.294
+   "dx": 0.241
   },
   "o%": {
    "join": false,
-   "dx": -0.495
+   "dx": -0.548
   },
   "o&": {
    "join": false,
-   "dx": -0.217
+   "dx": -0.27
   },
   "o'": {
    "join": false,
@@ -21293,11 +24688,11 @@
   },
   "o(": {
    "join": false,
-   "dx": 0.362
+   "dx": 0.309
   },
   "o)": {
    "join": false,
-   "dx": -0.918
+   "dx": -0.971
   },
   "o*": {
    "join": false,
@@ -21305,23 +24700,195 @@
   },
   "o+": {
    "join": false,
-   "dx": -0.57
+   "dx": -0.584
   },
   "o,": {
    "join": false,
-   "dx": -0.431
+   "dx": -0.464
   },
   "o-": {
    "join": false,
-   "dx": -0.139
+   "dx": -0.132
   },
   "o.": {
    "join": false,
-   "dx": -0.386
+   "dx": -0.48
+  },
+  "o.fina!": {
+   "join": false,
+   "dx": -0.321
+  },
+  "o.fina\"": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina#": {
+   "join": false,
+   "dx": 0.102
+  },
+  "o.fina$": {
+   "join": false,
+   "dx": 0.255
+  },
+  "o.fina%": {
+   "join": false,
+   "dx": -0.534
+  },
+  "o.fina&": {
+   "join": false,
+   "dx": -0.256
+  },
+  "o.fina'": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina(": {
+   "join": false,
+   "dx": 0.323
+  },
+  "o.fina)": {
+   "join": false,
+   "dx": -0.958
+  },
+  "o.fina*": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina+": {
+   "join": false,
+   "dx": -0.57
+  },
+  "o.fina,": {
+   "join": false,
+   "dx": -0.431
+  },
+  "o.fina-": {
+   "join": false,
+   "dx": -0.119
+  },
+  "o.fina.": {
+   "join": false,
+   "dx": -0.466
+  },
+  "o.fina/": {
+   "join": false,
+   "dx": 0.205
+  },
+  "o.fina0": {
+   "join": false,
+   "dx": 0.508
+  },
+  "o.fina1": {
+   "join": false,
+   "dx": 0.406
+  },
+  "o.fina2": {
+   "join": false,
+   "dx": 0.433
+  },
+  "o.fina3": {
+   "join": false,
+   "dx": 0.082
+  },
+  "o.fina4": {
+   "join": false,
+   "dx": 0.41
+  },
+  "o.fina5": {
+   "join": false,
+   "dx": 0.121
+  },
+  "o.fina6": {
+   "join": false,
+   "dx": 0.763
+  },
+  "o.fina7": {
+   "join": false,
+   "dx": -0.176
+  },
+  "o.fina8": {
+   "join": false,
+   "dx": 0.591
+  },
+  "o.fina9": {
+   "join": false,
+   "dx": -0.264
+  },
+  "o.fina:": {
+   "join": false,
+   "dx": -0.267
+  },
+  "o.fina;": {
+   "join": false,
+   "dx": -0.225
+  },
+  "o.fina=": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina?": {
+   "join": false,
+   "dx": 0.009
+  },
+  "o.fina@": {
+   "join": false,
+   "dx": 0.28
+  },
+  "o.fina\u00a1": {
+   "join": false,
+   "dx": -0.755
+  },
+  "o.fina\u00a3": {
+   "join": false,
+   "dx": 0.077
+  },
+  "o.fina\u00ab": {
+   "join": false,
+   "dx": 0.025
+  },
+  "o.fina\u00bb": {
+   "join": false,
+   "dx": 0.048
+  },
+  "o.fina\u00bf": {
+   "join": false,
+   "dx": -0.819
+  },
+  "o.fina\u2013": {
+   "join": false,
+   "dx": 0.019
+  },
+  "o.fina\u2014": {
+   "join": false,
+   "dx": 0.01
+  },
+  "o.fina\u2018": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina\u2019": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina\u201c": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina\u201d": {
+   "join": false,
+   "dx": 0.0
+  },
+  "o.fina\u2026": {
+   "join": false,
+   "dx": -0.466
+  },
+  "o.fina\u20ac": {
+   "join": false,
+   "dx": -0.212
   },
   "o/": {
    "join": false,
-   "dx": 0.244
+   "dx": 0.191
   },
   "o0": {
    "join": false,
@@ -21365,11 +24932,11 @@
   },
   "o:": {
    "join": false,
-   "dx": -0.227
+   "dx": -0.281
   },
   "o;": {
    "join": false,
-   "dx": -0.185
+   "dx": -0.238
   },
   "o=": {
    "join": false,
@@ -21377,11 +24944,115 @@
   },
   "o?": {
    "join": false,
-   "dx": 0.049
+   "dx": -0.005
   },
   "o@": {
    "join": false,
-   "dx": 0.319
+   "dx": 0.266
+  },
+  "oA": {
+   "join": false,
+   "dx": 1.154
+  },
+  "oB": {
+   "join": false,
+   "dx": 0.953
+  },
+  "oC": {
+   "join": false,
+   "dx": 1.026
+  },
+  "oD": {
+   "join": false,
+   "dx": 0.242
+  },
+  "oE": {
+   "join": false,
+   "dx": 1.066
+  },
+  "oF": {
+   "join": false,
+   "dx": 0.979
+  },
+  "oG": {
+   "join": false,
+   "dx": 0.914
+  },
+  "oH": {
+   "join": false,
+   "dx": 0.817
+  },
+  "oI": {
+   "join": false,
+   "dx": 1.104
+  },
+  "oJ": {
+   "join": false,
+   "dx": -0.236
+  },
+  "oK": {
+   "join": false,
+   "dx": 0.953
+  },
+  "oL": {
+   "join": false,
+   "dx": 0.426
+  },
+  "oM": {
+   "join": false,
+   "dx": 1.061
+  },
+  "oN": {
+   "join": false,
+   "dx": 1.063
+  },
+  "oO": {
+   "join": false,
+   "dx": 0.885
+  },
+  "oP": {
+   "join": false,
+   "dx": 0.896
+  },
+  "oQ": {
+   "join": false,
+   "dx": 0.291
+  },
+  "oR": {
+   "join": false,
+   "dx": 0.953
+  },
+  "oS": {
+   "join": false,
+   "dx": 0.909
+  },
+  "oT": {
+   "join": false,
+   "dx": 0.858
+  },
+  "oU": {
+   "join": false,
+   "dx": 0.885
+  },
+  "oV": {
+   "join": false,
+   "dx": 1.101
+  },
+  "oW": {
+   "join": false,
+   "dx": 0.351
+  },
+  "oX": {
+   "join": false,
+   "dx": 0.16
+  },
+  "oY": {
+   "join": false,
+   "dx": 0.753
+  },
+  "oZ": {
+   "join": false,
+   "dx": 1.063
   },
   "oa": {
    "lead_out": 0.0,
@@ -21426,6 +25097,15 @@
    "score": 0.025,
    "was": 6.796
   },
+  "oo.fina": {
+   "lead_out": 0.15,
+   "lead_in": 0.816,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.402
+  },
   "oq": {
    "lead_out": 0.15,
    "tension": 0.6,
@@ -21451,36 +25131,44 @@
   },
   "o\u00a1": {
    "join": false,
-   "dx": -0.715
+   "dx": -0.769
   },
   "o\u00a3": {
    "join": false,
-   "dx": 0.096
+   "dx": 0.063
   },
   "o\u00ab": {
    "join": false,
-   "dx": 0.065
+   "dx": 0.011
   },
   "o\u00bb": {
    "join": false,
-   "dx": 0.088
+   "dx": 0.034
   },
   "o\u00bf": {
    "join": false,
-   "dx": -0.779
+   "dx": -0.832
+  },
+  "o\u00c6": {
+   "join": false,
+   "dx": 1.153
   },
   "o\u00df": {
    "lead_out": 0.904,
-   "lead_in": 0.3,
    "tension": 0.3,
-   "score": 2.586,
-   "was": 5.183
+   "arrive": "retrace",
+   "score": 0.0,
+   "was": 0.187
   },
   "o\u00e6": {
    "lead_out": 0.15,
    "lead_in": 0.15,
    "score": 0.006,
    "was": 0.183
+  },
+  "o\u0152": {
+   "join": false,
+   "dx": 0.882
   },
   "o\u0153": {
    "lead_out": 0.0,
@@ -21492,11 +25180,11 @@
   },
   "o\u2013": {
    "join": false,
-   "dx": 0.059
+   "dx": 0.005
   },
   "o\u2014": {
    "join": false,
-   "dx": 0.049
+   "dx": -0.004
   },
   "o\u2018": {
    "join": false,
@@ -21516,11 +25204,11 @@
   },
   "o\u2026": {
    "join": false,
-   "dx": -0.386
+   "dx": -0.48
   },
   "o\u20ac": {
    "join": false,
-   "dx": -0.172
+   "dx": -0.225
   },
   "p!": {
    "join": false,
@@ -21642,13 +25330,117 @@
    "join": false,
    "dx": 0.882
   },
+  "pA": {
+   "join": false,
+   "dx": 1.347
+  },
+  "pB": {
+   "join": false,
+   "dx": 1.146
+  },
+  "pC": {
+   "join": false,
+   "dx": 1.219
+  },
+  "pD": {
+   "join": false,
+   "dx": 0.456
+  },
+  "pE": {
+   "join": false,
+   "dx": 1.259
+  },
+  "pF": {
+   "join": false,
+   "dx": 1.172
+  },
+  "pG": {
+   "join": false,
+   "dx": 1.107
+  },
+  "pH": {
+   "join": false,
+   "dx": 1.011
+  },
+  "pI": {
+   "join": false,
+   "dx": 1.297
+  },
+  "pJ": {
+   "join": false,
+   "dx": 0.017
+  },
+  "pK": {
+   "join": false,
+   "dx": 1.146
+  },
+  "pL": {
+   "join": false,
+   "dx": 0.619
+  },
+  "pM": {
+   "join": false,
+   "dx": 1.254
+  },
+  "pN": {
+   "join": false,
+   "dx": 1.256
+  },
+  "pO": {
+   "join": false,
+   "dx": 1.078
+  },
+  "pP": {
+   "join": false,
+   "dx": 1.089
+  },
+  "pQ": {
+   "join": false,
+   "dx": 0.484
+  },
+  "pR": {
+   "join": false,
+   "dx": 1.146
+  },
+  "pS": {
+   "join": false,
+   "dx": 1.102
+  },
+  "pT": {
+   "join": false,
+   "dx": 1.052
+  },
+  "pU": {
+   "join": false,
+   "dx": 1.078
+  },
+  "pV": {
+   "join": false,
+   "dx": 1.294
+  },
+  "pW": {
+   "join": false,
+   "dx": 1.125
+  },
+  "pX": {
+   "join": false,
+   "dx": 0.354
+  },
+  "pY": {
+   "join": false,
+   "dx": 0.946
+  },
+  "pZ": {
+   "join": false,
+   "dx": 1.256
+  },
   "pa": {
-   "lead_out": 1.04,
+   "dx": 0.3,
+   "lead_out": 0.0,
    "tension": 0.6,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.801,
-   "was": 7.462
+   "over": true,
+   "score": 0.861,
+   "was": 14.612
   },
   "pe": {
    "lead_out": 0.84,
@@ -21689,6 +25481,15 @@
    "score": 0.128,
    "was": 6.276
   },
+  "po.fina": {
+   "lead_out": 0.84,
+   "lead_in": 0.816,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.063,
+   "was": 12.069
+  },
   "pp": {
    "lead_out": 1.04,
    "lead_in": 1.336,
@@ -21719,11 +25520,11 @@
    "was": 5.271
   },
   "pt": {
-   "lead_out": 0.3,
+   "lead_out": 0.84,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 0.401,
-   "was": 1.321
+   "arrive": "retrace",
+   "score": 0.525,
+   "was": 3.721
   },
   "pu": {
    "lead_out": 1.04,
@@ -21768,12 +25569,19 @@
    "join": false,
    "dx": -0.216
   },
+  "p\u00c6": {
+   "join": false,
+   "dx": 1.346
+  },
   "p\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.345,
-   "tension": 0.3,
-   "score": 1.753,
-   "was": 5.174
+   "lead_out": 1.04,
+   "arrive": "chord",
+   "score": 0.097,
+   "was": 0.518
+  },
+  "p\u0152": {
+   "join": false,
+   "dx": 1.075
   },
   "p\u0153": {
    "dx": 0.15,
@@ -21936,6 +25744,110 @@
    "join": false,
    "dx": 0.741
   },
+  "qA": {
+   "join": false,
+   "dx": 1.211
+  },
+  "qB": {
+   "join": false,
+   "dx": 1.009
+  },
+  "qC": {
+   "join": false,
+   "dx": 1.082
+  },
+  "qD": {
+   "join": false,
+   "dx": 0.299
+  },
+  "qE": {
+   "join": false,
+   "dx": 1.122
+  },
+  "qF": {
+   "join": false,
+   "dx": 1.035
+  },
+  "qG": {
+   "join": false,
+   "dx": 0.971
+  },
+  "qH": {
+   "join": false,
+   "dx": 0.874
+  },
+  "qI": {
+   "join": false,
+   "dx": 1.16
+  },
+  "qJ": {
+   "join": false,
+   "dx": 0.501
+  },
+  "qK": {
+   "join": false,
+   "dx": 1.009
+  },
+  "qL": {
+   "join": false,
+   "dx": 0.482
+  },
+  "qM": {
+   "join": false,
+   "dx": 1.118
+  },
+  "qN": {
+   "join": false,
+   "dx": 1.119
+  },
+  "qO": {
+   "join": false,
+   "dx": 0.942
+  },
+  "qP": {
+   "join": false,
+   "dx": 0.953
+  },
+  "qQ": {
+   "join": false,
+   "dx": 0.347
+  },
+  "qR": {
+   "join": false,
+   "dx": 1.01
+  },
+  "qS": {
+   "join": false,
+   "dx": 0.966
+  },
+  "qT": {
+   "join": false,
+   "dx": 0.915
+  },
+  "qU": {
+   "join": false,
+   "dx": 0.941
+  },
+  "qV": {
+   "join": false,
+   "dx": 1.158
+  },
+  "qW": {
+   "join": false,
+   "dx": 0.408
+  },
+  "qX": {
+   "join": false,
+   "dx": 0.217
+  },
+  "qY": {
+   "join": false,
+   "dx": 0.81
+  },
+  "qZ": {
+   "join": false,
+   "dx": 1.119
+  },
   "qa": {
    "lead_out": 0.0,
    "over": true,
@@ -21974,7 +25886,7 @@
    "tension": 0.6,
    "arrive": "retrace",
    "score": 0.9,
-   "was": 5.81
+   "was": 11.46
   },
   "qo": {
    "lead_out": 0.6,
@@ -21983,6 +25895,14 @@
    "over": true,
    "score": 0.0,
    "was": 1.385
+  },
+  "qo.fina": {
+   "lead_out": 0.6,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 4.83
   },
   "qp": {
    "lead_out": 0.6,
@@ -22063,19 +25983,25 @@
    "join": false,
    "dx": -0.358
   },
+  "q\u00c6": {
+   "join": false,
+   "dx": 1.21
+  },
   "q\u00df": {
-   "lead_out": 0.526,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.557,
-   "was": 10.396
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.004,
+   "was": 12.77
   },
   "q\u00e6": {
    "lead_out": 0.3,
    "lead_in": 0.15,
    "score": 0.006,
    "was": 5.674
+  },
+  "q\u0152": {
+   "join": false,
+   "dx": 0.939
   },
   "q\u0153": {
    "lead_out": 0.0,
@@ -22237,6 +26163,110 @@
    "join": false,
    "dx": 0.886
   },
+  "rA": {
+   "join": false,
+   "dx": 1.344
+  },
+  "rB": {
+   "join": false,
+   "dx": 1.143
+  },
+  "rC": {
+   "join": false,
+   "dx": 1.215
+  },
+  "rD": {
+   "join": false,
+   "dx": 0.472
+  },
+  "rE": {
+   "join": false,
+   "dx": 1.255
+  },
+  "rF": {
+   "join": false,
+   "dx": 1.168
+  },
+  "rG": {
+   "join": false,
+   "dx": 1.104
+  },
+  "rH": {
+   "join": false,
+   "dx": 1.007
+  },
+  "rI": {
+   "join": false,
+   "dx": 1.294
+  },
+  "rJ": {
+   "join": false,
+   "dx": 0.034
+  },
+  "rK": {
+   "join": false,
+   "dx": 1.143
+  },
+  "rL": {
+   "join": false,
+   "dx": 0.616
+  },
+  "rM": {
+   "join": false,
+   "dx": 1.251
+  },
+  "rN": {
+   "join": false,
+   "dx": 1.252
+  },
+  "rO": {
+   "join": false,
+   "dx": 1.075
+  },
+  "rP": {
+   "join": false,
+   "dx": 1.086
+  },
+  "rQ": {
+   "join": false,
+   "dx": 0.5
+  },
+  "rR": {
+   "join": false,
+   "dx": 1.143
+  },
+  "rS": {
+   "join": false,
+   "dx": 1.099
+  },
+  "rT": {
+   "join": false,
+   "dx": 1.048
+  },
+  "rU": {
+   "join": false,
+   "dx": 1.074
+  },
+  "rV": {
+   "join": false,
+   "dx": 1.291
+  },
+  "rW": {
+   "join": false,
+   "dx": 0.541
+  },
+  "rX": {
+   "join": false,
+   "dx": 0.35
+  },
+  "rY": {
+   "join": false,
+   "dx": 0.943
+  },
+  "rZ": {
+   "join": false,
+   "dx": 1.253
+  },
   "ra": {
    "dx": 0.15,
    "lead_out": 0.0,
@@ -22283,6 +26313,13 @@
    "score": 0.156,
    "was": 6.309
   },
+  "ro.fina": {
+   "lead_out": 1.033,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.117,
+   "was": 12.172
+  },
   "rp": {
    "lead_out": 1.033,
    "lead_in": 1.265,
@@ -22313,11 +26350,13 @@
    "was": 5.265
   },
   "rt": {
-   "lead_out": 0.45,
+   "dx": 0.15,
+   "lead_out": 0.0,
+   "lead_in": 0.3,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 0.405,
-   "was": 1.362
+   "arrive": "retrace",
+   "score": 0.642,
+   "was": 4.112
   },
   "ru": {
    "lead_out": 1.233,
@@ -22362,12 +26401,19 @@
    "join": false,
    "dx": -0.213
   },
+  "r\u00c6": {
+   "join": false,
+   "dx": 1.343
+  },
   "r\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.45,
-   "tension": 0.3,
-   "score": 1.529,
-   "was": 5.195
+   "lead_out": 1.233,
+   "arrive": "chord",
+   "score": 0.078,
+   "was": 0.517
+  },
+  "r\u0152": {
+   "join": false,
+   "dx": 1.072
   },
   "r\u0153": {
    "dx": 0.15,
@@ -22528,6 +26574,110 @@
    "join": false,
    "dx": 0.647
   },
+  "sA": {
+   "join": false,
+   "dx": 1.086
+  },
+  "sB": {
+   "join": false,
+   "dx": 0.885
+  },
+  "sC": {
+   "join": false,
+   "dx": 0.958
+  },
+  "sD": {
+   "join": false,
+   "dx": 0.195
+  },
+  "sE": {
+   "join": false,
+   "dx": 0.998
+  },
+  "sF": {
+   "join": false,
+   "dx": 0.911
+  },
+  "sG": {
+   "join": false,
+   "dx": 0.846
+  },
+  "sH": {
+   "join": false,
+   "dx": 0.749
+  },
+  "sI": {
+   "join": false,
+   "dx": 1.036
+  },
+  "sJ": {
+   "join": false,
+   "dx": -0.244
+  },
+  "sK": {
+   "join": false,
+   "dx": 0.885
+  },
+  "sL": {
+   "join": false,
+   "dx": 0.358
+  },
+  "sM": {
+   "join": false,
+   "dx": 0.993
+  },
+  "sN": {
+   "join": false,
+   "dx": 0.995
+  },
+  "sO": {
+   "join": false,
+   "dx": 0.817
+  },
+  "sP": {
+   "join": false,
+   "dx": 0.828
+  },
+  "sQ": {
+   "join": false,
+   "dx": 0.223
+  },
+  "sR": {
+   "join": false,
+   "dx": 0.885
+  },
+  "sS": {
+   "join": false,
+   "dx": 0.841
+  },
+  "sT": {
+   "join": false,
+   "dx": 0.79
+  },
+  "sU": {
+   "join": false,
+   "dx": 0.817
+  },
+  "sV": {
+   "join": false,
+   "dx": 1.033
+  },
+  "sW": {
+   "join": false,
+   "dx": 0.283
+  },
+  "sX": {
+   "join": false,
+   "dx": 0.092
+  },
+  "sY": {
+   "join": false,
+   "dx": 0.685
+  },
+  "sZ": {
+   "join": false,
+   "dx": 0.995
+  },
   "sa": {
    "lead_out": 0.0,
    "over": true,
@@ -22563,6 +26713,14 @@
    "over": true,
    "score": 0.048,
    "was": 6.434
+  },
+  "so.fina": {
+   "lead_out": 1.205,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.048,
+   "was": 12.334
   },
   "sq": {
    "lead_out": 0.855,
@@ -22606,13 +26764,19 @@
    "join": false,
    "dx": -0.452
   },
+  "s\u00c6": {
+   "join": false,
+   "dx": 1.085
+  },
   "s\u00df": {
-   "lead_out": 0.855,
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.546,
-   "was": 5.18
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.258
+  },
+  "s\u0152": {
+   "join": false,
+   "dx": 0.814
   },
   "s\u0153": {
    "lead_out": 0.0,
@@ -22774,6 +26938,110 @@
    "join": false,
    "dx": 0.769
   },
+  "tA": {
+   "join": false,
+   "dx": 1.262
+  },
+  "tB": {
+   "join": false,
+   "dx": 1.041
+  },
+  "tC": {
+   "join": false,
+   "dx": 1.113
+  },
+  "tD": {
+   "join": false,
+   "dx": 0.37
+  },
+  "tE": {
+   "join": false,
+   "dx": 1.153
+  },
+  "tF": {
+   "join": false,
+   "dx": 1.066
+  },
+  "tG": {
+   "join": false,
+   "dx": 1.002
+  },
+  "tH": {
+   "join": false,
+   "dx": 0.905
+  },
+  "tI": {
+   "join": false,
+   "dx": 1.192
+  },
+  "tJ": {
+   "join": false,
+   "dx": 0.912
+  },
+  "tK": {
+   "join": false,
+   "dx": 1.041
+  },
+  "tL": {
+   "join": false,
+   "dx": 0.514
+  },
+  "tM": {
+   "join": false,
+   "dx": 1.149
+  },
+  "tN": {
+   "join": false,
+   "dx": 1.15
+  },
+  "tO": {
+   "join": false,
+   "dx": 1.953
+  },
+  "tP": {
+   "join": false,
+   "dx": 0.984
+  },
+  "tQ": {
+   "join": false,
+   "dx": 0.638
+  },
+  "tR": {
+   "join": false,
+   "dx": 1.041
+  },
+  "tS": {
+   "join": false,
+   "dx": 0.997
+  },
+  "tT": {
+   "join": false,
+   "dx": 0.946
+  },
+  "tU": {
+   "join": false,
+   "dx": 2.752
+  },
+  "tV": {
+   "join": false,
+   "dx": 1.509
+  },
+  "tW": {
+   "join": false,
+   "dx": 2.699
+  },
+  "tX": {
+   "join": false,
+   "dx": 0.588
+  },
+  "tY": {
+   "join": false,
+   "dx": 2.621
+  },
+  "tZ": {
+   "join": false,
+   "dx": 1.151
+  },
   "ta": {
    "lead_out": 0.0,
    "over": true,
@@ -22809,6 +27077,13 @@
    "over": true,
    "score": 0.057,
    "was": 6.36
+  },
+  "to.fina": {
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.057,
+   "was": 12.21
   },
   "tq": {
    "lead_out": 0.838,
@@ -22861,12 +27136,20 @@
    "join": false,
    "dx": -0.329
   },
+  "t\u00c6": {
+   "join": false,
+   "dx": 1.261
+  },
   "t\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.15,
-   "tension": 0.3,
-   "score": 2.0,
-   "was": 5.176
+   "lead_out": 0.0,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "score": 0.0,
+   "was": 0.308
+  },
+  "t\u0152": {
+   "join": false,
+   "dx": 1.97
   },
   "t\u0153": {
    "lead_out": 0.0,
@@ -23028,13 +27311,117 @@
    "join": false,
    "dx": 0.883
   },
+  "uA": {
+   "join": false,
+   "dx": 1.278
+  },
+  "uB": {
+   "join": false,
+   "dx": 1.077
+  },
+  "uC": {
+   "join": false,
+   "dx": 1.15
+  },
+  "uD": {
+   "join": false,
+   "dx": 0.407
+  },
+  "uE": {
+   "join": false,
+   "dx": 1.19
+  },
+  "uF": {
+   "join": false,
+   "dx": 1.103
+  },
+  "uG": {
+   "join": false,
+   "dx": 1.038
+  },
+  "uH": {
+   "join": false,
+   "dx": 0.942
+  },
+  "uI": {
+   "join": false,
+   "dx": 1.228
+  },
+  "uJ": {
+   "join": false,
+   "dx": -0.052
+  },
+  "uK": {
+   "join": false,
+   "dx": 1.077
+  },
+  "uL": {
+   "join": false,
+   "dx": 0.55
+  },
+  "uM": {
+   "join": false,
+   "dx": 1.185
+  },
+  "uN": {
+   "join": false,
+   "dx": 1.187
+  },
+  "uO": {
+   "join": false,
+   "dx": 1.009
+  },
+  "uP": {
+   "join": false,
+   "dx": 1.02
+  },
+  "uQ": {
+   "join": false,
+   "dx": 0.435
+  },
+  "uR": {
+   "join": false,
+   "dx": 1.077
+  },
+  "uS": {
+   "join": false,
+   "dx": 1.033
+  },
+  "uT": {
+   "join": false,
+   "dx": 0.983
+  },
+  "uU": {
+   "join": false,
+   "dx": 1.009
+  },
+  "uV": {
+   "join": false,
+   "dx": 1.225
+  },
+  "uW": {
+   "join": false,
+   "dx": 0.476
+  },
+  "uX": {
+   "join": false,
+   "dx": 0.285
+  },
+  "uY": {
+   "join": false,
+   "dx": 0.877
+  },
+  "uZ": {
+   "join": false,
+   "dx": 1.187
+  },
   "ua": {
-   "lead_out": 1.113,
-   "lead_in": 0.15,
-   "arrive": "slant",
-   "over": "bottom",
-   "score": 0.801,
-   "was": 7.514
+   "dx": 0.3,
+   "lead_out": 0.0,
+   "tension": 0.6,
+   "over": true,
+   "score": 0.888,
+   "was": 14.764
   },
   "ug": {
    "lead_out": 0.763,
@@ -23065,6 +27452,12 @@
    "over": true,
    "score": 0.117,
    "was": 6.337
+  },
+  "uo.fina": {
+   "lead_out": 0.913,
+   "over": true,
+   "score": 0.188,
+   "was": 12.187
   },
   "up": {
    "lead_out": 0.913,
@@ -23136,12 +27529,19 @@
    "join": false,
    "dx": -0.215
   },
+  "u\u00c6": {
+   "join": false,
+   "dx": 1.277
+  },
   "u\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.15,
-   "tension": 0.3,
-   "score": 1.951,
-   "was": 5.176
+   "lead_out": 1.113,
+   "arrive": "chord",
+   "score": 0.057,
+   "was": 0.326
+  },
+  "u\u0152": {
+   "join": false,
+   "dx": 1.006
   },
   "u\u0153": {
    "dx": 0.15,
@@ -23304,6 +27704,110 @@
    "join": false,
    "dx": 0.28
   },
+  "vA": {
+   "join": false,
+   "dx": 0.675
+  },
+  "vB": {
+   "join": false,
+   "dx": 0.474
+  },
+  "vC": {
+   "join": false,
+   "dx": 0.547
+  },
+  "vD": {
+   "join": false,
+   "dx": -0.237
+  },
+  "vE": {
+   "join": false,
+   "dx": 0.587
+  },
+  "vF": {
+   "join": false,
+   "dx": 0.5
+  },
+  "vG": {
+   "join": false,
+   "dx": 0.435
+  },
+  "vH": {
+   "join": false,
+   "dx": 0.338
+  },
+  "vI": {
+   "join": false,
+   "dx": 0.625
+  },
+  "vJ": {
+   "join": false,
+   "dx": -0.715
+  },
+  "vK": {
+   "join": false,
+   "dx": 0.474
+  },
+  "vL": {
+   "join": false,
+   "dx": -0.053
+  },
+  "vM": {
+   "join": false,
+   "dx": 0.582
+  },
+  "vN": {
+   "join": false,
+   "dx": 0.584
+  },
+  "vO": {
+   "join": false,
+   "dx": 0.406
+  },
+  "vP": {
+   "join": false,
+   "dx": 0.417
+  },
+  "vQ": {
+   "join": false,
+   "dx": -0.208
+  },
+  "vR": {
+   "join": false,
+   "dx": 0.474
+  },
+  "vS": {
+   "join": false,
+   "dx": 0.43
+  },
+  "vT": {
+   "join": false,
+   "dx": 0.379
+  },
+  "vU": {
+   "join": false,
+   "dx": 0.406
+  },
+  "vV": {
+   "join": false,
+   "dx": 0.622
+  },
+  "vW": {
+   "join": false,
+   "dx": -0.128
+  },
+  "vX": {
+   "join": false,
+   "dx": -0.319
+  },
+  "vY": {
+   "join": false,
+   "dx": 0.274
+  },
+  "vZ": {
+   "join": false,
+   "dx": 0.584
+  },
   "va": {
    "tension": 0.3,
    "over": true,
@@ -23345,6 +27849,14 @@
    "over": true,
    "score": 0.019,
    "was": 6.952
+  },
+  "vo.fina": {
+   "lead_out": 0.15,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.019,
+   "was": 12.008
   },
   "vq": {
    "lead_out": 0.15,
@@ -23389,12 +27901,18 @@
    "join": false,
    "dx": -0.819
   },
+  "v\u00c6": {
+   "join": false,
+   "dx": 0.674
+  },
   "v\u00df": {
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.565,
-   "was": 5.245
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.159
+  },
+  "v\u0152": {
+   "join": false,
+   "dx": 0.403
   },
   "v\u0153": {
    "lead_out": 0.15,
@@ -23555,6 +28073,110 @@
    "join": false,
    "dx": 0.28
   },
+  "wA": {
+   "join": false,
+   "dx": 0.675
+  },
+  "wB": {
+   "join": false,
+   "dx": 0.474
+  },
+  "wC": {
+   "join": false,
+   "dx": 0.547
+  },
+  "wD": {
+   "join": false,
+   "dx": -0.236
+  },
+  "wE": {
+   "join": false,
+   "dx": 0.587
+  },
+  "wF": {
+   "join": false,
+   "dx": 0.5
+  },
+  "wG": {
+   "join": false,
+   "dx": 0.435
+  },
+  "wH": {
+   "join": false,
+   "dx": 0.338
+  },
+  "wI": {
+   "join": false,
+   "dx": 0.625
+  },
+  "wJ": {
+   "join": false,
+   "dx": -0.715
+  },
+  "wK": {
+   "join": false,
+   "dx": 0.474
+  },
+  "wL": {
+   "join": false,
+   "dx": -0.053
+  },
+  "wM": {
+   "join": false,
+   "dx": 0.582
+  },
+  "wN": {
+   "join": false,
+   "dx": 0.584
+  },
+  "wO": {
+   "join": false,
+   "dx": 0.406
+  },
+  "wP": {
+   "join": false,
+   "dx": 0.417
+  },
+  "wQ": {
+   "join": false,
+   "dx": -0.208
+  },
+  "wR": {
+   "join": false,
+   "dx": 0.474
+  },
+  "wS": {
+   "join": false,
+   "dx": 0.43
+  },
+  "wT": {
+   "join": false,
+   "dx": 0.379
+  },
+  "wU": {
+   "join": false,
+   "dx": 0.406
+  },
+  "wV": {
+   "join": false,
+   "dx": 0.622
+  },
+  "wW": {
+   "join": false,
+   "dx": -0.128
+  },
+  "wX": {
+   "join": false,
+   "dx": -0.319
+  },
+  "wY": {
+   "join": false,
+   "dx": 0.274
+  },
+  "wZ": {
+   "join": false,
+   "dx": 0.584
+  },
   "wa": {
    "tension": 0.3,
    "over": true,
@@ -23590,6 +28212,14 @@
    "over": true,
    "score": 0.021,
    "was": 6.952
+  },
+  "wo.fina": {
+   "lead_out": 0.15,
+   "lead_in": 0.816,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.021,
+   "was": 12.008
   },
   "wq": {
    "lead_out": 0.15,
@@ -23633,18 +28263,24 @@
    "join": false,
    "dx": -0.818
   },
+  "w\u00c6": {
+   "join": false,
+   "dx": 0.674
+  },
   "w\u00df": {
-   "lead_in": 0.3,
-   "tension": 0.3,
-   "arrive": "chord",
-   "score": 2.565,
-   "was": 5.246
+   "arrive": "retrace",
+   "score": 0.002,
+   "was": 0.159
   },
   "w\u00e6": {
    "lead_out": 0.15,
    "tension": 0.6,
    "score": 0.098,
    "was": 0.251
+  },
+  "w\u0152": {
+   "join": false,
+   "dx": 0.403
   },
   "w\u0153": {
    "lead_out": 0.15,
@@ -23805,20 +28441,122 @@
    "join": false,
    "dx": 0.97
   },
+  "xA": {
+   "join": false,
+   "dx": 1.463
+  },
+  "xB": {
+   "join": false,
+   "dx": 1.262
+  },
+  "xC": {
+   "join": false,
+   "dx": 1.334
+  },
+  "xD": {
+   "join": false,
+   "dx": 0.591
+  },
+  "xE": {
+   "join": false,
+   "dx": 1.374
+  },
+  "xF": {
+   "join": false,
+   "dx": 1.287
+  },
+  "xG": {
+   "join": false,
+   "dx": 1.223
+  },
+  "xH": {
+   "join": false,
+   "dx": 1.126
+  },
+  "xI": {
+   "join": false,
+   "dx": 1.413
+  },
+  "xJ": {
+   "join": false,
+   "dx": 0.113
+  },
+  "xK": {
+   "join": false,
+   "dx": 1.262
+  },
+  "xL": {
+   "join": false,
+   "dx": 0.735
+  },
+  "xM": {
+   "join": false,
+   "dx": 1.37
+  },
+  "xN": {
+   "join": false,
+   "dx": 1.371
+  },
+  "xO": {
+   "join": false,
+   "dx": 1.194
+  },
+  "xP": {
+   "join": false,
+   "dx": 1.205
+  },
+  "xQ": {
+   "join": false,
+   "dx": 0.619
+  },
+  "xR": {
+   "join": false,
+   "dx": 1.262
+  },
+  "xS": {
+   "join": false,
+   "dx": 1.218
+  },
+  "xT": {
+   "join": false,
+   "dx": 1.167
+  },
+  "xU": {
+   "join": false,
+   "dx": 1.193
+  },
+  "xV": {
+   "join": false,
+   "dx": 1.41
+  },
+  "xW": {
+   "join": false,
+   "dx": 0.66
+  },
+  "xX": {
+   "join": false,
+   "dx": 0.469
+  },
+  "xY": {
+   "join": false,
+   "dx": 1.062
+  },
+  "xZ": {
+   "join": false,
+   "dx": 1.372
+  },
   "xa": {
-   "lead_out": 0.3,
-   "tension": 0.3,
-   "arrive": "retrace",
+   "dx": 0.45,
+   "lead_out": 0.0,
+   "tension": 0.6,
    "over": true,
-   "score": 0.071,
-   "was": 7.455
+   "score": 1.087,
+   "was": 14.805
   },
   "xd": {
-   "lead_out": 0.3,
-   "lead_in": 0.0,
-   "tension": 0.6,
-   "arrive": "chord",
-   "score": 0.036,
+   "dx": 0.15,
+   "lead_in": 0.15,
+   "score": 0.245,
    "was": 5.684
   },
   "xe": {
@@ -23828,12 +28566,13 @@
    "was": 2.808
   },
   "xg": {
-   "lead_out": 0.3,
+   "dx": 0.3,
+   "lead_out": 0.45,
    "tension": 0.6,
-   "arrive": "slant",
+   "arrive": "retrace",
    "over": true,
-   "score": 0.035,
-   "was": 7.459
+   "score": 0.458,
+   "was": 12.509
   },
   "xi": {
    "tension": 0.3,
@@ -23869,6 +28608,14 @@
    "score": 0.238,
    "was": 6.311
   },
+  "xo.fina": {
+   "dx": 0.15,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.33,
+   "was": 12.211
+  },
   "xp": {
    "lead_out": 1.188,
    "lead_in": 1.336,
@@ -23878,12 +28625,12 @@
    "was": 0.399
   },
   "xq": {
-   "lead_out": 0.3,
-   "tension": 0.6,
-   "arrive": "slant",
+   "dx": 0.3,
+   "tension": 0.3,
+   "arrive": "glyph",
    "over": true,
-   "score": 0.07,
-   "was": 6.155
+   "score": 0.916,
+   "was": 10.955
   },
   "xr": {
    "lead_out": 1.188,
@@ -23902,11 +28649,11 @@
    "was": 5.318
   },
   "xt": {
-   "lead_out": 0.45,
+   "dx": 0.15,
    "tension": 0.3,
-   "arrive": "chord",
-   "score": 0.553,
-   "was": 1.674
+   "arrive": "retrace",
+   "score": 0.797,
+   "was": 6.324
   },
   "xu": {
    "lead_out": 0.988,
@@ -23975,28 +28722,36 @@
    "join": false,
    "dx": -0.129
   },
+  "x\u00c6": {
+   "join": false,
+   "dx": 1.462
+  },
   "x\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.6,
-   "tension": 0.6,
-   "arrive": "slant",
-   "score": 1.571,
-   "was": 10.293
+   "lead_out": 1.188,
+   "lead_in": 0.15,
+   "tension": 0.3,
+   "arrive": "chord",
+   "score": 0.243,
+   "was": 11.119
   },
   "x\u00e6": {
-   "lead_out": 0.3,
-   "lead_in": 0.15,
-   "tension": 0.6,
-   "score": 0.037,
+   "dx": 0.15,
+   "lead_out": 0.988,
+   "score": 0.34,
    "was": 5.705
   },
+  "x\u0152": {
+   "join": false,
+   "dx": 1.191
+  },
   "x\u0153": {
-   "dx": -0.15,
-   "lead_out": 0.419,
+   "dx": 0.3,
+   "lead_out": 0.15,
    "tension": 0.6,
-   "arrive": "slant",
-   "score": 0.244,
-   "was": 2.54
+   "arrive": "glyph",
+   "over": true,
+   "score": 0.891,
+   "was": 8.54
   },
   "x\u2013": {
    "join": false,
@@ -24150,6 +28905,110 @@
    "join": false,
    "dx": 0.737
   },
+  "yA": {
+   "join": false,
+   "dx": 1.179
+  },
+  "yB": {
+   "join": false,
+   "dx": 0.978
+  },
+  "yC": {
+   "join": false,
+   "dx": 1.051
+  },
+  "yD": {
+   "join": false,
+   "dx": 0.248
+  },
+  "yE": {
+   "join": false,
+   "dx": 1.091
+  },
+  "yF": {
+   "join": false,
+   "dx": 1.004
+  },
+  "yG": {
+   "join": false,
+   "dx": 0.939
+  },
+  "yH": {
+   "join": false,
+   "dx": 0.843
+  },
+  "yI": {
+   "join": false,
+   "dx": 1.129
+  },
+  "yJ": {
+   "join": false,
+   "dx": -0.011
+  },
+  "yK": {
+   "join": false,
+   "dx": 0.978
+  },
+  "yL": {
+   "join": false,
+   "dx": 0.451
+  },
+  "yM": {
+   "join": false,
+   "dx": 1.086
+  },
+  "yN": {
+   "join": false,
+   "dx": 1.088
+  },
+  "yO": {
+   "join": false,
+   "dx": 0.91
+  },
+  "yP": {
+   "join": false,
+   "dx": 0.921
+  },
+  "yQ": {
+   "join": false,
+   "dx": 0.276
+  },
+  "yR": {
+   "join": false,
+   "dx": 0.978
+  },
+  "yS": {
+   "join": false,
+   "dx": 0.934
+  },
+  "yT": {
+   "join": false,
+   "dx": 0.884
+  },
+  "yU": {
+   "join": false,
+   "dx": 0.91
+  },
+  "yV": {
+   "join": false,
+   "dx": 1.126
+  },
+  "yW": {
+   "join": false,
+   "dx": 0.377
+  },
+  "yX": {
+   "join": false,
+   "dx": 0.186
+  },
+  "yY": {
+   "join": false,
+   "dx": 0.778
+  },
+  "yZ": {
+   "join": false,
+   "dx": 1.088
+  },
   "ya": {
    "lead_out": 0.0,
    "over": true,
@@ -24186,6 +29045,15 @@
    "over": true,
    "score": 0.018,
    "was": 6.333
+  },
+  "yo.fina": {
+   "lead_out": 1.002,
+   "lead_in": 0.816,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.0,
+   "was": 12.077
   },
   "yq": {
    "lead_out": 1.002,
@@ -24230,13 +29098,20 @@
    "join": false,
    "dx": -0.362
   },
+  "y\u00c6": {
+   "join": false,
+   "dx": 1.178
+  },
   "y\u00df": {
    "lead_out": 1.002,
-   "lead_in": 0.3,
-   "tension": 0.3,
+   "tension": 0.6,
    "arrive": "chord",
-   "score": 2.559,
-   "was": 5.127
+   "score": 0.06,
+   "was": 0.255
+  },
+  "y\u0152": {
+   "join": false,
+   "dx": 0.907
   },
   "y\u0153": {
    "lead_out": 0.0,
@@ -24398,6 +29273,110 @@
    "join": false,
    "dx": 0.718
   },
+  "zA": {
+   "join": false,
+   "dx": 1.205
+  },
+  "zB": {
+   "join": false,
+   "dx": 1.004
+  },
+  "zC": {
+   "join": false,
+   "dx": 1.076
+  },
+  "zD": {
+   "join": false,
+   "dx": 0.373
+  },
+  "zE": {
+   "join": false,
+   "dx": 1.116
+  },
+  "zF": {
+   "join": false,
+   "dx": 1.029
+  },
+  "zG": {
+   "join": false,
+   "dx": 0.965
+  },
+  "zH": {
+   "join": false,
+   "dx": 0.868
+  },
+  "zI": {
+   "join": false,
+   "dx": 1.155
+  },
+  "zJ": {
+   "join": false,
+   "dx": -0.065
+  },
+  "zK": {
+   "join": false,
+   "dx": 1.004
+  },
+  "zL": {
+   "join": false,
+   "dx": 0.477
+  },
+  "zM": {
+   "join": false,
+   "dx": 1.112
+  },
+  "zN": {
+   "join": false,
+   "dx": 1.113
+  },
+  "zO": {
+   "join": false,
+   "dx": 0.936
+  },
+  "zP": {
+   "join": false,
+   "dx": 0.947
+  },
+  "zQ": {
+   "join": false,
+   "dx": 0.401
+  },
+  "zR": {
+   "join": false,
+   "dx": 1.004
+  },
+  "zS": {
+   "join": false,
+   "dx": 0.96
+  },
+  "zT": {
+   "join": false,
+   "dx": 0.909
+  },
+  "zU": {
+   "join": false,
+   "dx": 0.935
+  },
+  "zV": {
+   "join": false,
+   "dx": 1.152
+  },
+  "zW": {
+   "join": false,
+   "dx": 0.402
+  },
+  "zX": {
+   "join": false,
+   "dx": 0.211
+  },
+  "zY": {
+   "join": false,
+   "dx": 0.804
+  },
+  "zZ": {
+   "join": false,
+   "dx": 1.114
+  },
   "za": {
    "lead_out": 0.0,
    "over": true,
@@ -24432,6 +29411,13 @@
    "over": true,
    "score": 0.104,
    "was": 6.326
+  },
+  "zo.fina": {
+   "lead_out": 0.952,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.104,
+   "was": 12.182
   },
   "zq": {
    "lead_out": 0.802,
@@ -24489,12 +29475,19 @@
    "join": false,
    "dx": -0.38
   },
+  "z\u00c6": {
+   "join": false,
+   "dx": 1.204
+  },
   "z\u00df": {
-   "dx": -0.15,
-   "lead_out": 0.15,
-   "tension": 0.3,
-   "score": 2.137,
-   "was": 5.169
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.007,
+   "was": 0.318
+  },
+  "z\u0152": {
+   "join": false,
+   "dx": 0.933
   },
   "z\u0153": {
    "lead_out": 0.0,
@@ -24695,6 +29688,10 @@
    "dx": -0.088
   },
   "\u00a1o": {
+   "join": false,
+   "dx": -0.368
+  },
+  "\u00a1o.fina": {
    "join": false,
    "dx": -0.368
   },
@@ -24926,6 +29923,10 @@
    "join": false,
    "dx": -0.657
   },
+  "\u00a3o.fina": {
+   "join": false,
+   "dx": -0.657
+  },
   "\u00a3p": {
    "join": false,
    "dx": -0.001
@@ -25151,6 +30152,10 @@
    "dx": -0.275
   },
   "\u00abo": {
+   "join": false,
+   "dx": -0.555
+  },
+  "\u00abo.fina": {
    "join": false,
    "dx": -0.555
   },
@@ -25382,6 +30387,10 @@
    "join": false,
    "dx": -0.542
   },
+  "\u00bbo.fina": {
+   "join": false,
+   "dx": -0.542
+  },
   "\u00bbp": {
    "join": false,
    "dx": -0.146
@@ -25607,6 +30616,10 @@
    "dx": -0.007
   },
   "\u00bfo": {
+   "join": false,
+   "dx": -0.287
+  },
+  "\u00bfo.fina": {
    "join": false,
    "dx": -0.287
   },
@@ -25958,6 +30971,10 @@
    "join": false,
    "dx": -0.504
   },
+  "\u00c6o.fina": {
+   "join": false,
+   "dx": -0.504
+  },
   "\u00c6p": {
    "join": false,
    "dx": -0.168
@@ -26132,7 +31149,7 @@
   },
   "\u00df/": {
    "join": false,
-   "dx": 0.579
+   "dx": 0.578
   },
   "\u00df0": {
    "join": false,
@@ -26194,6 +31211,110 @@
    "join": false,
    "dx": 0.653
   },
+  "\u00dfA": {
+   "join": false,
+   "dx": 1.095
+  },
+  "\u00dfB": {
+   "join": false,
+   "dx": 0.894
+  },
+  "\u00dfC": {
+   "join": false,
+   "dx": 0.967
+  },
+  "\u00dfD": {
+   "join": false,
+   "dx": 0.204
+  },
+  "\u00dfE": {
+   "join": false,
+   "dx": 1.007
+  },
+  "\u00dfF": {
+   "join": false,
+   "dx": 0.92
+  },
+  "\u00dfG": {
+   "join": false,
+   "dx": 0.855
+  },
+  "\u00dfH": {
+   "join": false,
+   "dx": 1.158
+  },
+  "\u00dfI": {
+   "join": false,
+   "dx": 1.045
+  },
+  "\u00dfJ": {
+   "join": false,
+   "dx": 0.745
+  },
+  "\u00dfK": {
+   "join": false,
+   "dx": 0.894
+  },
+  "\u00dfL": {
+   "join": false,
+   "dx": 0.367
+  },
+  "\u00dfM": {
+   "join": false,
+   "dx": 1.002
+  },
+  "\u00dfN": {
+   "join": false,
+   "dx": 1.004
+  },
+  "\u00dfO": {
+   "join": false,
+   "dx": 2.086
+  },
+  "\u00dfP": {
+   "join": false,
+   "dx": 0.837
+  },
+  "\u00dfQ": {
+   "join": false,
+   "dx": 0.232
+  },
+  "\u00dfR": {
+   "join": false,
+   "dx": 0.894
+  },
+  "\u00dfS": {
+   "join": false,
+   "dx": 0.85
+  },
+  "\u00dfT": {
+   "join": false,
+   "dx": 0.799
+  },
+  "\u00dfU": {
+   "join": false,
+   "dx": 2.666
+  },
+  "\u00dfV": {
+   "join": false,
+   "dx": 1.422
+  },
+  "\u00dfW": {
+   "join": false,
+   "dx": 2.612
+  },
+  "\u00dfX": {
+   "join": false,
+   "dx": 0.521
+  },
+  "\u00dfY": {
+   "join": false,
+   "dx": 2.534
+  },
+  "\u00dfZ": {
+   "join": false,
+   "dx": 1.004
+  },
   "\u00dfa": {
    "lead_out": 0.0,
    "over": true,
@@ -26230,6 +31351,14 @@
    "over": true,
    "score": 0.048,
    "was": 6.425
+  },
+  "\u00dfo.fina": {
+   "lead_out": 1.197,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.043,
+   "was": 12.336
   },
   "\u00dfq": {
    "lead_out": 0.847,
@@ -26273,13 +31402,20 @@
    "join": false,
    "dx": -0.445
   },
+  "\u00df\u00c6": {
+   "join": false,
+   "dx": 1.094
+  },
   "\u00df\u00df": {
    "lead_out": 0.847,
-   "lead_in": 0.3,
-   "tension": 0.3,
+   "tension": 0.6,
    "arrive": "chord",
-   "score": 2.552,
-   "was": 5.175
+   "score": 0.057,
+   "was": 0.261
+  },
+  "\u00df\u0152": {
+   "join": false,
+   "dx": 2.083
   },
   "\u00df\u0153": {
    "lead_out": 0.0,
@@ -26441,6 +31577,110 @@
    "join": false,
    "dx": 0.806
   },
+  "\u00e6A": {
+   "join": false,
+   "dx": 1.277
+  },
+  "\u00e6B": {
+   "join": false,
+   "dx": 1.076
+  },
+  "\u00e6C": {
+   "join": false,
+   "dx": 1.148
+  },
+  "\u00e6D": {
+   "join": false,
+   "dx": 0.345
+  },
+  "\u00e6E": {
+   "join": false,
+   "dx": 1.188
+  },
+  "\u00e6F": {
+   "join": false,
+   "dx": 1.101
+  },
+  "\u00e6G": {
+   "join": false,
+   "dx": 1.037
+  },
+  "\u00e6H": {
+   "join": false,
+   "dx": 0.94
+  },
+  "\u00e6I": {
+   "join": false,
+   "dx": 1.227
+  },
+  "\u00e6J": {
+   "join": false,
+   "dx": -0.113
+  },
+  "\u00e6K": {
+   "join": false,
+   "dx": 1.076
+  },
+  "\u00e6L": {
+   "join": false,
+   "dx": 0.549
+  },
+  "\u00e6M": {
+   "join": false,
+   "dx": 1.184
+  },
+  "\u00e6N": {
+   "join": false,
+   "dx": 1.185
+  },
+  "\u00e6O": {
+   "join": false,
+   "dx": 1.008
+  },
+  "\u00e6P": {
+   "join": false,
+   "dx": 1.019
+  },
+  "\u00e6Q": {
+   "join": false,
+   "dx": 0.373
+  },
+  "\u00e6R": {
+   "join": false,
+   "dx": 1.076
+  },
+  "\u00e6S": {
+   "join": false,
+   "dx": 1.032
+  },
+  "\u00e6T": {
+   "join": false,
+   "dx": 0.981
+  },
+  "\u00e6U": {
+   "join": false,
+   "dx": 1.007
+  },
+  "\u00e6V": {
+   "join": false,
+   "dx": 1.224
+  },
+  "\u00e6W": {
+   "join": false,
+   "dx": 0.474
+  },
+  "\u00e6X": {
+   "join": false,
+   "dx": 0.283
+  },
+  "\u00e6Y": {
+   "join": false,
+   "dx": 0.876
+  },
+  "\u00e6Z": {
+   "join": false,
+   "dx": 1.186
+  },
   "\u00e6a": {
    "lead_out": 0.0,
    "over": true,
@@ -26476,6 +31716,13 @@
    "over": true,
    "score": 0.124,
    "was": 6.334
+  },
+  "\u00e6o.fina": {
+   "lead_out": 1.089,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.124,
+   "was": 12.284
   },
   "\u00e6q": {
    "lead_out": 1.289,
@@ -26524,12 +31771,19 @@
    "join": false,
    "dx": -0.292
   },
+  "\u00e6\u00c6": {
+   "join": false,
+   "dx": 1.276
+  },
   "\u00e6\u00df": {
-   "lead_out": 0.3,
-   "lead_in": 0.3,
-   "arrive": "chord",
-   "score": 2.565,
-   "was": 10.274
+   "lead_out": 0.0,
+   "arrive": "retrace",
+   "score": 0.001,
+   "was": 0.367
+  },
+  "\u00e6\u0152": {
+   "join": false,
+   "dx": 1.005
   },
   "\u00e6\u0153": {
    "lead_out": 0.0,
@@ -26853,6 +32107,10 @@
    "join": false,
    "dx": -0.527
   },
+  "\u0152o.fina": {
+   "join": false,
+   "dx": -0.527
+  },
   "\u0152p": {
    "join": false,
    "dx": -0.192
@@ -26923,7 +32181,7 @@
   },
   "\u0152\u00df": {
    "join": false,
-   "dx": -0.528
+   "dx": -0.527
   },
   "\u0152\u00e6": {
    "join": false,
@@ -27089,6 +32347,110 @@
    "join": false,
    "dx": 0.822
   },
+  "\u0153A": {
+   "join": false,
+   "dx": 1.279
+  },
+  "\u0153B": {
+   "join": false,
+   "dx": 1.078
+  },
+  "\u0153C": {
+   "join": false,
+   "dx": 1.151
+  },
+  "\u0153D": {
+   "join": false,
+   "dx": 0.348
+  },
+  "\u0153E": {
+   "join": false,
+   "dx": 1.191
+  },
+  "\u0153F": {
+   "join": false,
+   "dx": 1.104
+  },
+  "\u0153G": {
+   "join": false,
+   "dx": 1.039
+  },
+  "\u0153H": {
+   "join": false,
+   "dx": 0.943
+  },
+  "\u0153I": {
+   "join": false,
+   "dx": 1.229
+  },
+  "\u0153J": {
+   "join": false,
+   "dx": -0.111
+  },
+  "\u0153K": {
+   "join": false,
+   "dx": 1.078
+  },
+  "\u0153L": {
+   "join": false,
+   "dx": 0.551
+  },
+  "\u0153M": {
+   "join": false,
+   "dx": 1.186
+  },
+  "\u0153N": {
+   "join": false,
+   "dx": 1.188
+  },
+  "\u0153O": {
+   "join": false,
+   "dx": 1.01
+  },
+  "\u0153P": {
+   "join": false,
+   "dx": 1.021
+  },
+  "\u0153Q": {
+   "join": false,
+   "dx": 0.376
+  },
+  "\u0153R": {
+   "join": false,
+   "dx": 1.078
+  },
+  "\u0153S": {
+   "join": false,
+   "dx": 1.034
+  },
+  "\u0153T": {
+   "join": false,
+   "dx": 0.984
+  },
+  "\u0153U": {
+   "join": false,
+   "dx": 1.01
+  },
+  "\u0153V": {
+   "join": false,
+   "dx": 1.226
+  },
+  "\u0153W": {
+   "join": false,
+   "dx": 0.477
+  },
+  "\u0153X": {
+   "join": false,
+   "dx": 0.286
+  },
+  "\u0153Y": {
+   "join": false,
+   "dx": 0.878
+  },
+  "\u0153Z": {
+   "join": false,
+   "dx": 1.188
+  },
   "\u0153a": {
    "lead_out": 0.0,
    "over": true,
@@ -27126,6 +32488,14 @@
    "over": true,
    "score": 0.0,
    "was": 6.373
+  },
+  "\u0153o.fina": {
+   "lead_out": 0.997,
+   "tension": 0.6,
+   "arrive": "retrace",
+   "over": true,
+   "score": 0.079,
+   "was": 12.255
   },
   "\u0153q": {
    "lead_out": 1.197,
@@ -27183,13 +32553,19 @@
    "join": false,
    "dx": -0.277
   },
+  "\u0153\u00c6": {
+   "join": false,
+   "dx": 1.278
+  },
   "\u0153\u00df": {
-   "dx": 0.3,
-   "lead_out": 0.45,
-   "tension": 0.3,
+   "lead_out": 0.0,
    "arrive": "retrace",
-   "score": 3.197,
-   "was": 5.222
+   "score": 0.002,
+   "was": 0.435
+  },
+  "\u0153\u0152": {
+   "join": false,
+   "dx": 1.007
   },
   "\u0153\u0153": {
    "lead_out": 0.0,
@@ -27390,6 +32766,10 @@
    "dx": 0.165
   },
   "\u2013o": {
+   "join": false,
+   "dx": -0.274
+  },
+  "\u2013o.fina": {
    "join": false,
    "dx": -0.274
   },
@@ -27621,6 +33001,10 @@
    "join": false,
    "dx": -0.276
   },
+  "\u2014o.fina": {
+   "join": false,
+   "dx": -0.276
+  },
   "\u2014p": {
    "join": false,
    "dx": 0.18
@@ -27846,6 +33230,10 @@
    "dx": 0.0
   },
   "\u2018o": {
+   "join": false,
+   "dx": 0.0
+  },
+  "\u2018o.fina": {
    "join": false,
    "dx": 0.0
   },
@@ -28077,6 +33465,10 @@
    "join": false,
    "dx": 0.0
   },
+  "\u2019o.fina": {
+   "join": false,
+   "dx": 0.0
+  },
   "\u2019p": {
    "join": false,
    "dx": 0.0
@@ -28302,6 +33694,10 @@
    "dx": 0.0
   },
   "\u201co": {
+   "join": false,
+   "dx": 0.0
+  },
+  "\u201co.fina": {
    "join": false,
    "dx": 0.0
   },
@@ -28533,6 +33929,10 @@
    "join": false,
    "dx": 0.0
   },
+  "\u201do.fina": {
+   "join": false,
+   "dx": 0.0
+  },
   "\u201dp": {
    "join": false,
    "dx": 0.0
@@ -28758,6 +34158,10 @@
    "dx": -0.121
   },
   "\u2026o": {
+   "join": false,
+   "dx": -0.401
+  },
+  "\u2026o.fina": {
    "join": false,
    "dx": -0.401
   },
@@ -28989,6 +34393,10 @@
    "join": false,
    "dx": -0.62
   },
+  "\u20aco.fina": {
+   "join": false,
+   "dx": -0.62
+  },
   "\u20acp": {
    "join": false,
    "dx": -0.285
@@ -29039,7 +34447,7 @@
   },
   "\u20ac\u00df": {
    "join": false,
-   "dx": -0.621
+   "dx": -0.62
   },
   "\u20ac\u00e6": {
    "join": false,

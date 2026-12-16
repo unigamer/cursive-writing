@@ -128,7 +128,7 @@ def pair_params(style: Style, a: Glyph, b: Glyph) -> dict:
     optimised per-pair table (pairs.json)."""
     p = {"join": style.can_join(a, b), "dx": 0.0, "lead_out": a.lead_out, "lead_in": b.lead_in,
          "tension": style.tension, "arrive": "auto", "over": None}
-    o = style.pairs.get(a.key + b.key)
+    o = style.pair_entry(a, b)
     if o:
         p.update({k: v for k, v in o.items() if k in p})
         if not style.can_join(a, b):
@@ -239,7 +239,8 @@ MARK_NUDGE = ((0.0, 1.0), (0.6, 0.8), (-0.6, 0.8), (1.0, 0.0), (-1.0, 0.0))  # t
 MARK_NUDGE_STEPS = 15  # of 0.04 x-heights each
 
 
-def _sample(p: np.ndarray) -> np.ndarray:
+def sample(p: np.ndarray) -> np.ndarray:
+    """Points close enough together to measure distances between strokes."""
     return g.resample(p, 0.02) if len(p) > 1 else p
 
 
@@ -252,8 +253,8 @@ def _gap2(a: np.ndarray, b: np.ndarray) -> float:
 def mark_strokes(gl: Glyph) -> list[bool]:
     """For each deferred stroke: is it a free-standing mark above the letter
     (an i-dot or accent), rather than a stroke drawn across it (t-bar, x, ø)?"""
-    main = _sample(gl.main.points)
-    return [float(s.points[:, 1].min()) > 0.75 and _gap2(_sample(s.points), main) > 0.03 * 0.03
+    main = sample(gl.main.points)
+    return [float(s.points[:, 1].min()) > 0.75 and _gap2(sample(s.points), main) > 0.03 * 0.03
             for s in gl.deferred]
 
 
@@ -263,11 +264,11 @@ def flourish_clear_of_marks(stroke: np.ndarray, pg: PlacedGlyph) -> np.ndarray:
     marks = [d for d, m in zip(pg.deferred, mark_strokes(pg.glyph)) if m]
     if not marks:
         return extend_flourish(stroke, pg.flourish)
-    ink = np.vstack([_sample(d) for d in marks])
-    want = min(FLOURISH_MARK_CLEAR * FLOURISH_MARK_CLEAR, _gap2(_sample(stroke), ink))
+    ink = np.vstack([sample(d) for d in marks])
+    want = min(FLOURISH_MARK_CLEAR * FLOURISH_MARK_CLEAR, _gap2(sample(stroke), ink))
     for f in (1.0, 0.7, 0.4):
         s = extend_flourish(stroke, pg.flourish * f)
-        if _gap2(_sample(s), ink) >= want:
+        if _gap2(sample(s), ink) >= want:
             return s
     return stroke
 
@@ -275,7 +276,7 @@ def flourish_clear_of_marks(stroke: np.ndarray, pg: PlacedGlyph) -> np.ndarray:
 def nudge_mark(mark: np.ndarray, ink: np.ndarray) -> np.ndarray:
     """Move a dot or accent the least distance that takes it MARK_CLEAR from
     `ink`; if nothing in reach does, as far from it as reach allows."""
-    q = _sample(mark)
+    q = sample(mark)
     clear2 = MARK_CLEAR * MARK_CLEAR
     best, best_d = mark, _gap2(q, ink)
     if best_d >= clear2:
@@ -416,7 +417,7 @@ def assemble_word(placed: list[PlacedGlyph], style: Style) -> Word:
     is_mark = [any(d is s and m for s, m in zip(placed[i].deferred, mark_strokes(placed[i].glyph)))
                or any(d is s for s in placed[i].marks) for i, d in later]
     if any(is_mark):
-        ink = np.vstack([_sample(p) for p in w.paths] + [_sample(d) for (_, d), m in zip(later, is_mark) if not m])
+        ink = np.vstack([sample(p) for p in w.paths] + [sample(d) for (_, d), m in zip(later, is_mark) if not m])
         later = [(i, nudge_mark(d, ink) if m else d) for (i, d), m in zip(later, is_mark)]
     for i, d in later:
         w.paths.append(d)

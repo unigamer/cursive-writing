@@ -2,8 +2,8 @@
 // Units are x-heights, y up.
 
 import * as g from "./geometry.js";
-import { assembleWord, cutEnd, cutStart, pairParams } from "./join.js";
-import { isAlnum, isAlpha, isLower, isSpace, options } from "./style.js";
+import { assembleWord, cutEnd, cutStart, pairParams, sample } from "./join.js";
+import { isAlnum, isAlpha, isLower, isSpace, options, pairEntry } from "./style.js";
 import { Variation } from "./variation.js";
 
 // Neighbouring words keep clear by their ink: style.word_clear with a limited
@@ -111,8 +111,26 @@ export function wordExtent(word, slant) {
 // join like an i-dot; between letters that do not (O'Brien) it keeps its place.
 const APOSTROPHES = ["'", "\u2019"];
 const APOSTROPHE_GAP = 0.25;
+const APOSTROPHE_CLEAR = 0.2;
+const APOSTROPHE_PUSH = 0.8;
 
-/** The apostrophe's strokes moved to stand over the middle of the gap between the letters' bodies. */
+/** How far `right` can move left until some point of it is `clear` from `left` (see _room in layout.py). */
+function room(left, right, clear) {
+  let best = Infinity;
+  for (const [rx, ry] of right) {
+    for (const [lx, ly] of left) {
+      const dy = ry - ly;
+      const d2 = clear * clear - dy * dy;
+      if (d2 > 0) {
+        const gap = rx - lx - Math.sqrt(d2);
+        if (gap < best) best = gap;
+      }
+    }
+  }
+  return best;
+}
+
+/** [the apostrophe's strokes moved to stand between the letters, extra push for the second letter] (see over_join). */
 function overJoin(strokes, left, right, slant) {
   const a = bodyExtent([cutEnd(left.main, left.glyph.lead_out)], slant)[1];
   const b = bodyExtent([cutStart(right.main, right.glyph.lead_in)], slant)[0];
@@ -125,8 +143,25 @@ function overJoin(strokes, left, right, slant) {
       if (x > hi) hi = x;
     }
   }
-  const dx = (a + b) / 2 - (lo + hi) / 2;
-  return strokes.map((s) => s.map(([x, y]) => [x + dx, y + 0.0]));
+  let dx = (a + b) / 2 - (lo + hi) / 2;
+  const mark = strokes.flatMap(sample);
+  const ink = sample(right.main);
+  let push = 0.0;
+  const over = -room(sample(left.main), mark, APOSTROPHE_CLEAR);
+  if (over > dx) {
+    dx = over;
+    let shoulder = Infinity;
+    for (const q of ink) if (q[1] > 0.8 && q[0] < shoulder) shoulder = q[0];
+    let mlo = Infinity;
+    let mhi = -Infinity;
+    for (const [qx] of mark) {
+      if (qx < mlo) mlo = qx;
+      if (qx > mhi) mhi = qx;
+    }
+    push = (mlo + mhi) / 2 + dx - shoulder;
+  }
+  push = Math.max(push, dx - room(mark, ink, APOSTROPHE_CLEAR), 0.0);
+  return [strokes.map((s) => s.map(([x, y]) => [x + dx, y + 0.0])), Math.min(push, APOSTROPHE_PUSH)];
 }
 
 const transform = (p, m, o) => p.map(([x, y]) => [x * m[0][0] + y * m[0][1] + o[0], x * m[1][0] + y * m[1][1] + o[1]]);
@@ -145,7 +180,7 @@ export function placeWord(text, style, v, overrides = null) {
 
   const put = (gl, m, off, dadv, warp, flourish) => {
     if (placed.length) {
-      const pair = style.pairs[placed[placed.length - 1].glyph.key + gl.key];
+      const pair = pairEntry(style, placed[placed.length - 1].glyph, gl);
       if (pair && pair.dx) x += Number(pair.dx);
     }
     const o = [x + off[0], 0.0 + off[1]];
@@ -191,7 +226,13 @@ export function placeWord(text, style, v, overrides = null) {
     put(gl, m, off, dadv, warp, i === last && last === chars.length - 1 && isLower(ch) ? v.flourish() : 0.0);
     if (mark !== null) {
       const n = placed.length;
-      placed[n - 2].marks.push(...overJoin(mark, placed[n - 2], placed[n - 1], style.glyph_slant));
+      const [moved, push] = overJoin(mark, placed[n - 2], placed[n - 1], style.glyph_slant);
+      placed[n - 2].marks.push(...moved);
+      const pg = placed[n - 1];
+      pg.main = g.add(pg.main, [push, 0.0]);
+      pg.deferred = pg.deferred.map((d) => g.add(d, [push, 0.0]));
+      pg.x += push;
+      x += push;
     }
   });
   if (apostrophe !== null) put(...apostrophe, null, 0.0); // the letter after it had no glyph

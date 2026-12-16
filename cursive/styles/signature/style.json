@@ -7,7 +7,7 @@
   "word_clear": 0.8,
   "line_height": 3.8,
   "tension": 0.45,
-  "no_join_after": ".,;:!?'\"-&0123456789",
+  "no_join_after": ".,;:!?'\"-&0123456789K",
   "no_join_before": ".,;:!?'\"-&0123456789",
   "no_join_pairs": [],
   "variation": {},

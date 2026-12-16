@@ -114,7 +114,9 @@ WORDS = ([a + b for a in string.ascii_letters for b in string.ascii_lowercase]
          + ["café", "naïve", "Ångström", "façade", "señor", "Zoë", "Écoute", "øre", "élève", "gâteau",
             "cæsar", "manœuvre", "straße", "Œuvre", "Æsop", "¿Qué?", "«oui»", "‘so’ — “it” – …", "€5"]
          # apostrophes over a join, beside letters that do not join, and stranded
-         + ["don’t", "we'll", "O'Brien", "I'm", "rock'n'roll", "it'", "'tis", "a'ж"])
+         + ["don’t", "we'll", "O'Brien", "I'm", "rock'n'roll", "it'", "'tis", "a'ж"]
+         # room made for an apostrophe after a tall letter, capitals side by side, word-final forms
+         + ["Matt's", "Dad's", "half's", "USA", "McAdam", "left!", "It", "to-do"])
 
 
 @needs_js

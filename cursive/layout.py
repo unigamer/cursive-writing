@@ -8,7 +8,7 @@ import numpy as np
 
 from . import geometry as g
 from .glyph import Style
-from .join import PlacedGlyph, Word, assemble_word, cut_end, cut_start, pair_params
+from .join import PlacedGlyph, Word, assemble_word, cut_end, cut_start, pair_params, sample
 from .variation import Variation
 
 
@@ -120,17 +120,50 @@ def word_extent(word: Word, slant: float) -> tuple[float, float]:
 # letters that do not join (O'Brien) it keeps its own place.
 APOSTROPHES = ("'", "\u2019")
 APOSTROPHE_GAP = 0.25  # extra room (x-heights) between the letters either side
+APOSTROPHE_CLEAR = 0.2  # nearest the apostrophe comes to the letters either side
+APOSTROPHE_PUSH = 0.8  # most the letter after it is moved further right to make room
 
 
-def over_join(strokes: list[np.ndarray], left: PlacedGlyph, right: PlacedGlyph, slant: float) -> list[np.ndarray]:
-    """The apostrophe's strokes moved sideways to stand over the middle of
-    the gap between the bodies of the letters either side (hairlines left
-    out, slant removed)."""
+def _room(left: np.ndarray, right: np.ndarray, clear: float) -> float:
+    """How far `right` can move left (negative: must move right) until some
+    point of it is `clear` from a point of `left`, judged height by height."""
+    dy = right[:, 1][:, None] - left[:, 1][None, :]
+    d2 = clear * clear - dy * dy
+    near = d2 > 0
+    if not near.any():
+        return np.inf
+    gap = right[:, 0][:, None] - left[:, 0][None, :] - np.sqrt(np.where(near, d2, 0.0))
+    return float(gap[near].min())
+
+
+def over_join(strokes: list[np.ndarray], left: PlacedGlyph, right: PlacedGlyph,
+              slant: float) -> tuple[list[np.ndarray], float]:
+    """(the apostrophe's strokes moved sideways to stand between the letters
+    either side, how much further right the second letter must go).
+
+    It stands over the middle of the gap between the letters' bodies
+    (hairlines left out, slant removed). A tall letter before it (t, d, l)
+    leans out over that gap in a steep hand, so the apostrophe is kept to the
+    right of that letter's ink at its own height; if that takes it onto the
+    next letter, the next letter makes room."""
     a = body_extent([cut_end(left.main, left.glyph.lead_out)], slant)[1]
     b = body_extent([cut_start(right.main, right.glyph.lead_in)], slant)[0]
     x = mark_x(np.vstack(strokes), slant)
     dx = (a + b) / 2 - (float(x.min()) + float(x.max())) / 2
-    return [s + np.array([dx, 0.0]) for s in strokes]
+    mark = np.vstack([sample(s) for s in strokes])
+    ink = sample(right.main)
+    push = 0.0
+    over = -_room(sample(left.main), mark, APOSTROPHE_CLEAR)
+    if over > dx:
+        dx = over
+        # past the tall letter's top: still short of the next letter's top-left
+        # shoulder, and clear of its ascender
+        tops = ink[ink[:, 1] > 0.8, 0]
+        shoulder = float(tops.min()) if len(tops) else np.inf
+        mid = (float(mark[:, 0].min()) + float(mark[:, 0].max())) / 2
+        push = mid + dx - shoulder
+    push = max(push, dx - _room(mark, ink, APOSTROPHE_CLEAR), 0.0)
+    return [s + np.array([dx, 0.0]) for s in strokes], min(push, APOSTROPHE_PUSH)
 
 
 def place_word(text: str, style: Style, var: Variation, overrides: dict | None = None) -> tuple[Word, float]:
@@ -149,7 +182,7 @@ def place_word(text: str, style: Style, var: Variation, overrides: dict | None =
     def put(gl, m, off, dadv, warp, flourish):
         nonlocal x
         if placed:  # per-pair spacing adjustment from the optimised pair table
-            pair = style.pairs.get(placed[-1].glyph.key + gl.key)
+            pair = style.pair_entry(placed[-1].glyph, gl)
             if pair and pair.get("dx"):
                 x += float(pair["dx"])
         o = np.array([x, 0.0]) + off
@@ -190,7 +223,13 @@ def place_word(text: str, style: Style, var: Variation, overrides: dict | None =
                 put(agl, am, aoff, adadv, None, 0.0)
         put(gl, m, off, dadv, warp, var.flourish() if i == last == len(text) - 1 and ch.islower() else 0.0)
         if mark is not None:
-            placed[-2].marks.extend(over_join(mark, placed[-2], placed[-1], style.glyph_slant))
+            mark, push = over_join(mark, placed[-2], placed[-1], style.glyph_slant)
+            placed[-2].marks.extend(mark)
+            pg = placed[-1]
+            pg.main = pg.main + np.array([push, 0.0])
+            pg.deferred = [d + np.array([push, 0.0]) for d in pg.deferred]
+            pg.x += push
+            x += push
     if apostrophe is not None:  # the letter after it had no glyph
         put(*apostrophe, None, 0.0)
     return assemble_word(placed, style), x
